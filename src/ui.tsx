@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { routes, type Route, type RouteId } from './data/routes'
 import { sources as medSources, type Item } from './data/medical'
 import { accidentSources } from './data/accident'
+import { scamSources } from './data/scams'
 import { Link } from './lib/router'
 import { flushThenDial } from './lib/flush'
 
@@ -36,12 +37,12 @@ export function RouteCard({ id, note }: { id: RouteId; note?: string }) {
   )
 }
 export function Sourced({ items }: { items: Item[] }) {
-  const all = { ...medSources, ...accidentSources }
+  const all = { ...medSources, ...accidentSources, ...scamSources }
   const used = [...new Set(items.map((i) => i.source))]
   return (
     <>
       <ul className="list">{items.map((i) => <li key={i.text}>{i.text}</li>)}</ul>
-      <p className="source">Source: {used.map((s, n) => <span key={s}>{n > 0 && '; '}<a href={all[s]!.url} target="_blank" rel="noreferrer">{all[s]!.name}</a></span>)}</p>
+      <p className="source">Source: {used.map((s, n) => <span key={s}>{n > 0 && ' '}<a href={all[s]!.url} target="_blank" rel="noreferrer">{all[s]!.name}</a></span>)}</p>
     </>
   )
 }

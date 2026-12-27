@@ -3,6 +3,7 @@ import { categoryById } from './data/categories'
 import { Link, usePageChange, usePath } from './lib/router'
 import { CallButton, Page } from './ui'
 import { CategoryPage, Home } from './pages/Home'
+import { Check } from './pages/Check'
 import { Emergency } from './pages/Emergency'
 import { Medical } from './pages/Medical'
 import { Accident } from './pages/Accident'
@@ -11,6 +12,7 @@ function resolve(path: string): { topic: string; page: ReactNode; bar: 'scam' | 
   const [a, b, c] = path.split('/').filter(Boolean)
   if (!a) return { topic: 'WingmanAI', page: <Home />, bar: 'scam' }
   if (a === 'emergency') return { topic: 'Scam Help', page: <Emergency branch={b} />, bar: 'none' }
+  if (a === 'check') return { topic: 'Quick Check', page: <Check />, bar: 'scam' }
   if (a === 'medical') return { topic: 'Medical', page: <Medical slug={b} />, bar: 'scam' }
   if (a === 'accident') return { topic: 'Car Accident', page: <Accident id={b} part={c} />, bar: b === 'unsafe' ? 'none' : 'accident' }
   const cat = a === 'category' && b ? categoryById(b) : undefined

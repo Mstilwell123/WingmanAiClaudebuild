@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react'
-import { categories, categoryHref, homeCards, searchCategories, type Category } from '../data/categories'
+import { categories, categoryHref, homeCards, routesFor, searchCategories, type Category } from '../data/categories'
 import { GENERAL_LINE } from '../data/copy'
 import { Link } from '../lib/router'
-import { Page, RouteCard } from '../ui'
-import type { RouteId } from '../data/routes'
+import { Page, RouteCard, Sourced } from '../ui'
+import { scamTopics } from '../data/scams'
+import { isCrisis } from '../lib/guide'
 
 const clusters = [...new Set(categories.map((c) => c.cluster))]
 const CatLink = ({ c }: { c: Category }) => (
@@ -14,10 +15,11 @@ export function Home() {
   const [q, setQ] = useState('')
   const [all, setAll] = useState(false)
   const found = useMemo(() => searchCategories(q), [q])
-  const crisis = /\b(suicid\w*|kill (myself|himself|herself|themselves)|self.?harm|want to die|end my life)\b/i.test(q)
+  const crisis = isCrisis(q)
   return (
     <Page title="Check it before you sign, pay or decide" line={GENERAL_LINE}>
-      <label htmlFor="q">What is going on?</label>
+      <Link className="btn big" to="/check">Help me figure this out</Link>
+      <label htmlFor="q">Or search for a topic</label>
       <input id="q" type="search" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
       <p className="saved" role="status">{q.trim() ? `${found.length} ${found.length === 1 ? 'topic' : 'topics'} found` : 'Try "medical", "accident" or "IRS called".'}</p>
       {crisis && <RouteCard id="crisis" note="If there is immediate danger, call 911." />}
@@ -42,9 +44,19 @@ export function Home() {
   )
 }
 
-/** A topic that isn't ready gives no coaching, only a person to talk to. */
+/** Finished scam topics show their content. A topic that isn't ready gives no coaching, only a person to talk to. */
 export function CategoryPage({ c }: { c: Category }) {
-  const ids: RouteId[] = c.id === 'cat-06' ? ['crisis', 'local'] : c.id === 'cat-08' ? ['eldercare'] : c.tag === 'scam' ? ['aarp', 'ftc'] : c.tag === 'legal' ? ['legal', 'local'] : ['local']
+  const ids = routesFor(c)
+  const scam = scamTopics[c.id]
+  if (scam) return (
+    <Page title={c.name} back={{ to: '/', label: 'All topics' }} line={GENERAL_LINE}>
+      <p>{scam.intro}</p>
+      <Link className="btn second" to="/emergency/paid">I already sent money or shared details</Link>
+      <h2>Signs it is a scam</h2><Sourced items={scam.signs} />
+      <h2>What to do</h2><Sourced items={scam.steps} />
+      <h2>Talk to a person</h2>{ids.map((id) => <RouteCard key={id} id={id} />)}
+    </Page>
+  )
   return (
     <Page title={c.name} back={{ to: '/', label: 'All topics' }} line={GENERAL_LINE}>
       <p><strong>Coming soon.</strong> We have not finished this topic, so we won't guess. Here is who can help now.</p>

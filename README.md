@@ -2,6 +2,7 @@
 
 Helps a person check a high-stakes situation before they sign, pay or decide.
 Release 1 has home and search, a scam emergency path, Medical, and Car Accident.
+The next step adds a guided check (`src/lib/guide.ts`, plain matching rules, no AI) and six phone scam topics.
 
 **Status: preview for testing.** Content has not had legal review. Do not give it to real users yet.
 
@@ -33,7 +34,7 @@ npm run e2e
 
 - [ ] Legal review of all wording, routes and accident content
 - [ ] Re-check every entry in `src/data/routes.ts` on release day. `checked` is the date it matched the official source in a web search; nobody has called the numbers yet
-- [ ] Open and read every source page linked in `src/data/medical.ts` and `src/data/accident.ts`
+- [ ] Open and read every source page linked in `src/data/medical.ts`, `src/data/scams.ts` and `src/data/accident.ts`
 - [ ] Match Medical content to the reviewed case library
 - [ ] Test on real iPhones and Android phones: camera, dialer, sharing, offline, VoiceOver and TalkBack
 - [ ] Remove the preview banner and the `noindex` tag

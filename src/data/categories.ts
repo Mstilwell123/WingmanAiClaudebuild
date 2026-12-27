@@ -1,4 +1,7 @@
 import raw from './categories.json'
+import type { RouteId } from './routes'
+import { scamTopics } from './scams'
+import { topics } from './medical'
 
 export type Tag = 'legal' | 'scam' | 'urgent' | 'standard'
 export interface Category {
@@ -64,3 +67,13 @@ export const homeCards: HomeCard[] = [
 ]
 export const categoryHref = (c: Category) =>
   c.id === 'cat-01' ? '/medical' : c.id === 'cat-85' ? '/accident' : `/category/${c.id}`
+
+/** Who a person can talk to about this topic, whether or not the topic is finished. */
+export function routesFor(c: Category): RouteId[] {
+  if (scamTopics[c.id]) return scamTopics[c.id]!.routes
+  if (c.id === 'cat-01') return [...new Set(topics.flatMap((t) => t.routes))]
+  if (c.id === 'cat-06') return ['crisis', 'local']
+  if (c.id === 'cat-08') return ['eldercare']
+  if (c.tag === 'scam') return ['aarp', 'ftc']
+  return c.tag === 'legal' ? ['legal', 'local'] : ['local']
+}

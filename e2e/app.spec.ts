@@ -58,7 +58,7 @@ test('medical: exact line on every screen, emergency routes to 911 and 988', asy
 })
 test('search: crisis words show 988; unfinished topics give no coaching', async ({ page }) => {
   await page.goto('/')
-  await page.getByLabel('What is going on?').fill('suicidal')
+  await page.getByLabel('Or search for a topic').fill('suicidal')
   await expect(page.getByRole('link', { name: 'Call 988' })).toBeVisible()
   await page.goto('/category/cat-13')
   await expect(page.getByText('Coming soon.')).toBeVisible()

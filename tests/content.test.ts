@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { categories, homeCards, searchCategories } from '../src/data/categories'
 import { topics, sources } from '../src/data/medical'
 import { accidentSources, avoidThis, pressure, sayThis, sceneSteps } from '../src/data/accident'
+import { scamSources, scamTopics } from '../src/data/scams'
 import { aarpIsOpen, routes } from '../src/data/routes'
 import { ACCIDENT_LINE, MEDICAL_LINE } from '../src/data/copy'
 import { looksSensitive } from '../src/lib/sensitive'
@@ -12,10 +13,10 @@ const src = (d = 'src'): string[] => readdirSync(d, { withFileTypes: true }).fla
 const code = src().map((f) => readFileSync(f, 'utf8')).join('\n')
 
 describe('categories', () => {
-  it('TF-8: 85 categories, exactly 01 and 85 live', () => {
+  it('TF-8: 85 categories; Medical, Car Accident and six phone scams live', () => {
     expect(categories).toHaveLength(85)
     expect(new Set(categories.map((c) => c.id)).size).toBe(85)
-    expect(categories.filter((c) => c.live).map((c) => c.id)).toEqual(['cat-01', 'cat-85'])
+    expect(categories.filter((c) => c.live).map((c) => c.id)).toEqual(['cat-01', 'cat-19', 'cat-20', 'cat-21', 'cat-22', 'cat-23', 'cat-24', 'cat-85'])
   })
   it('all 74 cases have one primary category, with prefixed IDs', () => {
     const all = categories.flatMap((c) => c.cases)
@@ -38,6 +39,13 @@ describe('categories', () => {
   })
 })
 describe('content rules', () => {
+  it('every scam item has a source, signs, steps and a person to call', () => {
+    for (const t of Object.values(scamTopics)) {
+      for (const i of [...t.signs, ...t.steps]) expect(scamSources[i.source]?.url).toMatch(/^https:/)
+      expect(t.signs.length >= 3 && t.steps.length >= 3 && t.routes.includes('aarp')).toBe(true)
+    }
+    expect(Object.keys(scamTopics).sort()).toEqual(categories.filter((c) => c.live && c.tag === 'scam').map((c) => c.id))
+  })
   it('every coaching item has a source', () => {
     for (const t of topics) {
       for (const i of [...t.ask, ...t.bring, ...t.flags]) expect(sources[i.source]?.url).toMatch(/^https:/)

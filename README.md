@@ -32,7 +32,7 @@ npm run e2e
 ## Before release
 
 - [ ] Legal review of all wording, routes and accident content
-- [ ] Re-check every entry in `src/data/routes.ts` on release day. `checked: null` means nobody has confirmed it yet
+- [ ] Re-check every entry in `src/data/routes.ts` on release day. `checked` is the date it matched the official source in a web search; nobody has called the numbers yet
 - [ ] Open and read every source page linked in `src/data/medical.ts` and `src/data/accident.ts`
 - [ ] Match Medical content to the reviewed case library
 - [ ] Test on real iPhones and Android phones: camera, dialer, sharing, offline, VoiceOver and TalkBack

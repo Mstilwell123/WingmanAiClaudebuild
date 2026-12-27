@@ -19,9 +19,10 @@ export function Emergency({ branch }: { branch?: string }) {
           <li><strong>Payment app or wire:</strong> contact that company and ask them to reverse it.</li><li><strong>Crypto:</strong> contact the exchange or machine operator.</li></ul>
         <p>Say: "I paid a scammer. Please stop or reverse this payment."</p>
         <p className="source">Source: <a href="https://consumer.ftc.gov/node/76938" target="_blank" rel="noreferrer">FTC Consumer Advice</a></p></section>
-      <h2>2. Report it</h2><RouteCard id="ftc" /><RouteCard id="ic3" />
+      <h2>2. Report it</h2><RouteCard id="ftc" /><RouteCard id="ic3" /><RouteCard id="elderFraud" />
       <h2>3. Talk it through</h2><RouteCard id="aarp" />
-      <p>Someone may call later and offer to get your money back for a fee. That is often another scam.</p>
+      <p><strong>Watch for a second scam.</strong> Someone may offer to get your money back if you pay a fee first. Don't pay.</p>
+      <p className="source">Source: <a href="https://consumer.ftc.gov/articles/refund-and-recovery-scams" target="_blank" rel="noreferrer">FTC: Refund and Recovery Scams</a></p>
     </Page>
   )
   if (branch === 'known') return (

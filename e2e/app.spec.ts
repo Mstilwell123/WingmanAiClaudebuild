@@ -62,7 +62,7 @@ test('search: crisis words show 988; unfinished topics give no coaching', async 
   await expect(page.getByRole('link', { name: 'Call 988' })).toBeVisible()
   await page.goto('/category/cat-13')
   await expect(page.getByText('Coming soon.')).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Open website' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Open website: Find free legal aid' })).toBeVisible()
 })
 test('accident: 911 before capture, and no walkaround when unsafe', async ({ page }) => {
   await page.goto('/accident')

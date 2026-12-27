@@ -1,0 +1,51 @@
+import { Component, type ReactNode } from 'react'
+import { categoryById } from './data/categories'
+import { Link, usePageChange, usePath } from './lib/router'
+import { CallButton, Page } from './ui'
+import { CategoryPage, Home } from './pages/Home'
+import { Emergency } from './pages/Emergency'
+import { Medical } from './pages/Medical'
+import { Accident } from './pages/Accident'
+
+function resolve(path: string): { topic: string; page: ReactNode; bar: 'scam' | 'accident' | 'none' } {
+  const [a, b, c] = path.split('/').filter(Boolean)
+  if (!a) return { topic: 'WingmanAI', page: <Home />, bar: 'scam' }
+  if (a === 'emergency') return { topic: 'Scam Help', page: <Emergency branch={b} />, bar: 'none' }
+  if (a === 'medical') return { topic: 'Medical', page: <Medical slug={b} />, bar: 'scam' }
+  if (a === 'accident') return { topic: 'Car Accident', page: <Accident id={b} part={c} />, bar: b === 'unsafe' ? 'none' : 'accident' }
+  const cat = a === 'category' && b ? categoryById(b) : undefined
+  if (cat) return { topic: cat.name, page: <CategoryPage c={cat} />, bar: 'scam' }
+  return { topic: 'WingmanAI', page: <Page title="We can't find that page"><p>The link may be old. Nothing is wrong with your phone.</p><Link className="btn" to="/">Go to the home page</Link></Page>, bar: 'scam' }
+}
+
+class Guard extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false }
+  static getDerivedStateFromError() { return { failed: true } }
+  render() {
+    if (!this.state.failed) return this.props.children
+    return (
+      <main><h1>Something went wrong</h1><p>If anyone is in danger, call 911. For help with a scam, call AARP.</p>
+        <div className="row"><CallButton tel="911">Call 911</CallButton><CallButton tel="877-908-3360" className="btn second">Call 877-908-3360</CallButton>
+          <a className="btn second" href="/">Start again</a></div></main>
+    )
+  }
+}
+
+export function App() {
+  const path = usePath()
+  const { topic, page, bar } = resolve(path)
+  usePageChange(path)
+  return (
+    <>
+      <header><div><span className="topic">{topic}</span>{path !== '/' && <Link to="/">Home</Link>}</div></header>
+      <p className="preview">Preview for testing. Content is awaiting legal review.</p>
+      <Guard key={path}>{page}</Guard>
+      {bar !== 'none' && (
+        <nav className="bar" aria-label="Urgent help"><div>
+          {bar === 'accident' && <Link className="btn" to="/accident/unsafe">I feel unsafe</Link>}
+          <Link className={bar === 'accident' ? 'btn second' : 'btn'} to="/emergency">I think this is a scam</Link>
+        </div></nav>
+      )}
+    </>
+  )
+}

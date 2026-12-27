@@ -4,6 +4,8 @@ import { categories, homeCards, searchCategories } from '../src/data/categories'
 import { topics, sources } from '../src/data/medical'
 import { accidentSources, avoidThis, pressure, sayThis, sceneSteps } from '../src/data/accident'
 import { scamSources, scamTopics } from '../src/data/scams'
+import { guides, guideSources } from '../src/data/guides'
+import { build } from '../scripts/content.mjs'
 import { aarpIsOpen, routes } from '../src/data/routes'
 import { ACCIDENT_LINE, MEDICAL_LINE } from '../src/data/copy'
 import { looksSensitive } from '../src/lib/sensitive'
@@ -13,10 +15,11 @@ const src = (d = 'src'): string[] => readdirSync(d, { withFileTypes: true }).fla
 const code = src().map((f) => readFileSync(f, 'utf8')).join('\n')
 
 describe('categories', () => {
-  it('TF-8: 85 categories; Medical, Car Accident and six phone scams live', () => {
+  it('TF-8: 85 categories, and every one has finished content', () => {
     expect(categories).toHaveLength(85)
     expect(new Set(categories.map((c) => c.id)).size).toBe(85)
-    expect(categories.filter((c) => c.live).map((c) => c.id)).toEqual(['cat-01', 'cat-19', 'cat-20', 'cat-21', 'cat-22', 'cat-23', 'cat-24', 'cat-85'])
+    const built = ['cat-01', 'cat-85', ...Object.keys(scamTopics), ...Object.keys(guides)]
+    expect(built.sort()).toEqual(categories.map((c) => c.id).sort())
   })
   it('all 74 cases have one primary category, with prefixed IDs', () => {
     const all = categories.flatMap((c) => c.cases)
@@ -44,7 +47,26 @@ describe('content rules', () => {
       for (const i of [...t.signs, ...t.steps]) expect(scamSources[i.source]?.url).toMatch(/^https:/)
       expect(t.signs.length >= 3 && t.steps.length >= 3 && t.routes.includes('aarp')).toBe(true)
     }
-    expect(Object.keys(scamTopics).sort()).toEqual(categories.filter((c) => c.live && c.tag === 'scam').map((c) => c.id))
+    expect(Object.keys(scamTopics).sort()).toEqual(['cat-19', 'cat-20', 'cat-21', 'cat-22', 'cat-23', 'cat-24'])
+  })
+  it('77 guides are complete, sourced where they state a fact, and match content/', () => {
+    expect(readFileSync('src/data/guides.json', 'utf8'), 'run npm run content').toBe(build())
+    expect(Object.keys(guides)).toHaveLength(77)
+    for (const [id, g] of Object.entries(guides)) {
+      expect(g.intro && g.say, id).toBeTruthy()
+      expect(g.do.length >= 3 && g.ask.length >= 2 && g.watch.length >= 2, id).toBe(true)
+      expect(g.routes.length && g.routes.every((r) => r in routes), id).toBeTruthy()
+      const all = [...g.do, ...g.ask, ...g.facts, ...g.watch]
+      expect(new Set(all.map((x) => x.text)).size, id).toBe(all.length)
+      for (const x of all) { expect(x.text, id).not.toMatch(/\s\|\s/); if (x.source) expect(guideSources[x.source]?.url, x.source).toMatch(/^https:/) }
+      for (const f of g.facts) expect(f.source, f.text).toBeTruthy()
+    }
+  })
+  it('scam topics lead to the scam helpline; the ones about safety lead to the right help', () => {
+    for (const id of ['cat-25', 'cat-26', 'cat-27', 'cat-28', 'cat-29', 'cat-30', 'cat-31']) expect(guides[id]!.routes).toContain('aarp')
+    expect(guides['cat-06']!.routes[0]).toBe('crisis')
+    expect(guides['cat-08']!.routes[0]).toBe('eldercare')
+    expect(guides['cat-50']!.routes[0]).toBe('legal')
   })
   it('every coaching item has a source', () => {
     for (const t of topics) {

@@ -1,0 +1,339 @@
+@cat-43
+i: Read the numbers and the inspection before you give up your right to back out. The deal can wait for you to read it.
+s: I need the full documents to read today. I won't sign what I haven't read.
+d: Get your own inspector, and go along if you can.
+d: Ask your lawyer or agent which contingencies (ways to back out) you have, and the date each one ends.
+d: Compare Loan Estimates from at least three lenders.
+d: Before you wire money, call the closing office on a number you already had and read the account details back to them.
+d: Read the buyer-agent agreement before you sign it. Check the fee, who pays it, how long it lasts, and how to end it.
+a: Which inspection problems are about safety or cost a lot, and what would each cost to fix?
+a: What do I lose if I back out today? After next week?
+a: Has the home flooded, and what will insurance cost?
+f: cf154 | You can shop for the closing services listed in section C on page 2 of your Loan Estimate. | listed in section C of page 2 of your Loan Estimate
+f: cf177 | You can hire your own lawyer. The lender's lawyer doesn't work for you. | unless you hire an attorney to represent you at closing, no one else participating in the closing exclusively represents your interests
+f: cf182 | Check your Loan Estimate against the Closing Disclosure, and ask about any change in fees. | compare against the Closing Disclosure to see if there have been changes in fees
+f: cf1907 | Your lender must send you the Closing Disclosure at least three business days before closing. Use that time to read it. | Your lender is required to send you your Closing Disclosure at least three business days before closing
+w: An email with new wire instructions. Treat it as a scam until you have called and checked.
+w: You're told to skip the inspection to win the house.
+w: Your agent also works for the seller. Ask in writing who they represent.
+v: What a seller must tell you, and whether a lawyer must be at the closing, depend on your state.
+r: legal local
+@cat-44
+i: Look at what you take home after costs, not just the offer price.
+s: Show me what I'd walk away with under each offer, in writing.
+d: Interview two or three agents. Ask what their sale prices are based on.
+d: Read how long the listing agreement lasts, and how you can end it, before you sign.
+d: Tell buyers about problems you know of, in writing. Hiding them can lead to a lawsuit.
+d: Ask to see the buyer's loan approval or proof of cash.
+a: What is your fee, what does it include, and can we agree on a different amount?
+a: What happens if I find the buyer myself, or change my mind?
+a: Which repairs are worth doing before we list?
+a: Which closing costs will I pay, and about how much?
+f: irs_home | You may not owe tax on up to $250,000 of profit from your main home, or $500,000 on a joint return. | $250,000 of that gain from your income, or up to $500,000
+f: irs_home | In general you must have owned it and lived in it for at least 2 of the last 5 years. | at least 24 months (2 years) out of the last 5 years
+w: An investor letter with a fast cash offer. Get the home's value checked before you answer.
+w: A buyer who sends too much money and asks for some back.
+w: A contract that lasts for years, or gives a company rights to list your home later for a small payment today.
+v: Seller disclosure forms and closing steps depend on your state.
+r: legal local
+@cat-45
+i: Compare at least three loans on the same day, and compare the total cost, not only the monthly payment.
+s: Please send me a Loan Estimate. I'm comparing it with two other lenders.
+d: Ask each lender for a Loan Estimate for the same loan amount and type.
+d: On page 1, check the rate, whether it is locked, and whether it can go up later.
+d: On page 2, compare the lender's own fees line by line.
+d: cf1803 | Behind on payments? Call your loan company now and ask for "loss mitigation". Then call a HUD-approved housing counselor. | Many mortgage servicers have to work with you to see if you qualify for ways to avoid foreclosure.
+a: Is the rate locked, and until what date?
+a: Is there a penalty for paying early, or a big payment at the end?
+a: For a refinance: How many months until the savings cover the costs? Does the loan start over at 30 years?
+f: cf172 | Some costs can't go up at closing, some can rise by up to 10 percent in total, and some can change by any amount. | Some closing costs the lender can increase by any amount, some the lender can increase by up to 10 percent, and some the lender can’t increase at all.
+f: resc | If you refinance your main home with a new lender, or borrow against it, you usually have until midnight of the third business day to cancel. | until midnight of the third business day following consummation
+f: cf186 | This right to cancel does not cover the loan you use to buy a home. | A non-purchase money mortgage is a mortgage that is not used to buy the home.
+f: cf2082 | If your loan company was supposed to pay your property tax and didn't, send it the bill with a "notice of error" letter. | you should send a copy of the bill along with a notice of error
+w: Your new costs at closing don't match the Loan Estimate. Stop and ask why before you sign.
+w: A company wants a fee first to save your home, or tells you to stop talking to your lender.
+w: You're asked to sign over your deed.
+w: Calls or letters that push you to refinance "today". Work out the full cost first, and call lenders you picked.
+r: legal local
+@cat-46
+i: Before you buy, read the rules and the money reports. If you already live there, keep paying the dues while you argue about a fine.
+s: Please send me the exact rule, the date and the proof, and tell me how to ask for a hearing.
+d: Before buying, ask for the rules, the budget, the reserve fund report, recent meeting minutes, and any lawsuits.
+d: Ask for a written statement of all dues and special assessments, now and planned.
+d: Got a fine? Reply in writing before the deadline, with photos, and ask for a hearing.
+d: Don't start a change such as paint, a fence or solar panels until you have written approval.
+a: Can the board raise dues or charge a special assessment without a vote?
+a: How much is in the reserve fund, and is it enough for the roof and roads?
+a: What are the rental and pet rules?
+f: cf1945 | HOA or condo dues are usually paid separately from your mortgage, so add them to your monthly cost. | dues are usually paid directly to the homeowners’ association (HOA) and are not included in the payment you make to your mortgage servicer
+f: hud_fair | Housing rules cannot discriminate because of race, color, national origin, religion, sex, family status or disability. | Race Color National Origin Religion Sex Familial Status Disability
+w: Not paying your dues to make a point. In many states the HOA can put a lien on your home, and may be able to foreclose.
+w: A big special assessment, or low reserves, that the seller did not mention.
+w: Rules used only against you. Collect examples with dates and photos.
+v: HOA powers, notice, hearings, fines and liens are set by state law and by your HOA's own papers.
+r: legal local
+@cat-47
+i: Property tax bills can be wrong, and you can appeal. The deadline is often short, so find it today.
+s: Please send me my property record card. How do I appeal, and what is the last day?
+d: Look on the notice for the appeal deadline and write it down.
+d: Get your property record card. Check the square feet, bedrooms, lot size and condition.
+d: Find three to five similar homes nearby that sold for less, or are assessed for less.
+d: Take photos of problems that lower the value, and get repair quotes.
+d: Ask about exemptions for age, disability, veterans, or living in the home.
+a: What value did you use, and what sales is it based on?
+a: Do I have to pay the bill while I appeal?
+a: Can I get a payment plan, or put off the tax because of my age or income?
+f: cf2082 | If your mortgage company pays your taxes from an escrow account, send it any tax bill that has gone unpaid. | property taxes haven’t been paid
+w: A company charges you to apply for an exemption that is free from the county.
+w: A letter that looks official but asks for payment to a private company.
+w: Ignoring a late tax bill. You could lose the home over unpaid tax. Call the tax office and legal aid early.
+v: Values, deadlines, exemptions and tax sales are run by your county and state.
+r: local legal
+@cat-48
+i: Take photos first, then call your insurer. Don't accept a final payment until you know what the repair really costs.
+s: Please give me your decision in writing, with the exact policy words you relied on.
+d: Make sure everyone is safe. Then photograph and video everything before you clean up.
+d: Report the claim soon. Write down the claim number and the adjuster's name.
+d: Do only what stops more damage, such as a tarp or shutting off the water. Keep the receipts, and keep damaged items until the adjuster sees them.
+d: Ask for a full certified copy of your policy.
+d: Get your own written repair estimate, and compare it line by line with the insurer's.
+d: Claim denied? Send a written appeal with photos, estimates and the policy words that support you. Then complain to your state insurance department.
+a: Is this payment final, or can I send more costs later?
+a: Is it replacement cost or actual cash value? What was taken off for age?
+a: Will you pay for a place to stay while my home can't be lived in?
+a: What is the deadline to finish repairs or dispute this?
+f: cf1523 | Replacement cost pays to repair with similar materials at today's prices. Actual cash value counts the age and condition, so it usually pays less. | Replacement cost gives you money to cover the costs to rebuild your home or repair damages using similar materials
+f: cf1523 | The check is often made out to you and your mortgage company, which may release the money in parts. | your servicer releases a portion of the settlement money before work begins
+w: You're asked to sign a release with a small check.
+w: Regular home policies usually leave out floods. Flood insurance is a separate policy.
+w: A public adjuster or contractor wants a share of your claim. Read the percentage, and check the license first.
+v: Your state insurance department takes complaints and sets time limits for insurers.
+r: legal local
+@cat-49
+i: See the place and read the whole lease before you pay anything.
+s: I'd like to see the inside and read the full lease before I pay.
+d: Visit in person, or send someone you trust. Look for the same photos under another name online.
+d: Check who owns the home in county property records.
+d: Take dated photos of every room on the day you move in, and send them to the landlord.
+d: Get every promise in the lease, such as repairs, pets, parking and paint.
+d: Keep the signed lease and every receipt.
+a: What is the total each month with all fees and utilities?
+a: How much notice must I give, and what does it cost to leave early?
+a: Does the lease renew by itself? How much can the rent go up?
+f: cf2102 | If a screening report is why you were turned down, the landlord must tell you, and you can get a free copy if you ask within 60 days. | Your right to a free copy of that report if you make the request within 60 days of when the landlord denies you housing
+f: cf2105 | You can dispute mistakes in that report. The company generally has 30 days to look into it. | generally has 30 days to investigate your dispute
+f: hud_fair | A landlord can't turn you down because of race, color, national origin, religion, sex, family status or disability. | Race Color National Origin Religion Sex Familial Status Disability
+w: The rent is far below others nearby, and the "owner" is away and can't show it.
+w: They want a deposit by wire, gift card, crypto or payment app before you've been inside.
+w: A lease that says you accept the place "as is" or give up your rights.
+w: Problem with your deposit, or locked out with no court order? Open Security Deposits or Lockouts and Shutoffs.
+v: Limits on deposits, fees and rent increases depend on your state and city.
+r: legal local ftc
+@cat-50
+i: A notice is not the same as a court order. Get free legal help today, and never miss a court date.
+s: I got your notice. Please send everything in writing. I am getting legal advice.
+d: Read the paper. Is it a landlord's notice or court papers? Find the date you must act by.
+d: Call legal aid today, or 211 for rent help and a tenant hotline.
+d: If it's court papers, file your answer on time and go to the hearing, even if you've paid.
+d: Pay with something that leaves a record, and get a receipt. Before you pay part of the rent, ask legal aid whether it helps you.
+d: Bring your lease, payment records, photos and messages to court.
+d: A "pay or quit" notice means pay by a date or a case may be filed. A 30-day notice usually asks you to move, with no chance to pay. Ask legal aid what yours means.
+a: To legal aid: Is this notice valid here? What are my defenses?
+a: To the landlord: Will you agree in writing to a payment plan, and drop the case?
+a: To the court: Is there a mediation or rent help program?
+f: usa_evict | You may qualify for free legal aid based on your income. | You may qualify for free legal aid based on your income.
+f: vawa | In many federally assisted homes, you can't be evicted because you were a victim of domestic violence, sexual assault or stalking. | evicted from the housing on the basis that
+f: cf2104 | An eviction case can stay on tenant screening reports for up to seven years, so settling or fighting it matters. | Eviction court cases could be on your tenant screening record for up to seven years
+w: Your landlord changes the locks, shuts off power or removes your things without a court order. That is illegal in most places. Go to Lockouts.
+w: Leaving because of a scary notice, before you've had advice.
+w: You're asked to sign an agreement at the courthouse that you don't understand.
+v: How many days you have, and what defenses count, depend on your state and city.
+r: legal local
+@cat-51
+i: In most places a landlord can't lock you out or cut off utilities on their own. They need a court order.
+s: I live here. Please let me back in now. You need a court order to remove me.
+d: Stay calm, and don't break in. If you feel in danger, call 911.
+d: Collect proof you live there: lease, mail, ID, a key, photos.
+d: Call the police non-emergency line. Say you're a tenant locked out without a court order. Ask for a report number.
+d: Call legal aid right away and ask for an emergency order to get back in.
+d: Take photos of the locks, notices and anything left outside. Save all messages.
+a: To the landlord: Do you have a court order? Please send me a copy.
+a: To legal aid: Can a judge order the landlord to let me in today? Can I get my costs back?
+a: To 211: Where can I sleep tonight, and who can store my medicines?
+f: cf_ev | You may qualify for free legal aid, based on your income. | You may qualify for free legal aid, based on your income.
+f: usa_util | If a utility was disconnected, there are programs that may help. | get help if your utilities were disconnected
+w: Your medicine or medical equipment is inside. Tell the police and the landlord right away. Call your pharmacy for an emergency refill.
+w: Police say, "It's a civil matter". Ask politely for a supervisor and a written report, then call legal aid.
+w: A real court eviction has already happened. Then only the court can help, so call legal aid at once.
+v: Lockout law, and who counts as a tenant, depend on your state and city. A hotel guest or roommate may have different rights.
+r: legal local emergency
+@cat-52
+i: Most states give the landlord a set number of days to return your deposit or list the reasons. Ask in writing.
+s: Please return my deposit, or send an itemized list with receipts, by [date].
+d: Clean, then take dated photos and video of every room, inside cabinets and appliances too.
+d: Ask for a walk-through with the landlord, and get the list of problems in writing.
+d: Give the landlord your new address in writing. Return all the keys and get a receipt.
+d: Look up your state's deadline, then send a dated demand letter. Keep a copy.
+d: No answer? Small claims court is made for this kind of dispute.
+a: Which exact damage is this charge for? Can I see the receipt?
+a: How old was the carpet or paint?
+a: Where is my deposit being held, and does it earn interest?
+f: wexsc | Small claims courts handle smaller disputes. The dollar limit is set by each state, and is generally between $2,500 and $25,000. | generally between $2,500 and $25,000 depending on the particular state
+f: ucp | Most states limit deposits and set rules for when the landlord must return them. | The laws of most states limit the size of a deposit, dictate its use, and set specific rules for when and how landlords must return the deposit.
+w: Charges for normal wear, such as faded paint, small nail holes or worn carpet. Most states don't allow that.
+w: Using your deposit as the last month's rent without the landlord's written OK.
+w: A new owner says they never got your deposit. Send your request to both.
+v: The deadline, deposit limits, and extra money for wrongful withholding are all set by your state.
+r: legal local
+@cat-53
+i: Put every repair request in writing. Don't stop paying rent until you've had local legal advice.
+s: The heat has been out since [date]. Please fix it by [date]. I'm sending photos.
+d: Gas smell, fire, sparks or no safe way out? Leave and call 911.
+d: Send a dated text, email or letter with photos. Keep copies.
+d: Set a fair deadline, shorter for heat, water, sewage or locks.
+d: No repair? Call the city or county housing inspector and ask for an inspection.
+d: Keep receipts and a list of days and rooms you couldn't use.
+a: To the inspector: How soon can you come, and can I get a copy of the report?
+a: To legal aid: Can I hold back rent, or fix it and take off the cost here? What steps must I follow?
+f: wexhab | In most places a landlord must keep the home fit to live in, even if the lease doesn't say so. | requires landlords to maintain residential rental property in a condition that is safe and fit for human habitation, even if the lease does not expressly obligate them to make repairs
+f: usa_tenant | If HUD insures or manages your building, you can report the landlord to HUD’s housing complaint line. | you can report the landlord’s negligence or fraud to HUD’s Multifamily Housing Complaint Line
+w: Stopping rent on your own. It can lead to an eviction case, even when the landlord is wrong.
+w: A rent increase, threat or notice soon after you complain. Many states ban that. Save it and call legal aid.
+w: Mold or lead paint, with children, older people or anyone with breathing problems at home. Ask the health department for help.
+v: Repair deadlines, rent withholding and repair-and-deduct are different in every state.
+r: legal local
+@cat-54
+i: Write down what happened today, while it's fresh. You can file a complaint for free.
+s: Please tell me in writing why I was turned down.
+d: Write the date, time, address, names and exact words used.
+d: Save ads, texts, emails, voicemails and the application.
+d: Ask a friend to call about the same home, and note what they are told.
+d: usa_hdisc | File a housing complaint with HUD. Your state or city may have its own fair housing office too. | Submit a housing complaint with the Department of Housing and Urban Development (HUD) if you think you have experienced housing discrimination.
+d: For a disability, ask in writing for the change you need, such as an assistance animal or a closer parking spot.
+a: Is the home still available? When can I see it?
+a: What are your rules on income and credit, and are they the same for everyone?
+f: hud_fair | Federal law covers seven things: race, color, national origin, religion, sex, family status (such as having children) and disability. | Race Color National Origin Religion Sex Familial Status Disability
+f: fha17 | It is against the law to threaten or punish you for using your fair housing rights. | coerce, intimidate, threaten, or interfere
+w: "It was just rented", but the ad is still up.
+w: You're steered to other areas, or told families wouldn't be happy there.
+w: Different rent, deposit or rules than other people get.
+f: fha10 | You have one year from what happened to file with HUD, so start now. | not later than one year after an alleged discriminatory housing practice has occurred or terminated, file a complaint
+f: vawa | In many federally assisted homes, survivors of domestic violence, sexual assault or stalking can't be turned down or evicted for being a victim. | may not be denied admission to, denied assistance under, terminated from participation in, or evicted from the housing on the basis that
+v: Many states and cities protect more groups, such as people who use housing vouchers.
+r: legal local
+@cat-55
+i: You can say no to any repair. Ask for the written price first, and ask to see the worn part.
+s: Please don't do any work until I approve a written estimate.
+d: Describe the problem, not the repair: what you hear, feel or see, and when.
+d: Get a written estimate with parts, labor and fees. Say they must call before going over it.
+d: If it's not a safety problem, get a second quote.
+d: Check for free recall repairs. Look up your 17-digit VIN on the federal safety site, nhtsa.gov.
+d: Keep every invoice, and ask for your old parts back.
+a: What happens if I wait a month? Is it safe to drive today?
+a: Are the parts new, used or rebuilt? What is the warranty?
+a: Is there a fee just to find the problem? Does it come off the repair?
+f: nhtsa120 | Safety recall repairs must be done free, though very old cars may not qualify. | shall remedy the defect or noncompliance without charge when the vehicle or equipment is presented for remedy
+f: mag2 | A car maker generally can't make you use its own brand of parts or service to keep your warranty, unless it gives them free or has a federal waiver. | by brand, trade, or corporate name
+w: A cheap oil change turns into a long list of urgent repairs.
+w: "You can't drive it like this." Ask them to write down why, then get it checked or towed.
+w: They won't give the car back over a bill you didn't approve. Don't just take it. Call your state consumer office.
+v: Written estimate rules, and a shop's right to hold your car, depend on your state.
+r: local ftc
+@cat-56
+i: A "vehicle service contract" is not your car maker's warranty. You don't have to buy one to get a car or a loan.
+s: Take me off your list. I don't buy car coverage over the phone.
+d: Hang up on calls and ignore cards that say your warranty is about to expire. Your dealer can tell you your real coverage.
+d: If you want one, get the full contract and read what is not covered before you pay.
+d: Search the company's name with "complaints", and check it with your state insurance department.
+d: Already bought it? Look for the cancel section today, and cancel in writing.
+a: Who pays the claim: the dealer, the maker, or another company?
+a: Can I use my own mechanic? Is there a deductible for each visit?
+a: What records must I keep? What voids it?
+a: On what date or mileage does it start, and when does it end?
+f: cf807 | Extended warranties and similar add-ons are generally optional when you get a car loan. | Generally you cannot be required to buy an extended warranty
+f: cf825 | You can cancel these add-on products. That can lower your cost. | You have the right to cancel these add-on products at any time
+f: cf825 | Check that it doesn't cover the same time and problems as the maker's warranty. | overlaps with the problems and time periods the manufacturer’s warranty covers
+w: "Final notice" cards that look like they come from your dealer or the state.
+w: They won't send the contract until you pay.
+w: The cost is rolled into your car loan, so you pay interest on it.
+r: ftc local
+@cat-57
+i: Settle the full price first, then the loan. Don't take the car home until the money and the papers are final.
+s: Let's agree on the full out-the-door price in writing before we talk about payments.
+d: Get a loan offer from a bank or credit union before you go.
+d: Used car? Pay your own mechanic to check it, and look up the VIN for recalls and history.
+d: Read the "Buyers Guide" sign on a used car at a dealer. It says whether it comes with a warranty.
+d: Get every promise written into the contract.
+d: Take home signed copies of everything.
+a: What is the total price with tax, title and every fee?
+a: What are the APR, the number of months, and the total I'll pay?
+a: Is this financing final today, or can you call me back?
+f: usedcar | A used car marked "as is" comes with no warranty, not even the basic "implied" one your state may give. | If you offer the vehicle without any implied warranty , i.e., “as is,”
+f: cf795 | The dealer may charge you a higher interest rate than the one the lender offered. You can ask for a lower rate. | they may have an incentive to charge you more than the proposed buy rate
+f: cf807 | You can say no to add-ons such as GAP coverage and extended warranties. | Generally you cannot be required to buy an extended warranty, GAP insurance, or credit insurance.
+f: odo | The seller must put the mileage in writing when the title changes hands. | the transferor shall disclose the mileage to the transferee on the physical or electronic title
+w: There is usually no three-day right to return a car. Once you sign, it's most likely yours.
+w: They only talk about the monthly payment, or stretch the loan to 72 or 84 months.
+w: The dealer calls days later and says the loan "fell through". Don't sign a new deal until you've had advice.
+w: A private seller wants payment before you've seen the car and the title.
+f: wexlemon | State lemon laws may help with a bad car that can't be fixed. They mostly cover new cars. | These laws typically apply to new vehicles, though some jurisdictions extend protection to used vehicles.
+v: Lemon laws and used car protections depend on your state.
+r: local legal ftc
+@cat-58
+i: No title, no money. Make sure the name on the title matches the seller's ID before you pay.
+s: I'll pay when I can see the title and your ID together. We can meet at the DMV or my bank.
+d: Match the VIN on the title with the VIN on the dashboard and the door.
+d: Look for a loan or lien on the title. If there is one, meet at the lender and pay it off there.
+d: Write a bill of sale with the date, price, mileage and both names. Each of you keeps a copy.
+d: Take the title to your state motor vehicle office right away. Don't wait.
+d: Selling? Take off your plates if your state says to, and file the notice that you sold it.
+a: Is there any loan on this car? Do you have the release?
+a: Has it ever been salvaged, flooded or rebuilt?
+a: To the DMV: What papers, fees and deadlines apply to me?
+f: odo | When ownership changes, the seller must give the mileage in writing. | the transferor shall disclose the mileage to the transferee on the physical or electronic title
+w: "I lost the title, but I'll mail it." Have them get a new one first.
+w: The title is already signed by someone other than the seller, with the buyer's name left blank.
+w: Correction fluid, erased spots or a mileage number that doesn't fit the car's wear.
+w: A dealer hasn't given you the title or plates after a few weeks. Complain to the state motor vehicle office.
+v: Forms, fees, deadlines and plate rules are set by your state.
+r: local legal
+@cat-59
+i: Call your lender before you miss a payment. If the car is already gone, act fast, because it may be sold soon.
+s: I want to keep my car. What are my options, and will you put them in writing?
+d: Ask about moving a payment, a new payment plan, or refinancing.
+d: Take your personal things out of the car if you're behind.
+d: Already taken? Ask where the car is, how to get your things, and the exact amount and date to get it back.
+d: Make a list of what was inside, with values.
+d: Keep every notice, and call legal aid.
+a: Can I catch up on the loan, or must I pay it all off? By what date?
+a: When and how will the car be sold?
+a: After the sale: How did you work out what I still owe?
+f: cf865 | In many states a lender can take the car without warning or a court order after a missed payment. | In many states, a lender can repossess a vehicle – without a warning or a court order
+f: ucc609 | They can't "breach the peace" when they take it. If they use force or threats, call the police and a lawyer. | without breach of the peace
+f: cf865 | You have the right to be told before the car is sold. | You have the right to be notified before your vehicle is sold
+f: cf865 | If it sells for less than you owe, you may have to pay the rest. If it sells for more, you get the extra. | you may be responsible for paying the difference between the amount left on your loan, plus repossession fees, and the sale price
+w: Hiding the car. In some states that can cause legal trouble.
+w: They want money to give back your own belongings. Ask a lawyer.
+w: Giving the car back on your own doesn't erase the debt.
+w: Bankruptcy might stop a repossession. Talk with a lawyer before the sale, not after.
+v: Warning notices and the right to catch up depend on your state.
+r: legal local
+@cat-60
+i: You don't have to take the first offer. Ask how they got the number, and send your own proof.
+s: Please send me the full valuation report. I don't agree with this amount, and here is why.
+d: Report the claim, and write down the claim number, name and date.
+d: Take photos of all the damage, inside and out, before repairs.
+d: Get an estimate from a shop you chose.
+d: Totaled? Check the report for wrong mileage, trim or options. Send three to five ads for similar cars near you.
+d: Keep receipts for towing, storage and a rental car.
+a: Will you pay for hidden damage found later?
+a: Are you using new, used or aftermarket parts?
+a: Do I have rental coverage, and for how many days?
+a: If it's the other driver's insurer: Will you pay for the drop in my car's value?
+f: cf731 | If the car is totaled and you owe more than it is worth, GAP coverage may pay some or all of the gap. Check whether you have it. | GAP is an optional add-on product that promises to cover some or all of the difference between a car’s cash value and the remaining balance on your loan or lease
+w: You're asked to sign a release or cash a "final" check before you know the full cost or how badly you're hurt.
+w: The other driver's insurer wants a recorded statement. You can say you'd like to get advice first.
+w: Storage fees grow every day. Ask who is paying and when it stops.
+w: You keep paying the car loan during the claim. Stopping can hurt your credit.
+v: Your state insurance department takes complaints. Time limits and lost-value rules depend on your state.
+r: legal local

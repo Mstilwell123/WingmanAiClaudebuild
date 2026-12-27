@@ -1,0 +1,5629 @@
+{
+ "sources": {
+  "acl_care": {
+   "url": "https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program",
+   "org": "ACL",
+   "title": "National Family Caregiver Support Program"
+  },
+  "air259": {
+   "url": "https://www.law.cornell.edu/cfr/text/14/259.5",
+   "org": "Cornell Law School",
+   "title": "14 CFR § 259.5 - Customer Service Plan"
+  },
+  "air260": {
+   "url": "https://www.law.cornell.edu/cfr/text/14/260.6",
+   "org": "Cornell Law School",
+   "title": "14 CFR § 260.6 - Refunding fare for flights cancelled or significantly delayed or changed by carriers"
+  },
+  "air2602": {
+   "url": "https://www.law.cornell.edu/cfr/text/14/260.2",
+   "org": "Cornell Law School",
+   "title": "14 CFR § 260.2 - Definitions"
+  },
+  "cf1149": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/",
+   "org": "CFPB",
+   "title": "What is a power of attorney (POA)?"
+  },
+  "cf1151": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/my-family-member-signed-a-power-of-attorney-poa-but-when-i-took-it-to-the-bankcredit-union-i-was-told-the-poa-has-to-be-on-the-bankcredit-unions-form-what-can-i-do-en-1151/",
+   "org": "CFPB",
+   "title": "My family member signed a power of attorney (POA) but when I took it to the bank/credit union, I was told the POA has to be on the bank/credit union's form. What can I do?"
+  },
+  "cf1159": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-an-attorney-who-specializes-in-elder-law-en-1159/",
+   "org": "CFPB",
+   "title": "How can I find an attorney who specializes in elder law?"
+  },
+  "cf1341": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/",
+   "org": "CFPB",
+   "title": "What is a credit freeze or security freeze on my credit report?"
+  },
+  "cf1411": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-debt-collector-to-stop-contacting-me-en-1411/",
+   "org": "CFPB",
+   "title": "How do I get a debt collector to stop calling or contacting me?"
+  },
+  "cf1439": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-take-or-garnish-my-wages-or-benefits-en-1439/",
+   "org": "CFPB",
+   "title": "Can a debt collector take or garnish my wages or benefits?"
+  },
+  "cf1469": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-contact-me-about-a-deceased-relatives-debts-en-1469/",
+   "org": "CFPB",
+   "title": "Can a debt collector contact me about a deceased relative’s debts?"
+  },
+  "cf1517": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-and-work-with-contractors-to-rebuild-after-a-disaster-en-1517/",
+   "org": "CFPB",
+   "title": "How can I find and work with contractors to rebuild after a disaster?"
+  },
+  "cf1523": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-home-insurance-companies-pay-out-claims-en-1523/",
+   "org": "CFPB",
+   "title": "How do home insurance companies pay out claims?"
+  },
+  "cf1529": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-avoid-scams-and-fraud-after-a-disaster-en-1529/",
+   "org": "CFPB",
+   "title": "How do I avoid scams and fraud after a disaster?"
+  },
+  "cf1537": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/",
+   "org": "CFPB",
+   "title": "Can I be arrested for an unpaid debt?"
+  },
+  "cf154": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-required-mortgage-closing-services-can-i-shop-for-en-154/",
+   "org": "CFPB",
+   "title": "What required mortgage closing services can I shop for?"
+  },
+  "cf1541": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-credit-card-add-on-products-en-1541/",
+   "org": "CFPB",
+   "title": "What are credit card “add-on products?”"
+  },
+  "cf1573": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-does-it-mean-to-renew-or-roll-over-a-payday-loan-en-1573/",
+   "org": "CFPB",
+   "title": "What does it mean to renew or roll over a payday loan?"
+  },
+  "cf1589": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/",
+   "org": "CFPB",
+   "title": "What are the costs and fees for a payday loan?"
+  },
+  "cf1601": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-i-cant-repay-my-payday-loan-en-1601/",
+   "org": "CFPB",
+   "title": "What can I do if I can’t repay my payday loan?"
+  },
+  "cf1605": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-stop-a-payday-lender-from-electronically-taking-money-out-of-my-bank-or-credit-union-account-en-1605/",
+   "org": "CFPB",
+   "title": "How can I stop a payday lender from electronically taking money out of my bank or credit union account?"
+  },
+  "cf1631b": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/could-i-be-arrested-if-i-dont-pay-back-my-payday-loan-en-1631/",
+   "org": "CFPB",
+   "title": "Could I be arrested if I don't pay back my payday loan?"
+  },
+  "cf172": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/can-my-final-mortgage-costs-increase-from-what-was-on-my-loan-estimate-en-172/",
+   "org": "CFPB",
+   "title": "Can my final mortgage costs increase from what was on my Loan Estimate?"
+  },
+  "cf1769": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-fiduciary-en-1769/",
+   "org": "CFPB",
+   "title": "What is a fiduciary?"
+  },
+  "cf177": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/do-i-need-an-attorney-or-anyone-else-to-represent-me-when-closing-on-a-mortgage-en-177/",
+   "org": "CFPB",
+   "title": "Do I need an attorney or anyone else to represent me when closing on a mortgage?"
+  },
+  "cf1775": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/",
+   "org": "CFPB",
+   "title": "What is a revocable living trust?"
+  },
+  "cf1777": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/who-do-i-contact-for-help-with-a-scam-or-fraud-en-1777/",
+   "org": "CFPB",
+   "title": "Who do I contact for help with a scam or fraud?"
+  },
+  "cf1803": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/does-my-mortgage-servicer-have-to-help-me-avoid-foreclosure-en-1803/",
+   "org": "CFPB",
+   "title": "Does my mortgage servicer have to help me avoid foreclosure?"
+  },
+  "cf182": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-most-important-thing-for-me-to-do-when-i-get-my-closing-papers-en-182/",
+   "org": "CFPB",
+   "title": "What is the most important thing for me to do when I get my closing papers?"
+  },
+  "cf1827": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-about-medical-credit-cards-and-payment-plans-for-medical-bills-en-1827/",
+   "org": "CFPB",
+   "title": "What should I know about medical credit cards and payment plans for medical bills?"
+  },
+  "cf186": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/",
+   "org": "CFPB",
+   "title": "Can I change my mind after I sign the loan closing documents for my second mortgage or refinance? What is the \"right of rescission?\""
+  },
+  "cf1907": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-before-during-and-after-the-mortgage-closing-process-en-1907/",
+   "org": "CFPB",
+   "title": "What should I do before, during, and after the mortgage closing process?"
+  },
+  "cf1945": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/are-condoco-op-fees-or-homeowners-association-dues-included-in-my-monthly-mortgage-payment-en-1945/",
+   "org": "CFPB",
+   "title": "Are condo/co-op fees or homeowners' association dues included in my monthly mortgage payment?"
+  },
+  "cf2082": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-having-problems-with-my-escrow-or-impound-account-en-2082/",
+   "org": "CFPB",
+   "title": "What should I do if I’m having problems with my escrow or impound account?"
+  },
+  "cf2094": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-classic-warning-signs-of-possible-fraud-and-scams-en-2094/",
+   "org": "CFPB",
+   "title": "What are some classic warning signs of possible fraud and scams?"
+  },
+  "cf2100": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-the-signs-of-a-student-loan-scam-en-2100/",
+   "org": "CFPB",
+   "title": "What are the signs of a student loan scam?"
+  },
+  "cf2102": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-tenant-screening-report-en-2102/",
+   "org": "CFPB",
+   "title": "What is a tenant screening report?"
+  },
+  "cf2104": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-long-can-information-like-eviction-actions-and-lawsuits-stay-on-my-tenant-screening-record-en-2104/",
+   "org": "CFPB",
+   "title": "How long can information, like eviction actions and lawsuits, stay on my tenant screening record?"
+  },
+  "cf2105": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-my-rental-application-is-denied-because-of-a-tenant-screening-report-en-2105/",
+   "org": "CFPB",
+   "title": "What should I do if my rental application is denied because of a tenant screening report?"
+  },
+  "cf2123": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/",
+   "org": "CFPB",
+   "title": "What is a “surprise medical bill” and what should I know about the No Surprises Act?"
+  },
+  "cf235": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-my-responsibilities-as-a-reverse-mortgage-loan-borrower-en-235/",
+   "org": "CFPB",
+   "title": "What are my responsibilities as a reverse mortgage loan borrower?"
+  },
+  "cf236": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/when-do-i-have-to-pay-back-a-reverse-mortgage-loan-en-236/",
+   "org": "CFPB",
+   "title": "When do I have to pay back a reverse mortgage loan?"
+  },
+  "cf237": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-much-does-a-reverse-mortgage-loan-cost-en-237/",
+   "org": "CFPB",
+   "title": "How much does a reverse mortgage loan cost?"
+  },
+  "cf334": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-sued-by-a-debt-collector-or-creditor-en-334/",
+   "org": "CFPB",
+   "title": "What should I do if I’m sued by a debt collector or creditor?"
+  },
+  "cf731": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-kind-of-auto-insurance-options-are-available-when-financing-a-car-en-731/",
+   "org": "CFPB",
+   "title": "What kind of auto insurance options are available when financing a car?"
+  },
+  "cf795": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-negotiate-the-interest-rate-on-an-auto-loan-with-the-dealer-en-795/",
+   "org": "CFPB",
+   "title": "Can I negotiate a car loan interest rate with the dealer?"
+  },
+  "cf807": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/am-i-required-to-purchase-an-extended-warranty-or-guaranteed-asset-protection-gap-insurance-from-a-lender-or-dealer-to-get-an-auto-loan-en-807/",
+   "org": "CFPB",
+   "title": "Am I required to purchase an extended warranty, Guaranteed Asset Protection (GAP) insurance, or credit insurance from a lender or dealer to get an auto loan?"
+  },
+  "cf813": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/should-i-agree-to-co-sign-someone-elses-car-loan-en-813/",
+   "org": "CFPB",
+   "title": "Should I agree to co-sign someone else’s car loan?"
+  },
+  "cf825": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-manufacturers-warranty-and-an-extended-vehicle-warranty-or-service-contract-en-825/",
+   "org": "CFPB",
+   "title": "What are the differences between a manufacturer’s warranty and an extended vehicle warranty or service contract?"
+  },
+  "cf865": {
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-happens-if-my-car-is-repossessed-en-865/",
+   "org": "CFPB",
+   "title": "What happens if my car is repossessed?"
+  },
+  "cf_ev": {
+   "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/",
+   "org": "CFPB",
+   "title": "Help for renters"
+  },
+  "cf_nh": {
+   "url": "https://www.consumerfinance.gov/compliance/circulars/circular-2022-05-debt-collection-and-consumer-reporting-practices-involving-invalid-nursing-home-debts/",
+   "org": "CFPB",
+   "title": "Consumer Financial Protection Circular 2022-05: Debt collection and consumer reporting practices involving invalid nursing home debts"
+  },
+  "cisa_home": {
+   "url": "https://www.cisa.gov/news-events/news/home-network-security",
+   "org": "CISA",
+   "title": "Home Network Security"
+  },
+  "cisa_mfa": {
+   "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+   "org": "CISA",
+   "title": "Protect your accounts with MFA"
+  },
+  "cisa_phish": {
+   "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+   "org": "CISA",
+   "title": "Know how to spot phishing"
+  },
+  "cisa_pw": {
+   "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+   "org": "CISA",
+   "title": "Use strong passwords"
+  },
+  "cisa_upd": {
+   "url": "https://www.cisa.gov/secure-our-world/update-software",
+   "org": "CISA",
+   "title": "Keep your devices up to date"
+  },
+  "cms_bill": {
+   "url": "https://www.cms.gov/medical-bill-rights",
+   "org": "CMS",
+   "title": "Medical bill rights"
+  },
+  "cms_unins": {
+   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-medical-bill-rights/know-your-medical-bill-rights-when-not-using-insurance",
+   "org": "CMS",
+   "title": "Know your medical bill rights when not using insurance"
+  },
+  "cool": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/429.1",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 429.1 - The Rule"
+  },
+  "cool0": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/429.0",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 429.0 - Definitions"
+  },
+  "cosign": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/444.3",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 444.3 - Unfair or deceptive cosigner practices"
+  },
+  "doj1": {
+   "url": "https://www.justice.gov/elderjustice/financial-exploitation",
+   "org": "U.S. Department of Justice",
+   "title": "Financial exploitation"
+  },
+  "doj_elder": {
+   "url": "https://www.justice.gov/elderjustice/find-support-elder-abuse",
+   "org": "U.S. Department of Justice",
+   "title": "Find help or report abuse"
+  },
+  "efta": {
+   "url": "https://www.law.cornell.edu/cfr/text/12/1005.10",
+   "org": "Cornell Law School",
+   "title": "12 CFR § 1005.10 - Preauthorized transfers"
+  },
+  "en4": {
+   "url": "https://www.energy.gov/eere/solar/homeowners-guide-going-solar",
+   "org": "U.S. Department of Energy",
+   "title": "Homeowner’s Guide to Solar"
+  },
+  "eyerule": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/456.2",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 456.2 - Separation of examination and dispensing"
+  },
+  "faa": {
+   "url": "https://www.law.cornell.edu/uscode/text/9/402",
+   "org": "Cornell Law School",
+   "title": "9 U.S. Code § 402 - No validity or enforceability"
+  },
+  "fcba": {
+   "url": "https://www.law.cornell.edu/uscode/text/15/1666",
+   "org": "Cornell Law School",
+   "title": "15 U.S. Code § 1666 - Correction of billing errors"
+  },
+  "fda_age": {
+   "url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines",
+   "org": "FDA",
+   "title": "As You Age: You and Your Medicines"
+  },
+  "fda_pain": {
+   "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-about-pain-relievers-pets",
+   "org": "FDA",
+   "title": "Get the Facts about Pain Relievers for Pets"
+  },
+  "fda_talk": {
+   "url": "https://www.fda.gov/drugs/tips-seniors/stop-learn-go-tips-talking-your-pharmacist-learn-how-use-medicines-safely",
+   "org": "FDA",
+   "title": "Stop - Learn - Go: Tips for Talking with Your Pharmacist to Learn How to Use Medicines Safely"
+  },
+  "fda_xyl": {
+   "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
+   "org": "FDA",
+   "title": "Paws Off Xylitol; It's Dangerous for Dogs"
+  },
+  "fha10": {
+   "url": "https://www.law.cornell.edu/uscode/text/42/3610",
+   "org": "Cornell Law School",
+   "title": "42 U.S. Code § 3610 - Administrative enforcement; preliminary matters"
+  },
+  "fha17": {
+   "url": "https://www.law.cornell.edu/uscode/text/42/3617",
+   "org": "Cornell Law School",
+   "title": "42 U.S. Code § 3617 - Interference, coercion, or intimidation"
+  },
+  "finra_tc": {
+   "url": "https://www.finra.org/investors/learn-to-invest/brokerage-accounts/establish-trusted-contact",
+   "org": "FINRA",
+   "title": "Establish a trusted contact"
+  },
+  "flsa_sol": {
+   "url": "https://www.law.cornell.edu/uscode/text/29/255",
+   "org": "Cornell Law School",
+   "title": "29 U.S. Code § 255 - Statute of limitations"
+  },
+  "fun2": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/453.2",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 453.2 - Price disclosures"
+  },
+  "fun3": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/453.3",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 453.3 - Misrepresentations"
+  },
+  "fun4": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/453.4",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 453.4 - Required purchase of funeral goods or funeral services"
+  },
+  "heirs": {
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_jith_heirs_guide.pdf",
+   "org": "CFPB",
+   "title": "Planning for your home and heirs (guide)"
+  },
+  "hud_fair": {
+   "url": "https://www.hud.gov/helping-americans/fair-housing-act-overview",
+   "org": "HUD",
+   "title": "Housing Discrimination Under the Fair Housing Act"
+  },
+  "inv_ann": {
+   "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities",
+   "org": "Investor.gov",
+   "title": "Annuities"
+  },
+  "inv_check": {
+   "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional",
+   "org": "Investor.gov",
+   "title": "Check Out Your Investment Professional"
+  },
+  "inv_crypto": {
+   "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-watch-out-fraudulent-digital-asset-and-crypto-trading-websites",
+   "org": "Investor.gov",
+   "title": "Investor Alert: Watch Out for Fraudulent Digital Asset and “Crypto” Trading Websites"
+  },
+  "inv_flags": {
+   "url": "https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist",
+   "org": "Investor.gov",
+   "title": "Red Flags of Investment Fraud Checklist"
+  },
+  "inv_vann": {
+   "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/variable-annuities",
+   "org": "Investor.gov",
+   "title": "Variable Annuities"
+  },
+  "irs_dec": {
+   "url": "https://www.irs.gov/individuals/deceased-person",
+   "org": "IRS",
+   "title": "Deceased person"
+  },
+  "irs_home": {
+   "url": "https://www.irs.gov/taxtopics/tc701",
+   "org": "IRS",
+   "title": "Topic no. 701, Sale of your home"
+  },
+  "irs_solar": {
+   "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+   "org": "IRS",
+   "title": "Residential Clean Energy Credit"
+  },
+  "mag2": {
+   "url": "https://www.law.cornell.edu/uscode/text/15/2302",
+   "org": "Cornell Law School",
+   "title": "15 U.S. Code § 2302 - Rules governing contents of warranties"
+  },
+  "mag4": {
+   "url": "https://www.law.cornell.edu/uscode/text/15/2308",
+   "org": "Cornell Law School",
+   "title": "15 U.S. Code § 2308 - Implied warranties"
+  },
+  "mailorder": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/435.2",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 435.2 - Mail, Internet, or telephone order sales"
+  },
+  "med_aid": {
+   "url": "https://www.medicare.gov/basics/costs/help/medicaid",
+   "org": "Medicare.gov",
+   "title": "Medicaid"
+  },
+  "med_dent": {
+   "url": "https://www.medicare.gov/coverage/dental-services",
+   "org": "Medicare.gov",
+   "title": "Dental services"
+  },
+  "med_drughelp": {
+   "url": "https://www.medicare.gov/basics/costs/help/drug-costs",
+   "org": "Medicare.gov",
+   "title": "Help with drug costs"
+  },
+  "med_eye": {
+   "url": "https://www.medicare.gov/coverage/eye-exams-routine",
+   "org": "Medicare.gov",
+   "title": "Routine eye exams"
+  },
+  "med_hh": {
+   "url": "https://www.medicare.gov/coverage/home-health-services",
+   "org": "Medicare.gov",
+   "title": "Home Health Services Coverage"
+  },
+  "med_ltc": {
+   "url": "https://www.medicare.gov/coverage/long-term-care",
+   "org": "Medicare.gov",
+   "title": "Long Term Care Coverage"
+  },
+  "med_ment": {
+   "url": "https://www.medicare.gov/coverage/mental-health-care-outpatient",
+   "org": "Medicare.gov",
+   "title": "Outpatient Mental Health Coverage"
+  },
+  "med_pen": {
+   "url": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+   "org": "Medicare.gov",
+   "title": "Avoid late enrollment penalties"
+  },
+  "med_snf": {
+   "url": "https://www.medicare.gov/coverage/skilled-nursing-facility-care",
+   "org": "Medicare.gov",
+   "title": "SNF Care Coverage"
+  },
+  "med_start": {
+   "url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start",
+   "org": "Medicare.gov",
+   "title": "When does Medicare coverage start?"
+  },
+  "mv401": {
+   "url": "https://www.law.cornell.edu/cfr/text/49/375.401",
+   "org": "Cornell Law School",
+   "title": "49 CFR § 375.401 - Must I estimate charges?"
+  },
+  "mv403": {
+   "url": "https://www.law.cornell.edu/cfr/text/49/375.403",
+   "org": "Cornell Law School",
+   "title": "49 CFR § 375.403 - How must I provide a binding estimate?"
+  },
+  "mv407": {
+   "url": "https://www.law.cornell.edu/cfr/text/49/375.407",
+   "org": "Cornell Law School",
+   "title": "49 CFR § 375.407 - Under what circumstances must I relinquish possession of a collect-on-delivery shipment transported under a non-binding estimate?"
+  },
+  "nh15b": {
+   "url": "https://www.law.cornell.edu/uscode/text/42/1396r",
+   "org": "Cornell Law School",
+   "title": "42 U.S. Code § 1396r - Requirements for nursing facilities"
+  },
+  "nhtsa120": {
+   "url": "https://www.law.cornell.edu/uscode/text/49/30120",
+   "org": "Cornell Law School",
+   "title": "49 U.S. Code § 30120 - Remedies for defects and noncompliance"
+  },
+  "nimh_help": {
+   "url": "https://www.nimh.nih.gov/health/find-help",
+   "org": "NIMH",
+   "title": "Help for Mental Illnesses"
+  },
+  "odo": {
+   "url": "https://www.law.cornell.edu/cfr/text/49/580.5",
+   "org": "Cornell Law School",
+   "title": "49 CFR § 580.5 - Disclosure of odometer information"
+  },
+  "owbpa": {
+   "url": "https://www.law.cornell.edu/uscode/text/29/626",
+   "org": "Cornell Law School",
+   "title": "29 U.S. Code § 626 - Recordkeeping, investigation, and enforcement"
+  },
+  "r501": {
+   "url": "https://www.law.cornell.edu/cfr/text/26/1.501(r)-6",
+   "org": "Cornell Law School",
+   "title": "26 CFR § 1.501(r)-6 - Billing and collection"
+  },
+  "resc": {
+   "url": "https://www.law.cornell.edu/cfr/text/12/1026.23",
+   "org": "Cornell Law School",
+   "title": "12 CFR § 1026.23 - Right of rescission"
+  },
+  "rosca": {
+   "url": "https://www.law.cornell.edu/uscode/text/15/8403",
+   "org": "Cornell Law School",
+   "title": "15 U.S. Code § 8403 - Negative option marketing on the Internet"
+  },
+  "snap15": {
+   "url": "https://www.law.cornell.edu/cfr/text/7/273.15",
+   "org": "Cornell Law School",
+   "title": "7 CFR § 273.15 - Fair hearings"
+  },
+  "sol1": {
+   "url": "https://www.consumerfinance.gov/archive/newsroom/consumer-advisory-steer-clear-of-costly-and-complex-loans-for-solar-energy-installation/",
+   "org": "CFPB",
+   "title": "Consumer advisory on solar loans (2024, archived)"
+  },
+  "ss506": {
+   "url": "https://www.law.cornell.edu/cfr/text/20/404.506",
+   "org": "Cornell Law School",
+   "title": "20 CFR § 404.506 - When waiver may be applied and how to process the request"
+  },
+  "ss909": {
+   "url": "https://www.law.cornell.edu/cfr/text/20/404.909",
+   "org": "Cornell Law School",
+   "title": "20 CFR § 404.909 - How to request reconsideration"
+  },
+  "trustpdf": {
+   "url": "https://files.consumerfinance.gov/f/documents/cfpb_msem_help-for-trustees-cobrand_guide.pdf",
+   "org": "CFPB",
+   "title": "Help for trustees under a revocable living trust (guide)"
+  },
+  "ucc609": {
+   "url": "https://www.law.cornell.edu/ucc/9/9-609",
+   "org": "Cornell Law School",
+   "title": "§ 9-609. SECURED PARTY’S RIGHT TO TAKE POSSESSION AFTER DEFAULT"
+  },
+  "ucp": {
+   "url": "https://www.law.cornell.edu/wex/security_deposit",
+   "org": "Cornell Law School",
+   "title": "security deposit"
+  },
+  "usa_care": {
+   "url": "https://www.usa.gov/disability-caregiver",
+   "org": "USA.gov",
+   "title": "Get paid as a caregiver for a family member"
+  },
+  "usa_death": {
+   "url": "https://www.usa.gov/death-loved-one",
+   "org": "USA.gov",
+   "title": "Dealing with the death of a loved one"
+  },
+  "usa_evict": {
+   "url": "https://www.usa.gov/avoid-eviction",
+   "org": "USA.gov",
+   "title": "Avoid eviction"
+  },
+  "usa_freeze": {
+   "url": "https://www.usa.gov/credit-freeze",
+   "org": "USA.gov",
+   "title": "How to place or lift a security freeze on your credit report"
+  },
+  "usa_hdisc": {
+   "url": "https://www.usa.gov/housing-discrimination-complaints",
+   "org": "USA.gov",
+   "title": "Identify and complain about rental housing discrimination"
+  },
+  "usa_id": {
+   "url": "https://www.usa.gov/identity-theft",
+   "org": "USA.gov",
+   "title": "Identity theft"
+  },
+  "usa_imp": {
+   "url": "https://www.usa.gov/imposter-scams",
+   "org": "USA.gov",
+   "title": "Imposter scams"
+  },
+  "usa_legal": {
+   "url": "https://www.usa.gov/legal-aid",
+   "org": "USA.gov",
+   "title": "Find a lawyer for affordable legal aid"
+  },
+  "usa_mental": {
+   "url": "https://www.usa.gov/mental-health",
+   "org": "USA.gov",
+   "title": "Find help for mental health"
+  },
+  "usa_online": {
+   "url": "https://www.usa.gov/online-purchase-complaints",
+   "org": "USA.gov",
+   "title": "Where to file a complaint about an online purchase"
+  },
+  "usa_ot": {
+   "url": "https://www.usa.gov/overtime-pay",
+   "org": "USA.gov",
+   "title": "Overtime pay"
+  },
+  "usa_ssdeath": {
+   "url": "https://www.usa.gov/social-security-report-a-death",
+   "org": "USA.gov",
+   "title": "Report the death of a Social Security or Medicare beneficiary"
+  },
+  "usa_tenant": {
+   "url": "https://www.usa.gov/tenant-rights",
+   "org": "USA.gov",
+   "title": "How to file a complaint against a landlord"
+  },
+  "usa_unemp": {
+   "url": "https://www.usa.gov/unemployment-benefits",
+   "org": "USA.gov",
+   "title": "Unemployment benefits"
+  },
+  "usa_util": {
+   "url": "https://www.usa.gov/help-with-utility-bills",
+   "org": "USA.gov",
+   "title": "Help with utility bills"
+  },
+  "usc3": {
+   "url": "https://www.uscis.gov/avoid-scams/common-scams",
+   "org": "USCIS",
+   "title": "Common Scams"
+  },
+  "usc4": {
+   "url": "https://www.uscis.gov/avoid-scams/find-legal-services",
+   "org": "USCIS",
+   "title": "Legal Services"
+  },
+  "usedcar": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/455.2",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 455.2 - window form"
+  },
+  "val": {
+   "url": "https://www.law.cornell.edu/uscode/text/15/1692g",
+   "org": "Cornell Law School",
+   "title": "15 U.S. Code § 1692g - Validation of debts"
+  },
+  "vawa": {
+   "url": "https://www.law.cornell.edu/uscode/text/34/12491",
+   "org": "Cornell Law School",
+   "title": "34 U.S. Code § 12491 - Housing protections for victims of domestic violence, dating violence, sexual assault, and stalking"
+  },
+  "wexf": {
+   "url": "https://www.law.cornell.edu/wex/fourth_amendment",
+   "org": "Cornell Law School",
+   "title": "Fourth Amendment"
+  },
+  "wexhab": {
+   "url": "https://www.law.cornell.edu/wex/implied_warranty_of_habitability",
+   "org": "Cornell Law School",
+   "title": "implied warranty of habitability"
+  },
+  "wexlemon": {
+   "url": "https://www.law.cornell.edu/wex/lemon_law",
+   "org": "Cornell Law School",
+   "title": "lemon law"
+  },
+  "wexli": {
+   "url": "https://www.law.cornell.edu/wex/mechanic%27s_lien",
+   "org": "Cornell Law School",
+   "title": "mechanic's lien"
+  },
+  "wexm": {
+   "url": "https://www.law.cornell.edu/wex/miranda_warning",
+   "org": "Cornell Law School",
+   "title": "Miranda warning"
+  },
+  "wexnc": {
+   "url": "https://www.law.cornell.edu/wex/covenant_not_to_compete",
+   "org": "Cornell Law School",
+   "title": "covenant not to compete"
+  },
+  "wexpr": {
+   "url": "https://www.law.cornell.edu/wex/probate",
+   "org": "Cornell Law School",
+   "title": "probate"
+  },
+  "wexsc": {
+   "url": "https://www.law.cornell.edu/wex/small_claims_court",
+   "org": "Cornell Law School",
+   "title": "small claims court"
+  },
+  "wextr": {
+   "url": "https://www.law.cornell.edu/wex/trustee",
+   "org": "Cornell Law School",
+   "title": "trustee"
+  }
+ },
+ "guides": {
+  "cat-02": {
+   "intro": "Your pharmacist can check your medicines for problems and look for a lower price. You can just ask.",
+   "say": "Before I pay, is there a cheaper option, and is it safe with everything else I take?",
+   "do": [
+    {
+     "text": "Write one list of everything you take: prescriptions, store-bought medicines, vitamins and herbals.",
+     "source": "fda_age"
+    },
+    {
+     "text": "Tell every pharmacy you use about all of your medicines, even within the same chain.",
+     "source": "fda_talk"
+    },
+    {
+     "text": "Ask for a full medicine review if you take several medicines, or if anything has changed since the last one."
+    },
+    {
+     "text": "Compare the cash price with your insurance price, and check more than one pharmacy."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is a generic available? Are there any coupons that lower my share?",
+     "source": "fda_talk"
+    },
+    {
+     "text": "What is this for, and how and when do I take it?",
+     "source": "fda_talk"
+    },
+    {
+     "text": "What serious side effects should I watch for, and what do I do if I get one?",
+     "source": "fda_talk"
+    },
+    {
+     "text": "Can I stop if I feel better?",
+     "source": "fda_talk"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Medicare's \"Extra Help\" program lowers drug plan costs. In 2026 the income limit in most states is $23,940 for one person and $32,460 for a married couple.",
+     "source": "med_drughelp"
+    },
+    {
+     "text": "Savings and other resources count too. The 2026 limits are $18,090 for one person and $36,100 for a couple.",
+     "source": "med_drughelp"
+    },
+    {
+     "text": "Your free State Health Insurance Assistance Program can help you apply.",
+     "source": "med_drughelp"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A pill looks different from last time and no one told you why. Ask before you take it."
+    },
+    {
+     "text": "You want to crush or split a tablet. Ask first.",
+     "source": "fda_age"
+    },
+    {
+     "text": "You are thinking of skipping doses because of the price. Call the pharmacist or doctor first and say so."
+    }
+   ],
+   "routes": [
+    "medicare",
+    "local"
+   ]
+  },
+  "cat-03": {
+   "intro": "Do not pay a confusing medical bill right away. Get the details first, then ask about financial help.",
+   "say": "Please send me an itemized bill and your financial assistance application before I pay anything.",
+   "do": [
+    {
+     "text": "Ask for an itemized bill that lists every charge."
+    },
+    {
+     "text": "If you have insurance, compare the bill with the \"explanation of benefits\" from your plan. That paper is not a bill."
+    },
+    {
+     "text": "Ask about financial assistance before you agree to a payment plan or a medical credit card.",
+     "source": "cf1827"
+    },
+    {
+     "text": "Write down each call: the date, the name, and what they said."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Was this sent to my insurance? What did they pay, and why?"
+    },
+    {
+     "text": "Can you put this account on hold while I question it?"
+    },
+    {
+     "text": "Do you have a no-interest payment plan?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "With most health insurance, federal law limits surprise bills for emergency care, even when the hospital is out of network.",
+     "source": "cf2123"
+    },
+    {
+     "text": "It also covers some non-emergency care tied to a visit at an in-network hospital, and air ambulances.",
+     "source": "cms_bill"
+    },
+    {
+     "text": "Not using insurance? You can ask for a written estimate. If one provider's bill is at least $400 above that provider's estimate, you may be able to dispute it.",
+     "source": "cms_unins"
+    },
+    {
+     "text": "Tax-exempt hospitals must wait at least 120 days after the first bill before harsher collection steps, such as reporting the debt or suing.",
+     "source": "r501"
+    },
+    {
+     "text": "The federal No Surprises help line is 1-800-985-3059.",
+     "source": "cms_bill"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A form that asks you to give up your protections and pay more for out-of-network care. You do not have to sign if you had no choice of provider.",
+     "source": "cf2123"
+    },
+    {
+     "text": "Someone at the desk signs you up for a credit card when you asked for a payment plan."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal"
+   ],
+   "varies": "Ground ambulance bills and extra billing protections depend on your state."
+  },
+  "cat-04": {
+   "intro": "Medicare has sign-up windows. Missing yours can cost you more every month, so check your dates first.",
+   "say": "What is my enrollment deadline, and will I owe a penalty? Please tell me where that is written.",
+   "do": [
+    {
+     "text": "Find the month you turn 65 and mark the three months before and after it."
+    },
+    {
+     "text": "Still working, or covered by a spouse's job? Ask Medicare whether that coverage lets you wait without a penalty."
+    },
+    {
+     "text": "Get free, one-on-one help from your State Health Insurance Assistance Program. Call 1-800-MEDICARE and ask for yours.",
+     "source": "med_drughelp"
+    }
+   ],
+   "ask": [
+    {
+     "text": "Which parts do I need, and what will each one cost each month?"
+    },
+    {
+     "text": "Are my doctors and medicines covered by this plan next year?"
+    },
+    {
+     "text": "For long-term care: what does Medicaid cover in my state, and what are the income and asset limits?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Your first window lasts 7 months: it starts 3 months before you turn 65 and ends 3 months after the month you turn 65.",
+     "source": "med_start"
+    },
+    {
+     "text": "The Part B penalty is an extra 10% for each full year you could have signed up but didn't. For most people it lasts for life.",
+     "source": "med_pen"
+    },
+    {
+     "text": "If you missed it, you can sign up January 1 to March 31. Coverage starts the month after you sign up.",
+     "source": "med_start"
+    },
+    {
+     "text": "Medicare does not pay for long-term care, such as ongoing help with bathing and dressing.",
+     "source": "med_ltc"
+    },
+    {
+     "text": "Medicaid is a separate program for people with limited income. It can cover nursing home care. Each state sets its own rules.",
+     "source": "med_aid"
+    },
+    {
+     "text": "Medicare may cover short skilled nursing stays. After the deductible you pay $0 for days 1 to 20. For days 21 to 100 you pay $217 a day in 2026, or $222 in 2027. After that you pay everything.",
+     "source": "med_snf"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A hospital stay \"under observation\". It does not count toward the 3 inpatient days Medicare usually requires before it covers skilled nursing. Ask: \"Am I admitted as an inpatient?\"",
+     "source": "med_snf"
+    },
+    {
+     "text": "Anyone who says you must give away money or your home to get Medicaid. Talk to an elder law attorney first. Gifts can delay coverage."
+    }
+   ],
+   "routes": [
+    "medicare",
+    "eldercare",
+    "legal"
+   ],
+   "varies": "Medicaid limits, home care programs and nursing home rules are set by each state."
+  },
+  "cat-05": {
+   "intro": "Most dental work is not an emergency. Take the treatment plan home, compare prices, and read any financing before you sign.",
+   "say": "Please print the treatment plan with a price for each item. I'll decide after I read it.",
+   "do": [
+    {
+     "text": "Ask for a written plan that shows what must be done now, what can wait, and the price of each step."
+    },
+    {
+     "text": "Get a second opinion on big work such as crowns, implants or several fillings at once."
+    },
+    {
+     "text": "Ask your plan for a written \"pre-treatment estimate\" so you know your share first."
+    },
+    {
+     "text": "Ask about dental schools and community health centers. They often charge less."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What happens if I wait six months?"
+    },
+    {
+     "text": "Is there a less costly treatment that would also work?"
+    },
+    {
+     "text": "What is the price if I pay cash, and what is it through my insurance?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Medicare does not cover most dental care, including cleanings, fillings, dentures and implants.",
+     "source": "med_dent"
+    },
+    {
+     "text": "Medicare does not cover routine eye exams for glasses. Some Medicare Advantage plans do.",
+     "source": "med_eye"
+    },
+    {
+     "text": "Your eye doctor must give you your glasses prescription right after the exam, before trying to sell you glasses, even if you don't ask.",
+     "source": "eyerule"
+    },
+    {
+     "text": "They cannot charge an extra fee to release it. You can buy your glasses anywhere.",
+     "source": "eyerule"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"No interest\" financing. If you are late, or a balance is left when the offer ends, you may owe a lot of interest.",
+     "source": "cf1827"
+    },
+    {
+     "text": "Being asked to sign for a credit card while you are in the chair."
+    },
+    {
+     "text": "Severe pain, swelling in the face, fever, or trouble breathing or swallowing. Get care right away. Call 911 if you can't breathe or swallow."
+    }
+   ],
+   "routes": [
+    "local",
+    "medicare"
+   ]
+  },
+  "cat-06": {
+   "intro": "Help is available, and you do not need to be sure it is \"serious enough\". In a crisis, call or text 988 now.",
+   "say": "I need an appointment for my mental health. What is the soonest opening, and what will it cost me?",
+   "do": [
+    {
+     "text": "In danger or thinking about suicide? Call or text 988, any time. If life is at risk, call 911.",
+     "source": "nimh_help"
+    },
+    {
+     "text": "If it is not a crisis, start with your regular doctor. They can check for physical causes and refer you."
+    },
+    {
+     "text": "Call the number on your insurance card and ask for a list of therapists who are taking new patients."
+    },
+    {
+     "text": "No insurance? Look for free or low-cost treatment through the federal agency SAMHSA.",
+     "source": "usa_mental"
+    }
+   ],
+   "ask": [
+    {
+     "text": "Are you licensed, and have you treated what I am dealing with?"
+    },
+    {
+     "text": "Do you take my insurance? What will each visit cost me?"
+    },
+    {
+     "text": "Do you offer phone or video visits?"
+    },
+    {
+     "text": "What should I do if I get worse between visits?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Veterans can call 988 and press 1, or text 838255. You do not need to be enrolled in VA care.",
+     "source": "nimh_help"
+    },
+    {
+     "text": "After a disaster, call or text 1-800-985-5990 for crisis counseling, 24 hours a day.",
+     "source": "nimh_help"
+    },
+    {
+     "text": "For domestic violence, the national hotline is 1-800-799-7233.",
+     "source": "usa_mental"
+    },
+    {
+     "text": "Medicare Part B covers counseling and other outpatient mental health care.",
+     "source": "med_ment"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Someone talks about wanting to die, being a burden, or having no reason to live. Ask them directly, stay with them, and call 988."
+    },
+    {
+     "text": "Stopping a medicine suddenly because you feel better or worse. Call the prescriber first."
+    },
+    {
+     "text": "A treatment center that offers gifts, free travel or cash to sign up."
+    }
+   ],
+   "routes": [
+    "crisis",
+    "local"
+   ]
+  },
+  "cat-07": {
+   "intro": "Do not sign nursing home papers at the door. A home cannot make you promise to pay another person's bill.",
+   "say": "I am signing only as my family member's representative. I do not agree to pay from my own money.",
+   "do": [
+    {
+     "text": "Ask for a full copy of the contract and take it home, or to a lawyer, before signing."
+    },
+    {
+     "text": "Look for the words \"responsible party\", \"guarantor\" and \"arbitration\". Ask what each one means for you."
+    },
+    {
+     "text": "If you hold power of attorney, sign the resident's name \"by\" you \"as agent\". Do not sign only your own name."
+    },
+    {
+     "text": "Keep copies of everything, including the price list."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What does the daily rate include, and what costs extra?"
+    },
+    {
+     "text": "Do you accept Medicaid, and what happens when private money runs out?"
+    },
+    {
+     "text": "Can I cross out the arbitration section? Is it required for admission?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A nursing home that takes Medicare or Medicaid cannot require a relative or friend to guarantee payment as a condition of moving in or staying.",
+     "source": "nh15b"
+    },
+    {
+     "text": "A contract term that breaks that rule is illegal and cannot be enforced.",
+     "source": "cf_nh"
+    },
+    {
+     "text": "A home must usually give at least 30 days' written notice before moving a resident out. There are exceptions, such as urgent medical needs.",
+     "source": "nh15b"
+    },
+    {
+     "text": "The resident has the right to appeal a transfer or discharge.",
+     "source": "nh15b"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A bill or collection letter sent to you, not the resident, for their care. Get legal help before you pay.",
+     "source": "cf_nh"
+    },
+    {
+     "text": "\"You have to take them home today.\" Ask for the notice in writing, and call the ombudsman."
+    },
+    {
+     "text": "A hospital or home that says you must sign right now or lose the bed."
+    }
+   ],
+   "routes": [
+    "eldercare",
+    "legal",
+    "medicare"
+   ],
+   "varies": "Medicaid rules and the appeal process are run by your state. Your long-term care ombudsman is free and works for residents. The Eldercare Locator can connect you."
+  },
+  "cat-08": {
+   "intro": "You do not need proof to ask for help. If someone is in danger now, call 911.",
+   "say": "I am worried about an older adult. I want to report possible abuse. What happens after I report?",
+   "do": [
+    {
+     "text": "If anyone is in danger, call 911."
+    },
+    {
+     "text": "Report it to Adult Protective Services. The Eldercare Locator, 1-800-677-1116, can find your local office.",
+     "source": "doj_elder"
+    },
+    {
+     "text": "Talk with the person alone, in private. Listen, stay calm, and believe them."
+    },
+    {
+     "text": "If money is involved, call the bank's fraud department and ask them to watch or hold the account."
+    },
+    {
+     "text": "Write down dates, amounts, names and what you saw. Keep copies of papers."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the person: Do you feel safe at home? Is anyone taking your money or keeping you from calling people?"
+    },
+    {
+     "text": "To the bank: Who else can use this account? What has changed lately?"
+    },
+    {
+     "text": "To Adult Protective Services: Can I report without giving my name?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Someone with power of attorney must use the money for the older person. Using it for themselves is abuse of that power.",
+     "source": "doj1"
+    },
+    {
+     "text": "Theft in a nursing home, or being pushed to add staff to a bank account, counts too.",
+     "source": "doj1"
+    },
+    {
+     "text": "The National Elder Fraud Hotline is 833-372-8311, Monday to Friday, 10 a.m. to 6 p.m. Eastern.",
+     "source": "doj_elder"
+    },
+    {
+     "text": "Anyone who manages another person's money by law must act for that person's benefit, not their own.",
+     "source": "cf1769"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Bills go unpaid even though there is money to pay them."
+    },
+    {
+     "text": "A new friend or caregiver speaks for the person, or will not leave you alone with them."
+    },
+    {
+     "text": "Sudden changes to a will, deed, bank account or power of attorney."
+    },
+    {
+     "text": "Bruises, weight loss, poor hygiene or fear around one person."
+    }
+   ],
+   "routes": [
+    "eldercare",
+    "elderFraud",
+    "legal"
+   ],
+   "varies": "Who must report, and what happens next, depends on your state."
+  },
+  "cat-09": {
+   "intro": "Read the full contract and the fee list before you pay a deposit. The advertised price is rarely the whole price.",
+   "say": "Please give me the contract and the full fee schedule to take home. I won't pay a deposit today.",
+   "do": [
+    {
+     "text": "Visit at least twice, once without an appointment. Go at mealtime or on a weekend."
+    },
+    {
+     "text": "Ask for the last state inspection report, and look up complaints with your state's licensing agency."
+    },
+    {
+     "text": "Have a lawyer or a trusted person read the contract before you sign."
+    },
+    {
+     "text": "Work out how long the money will last if the price goes up each year."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What does the monthly fee include? Please list everything that costs extra."
+    },
+    {
+     "text": "How much have fees gone up in each of the last three years?"
+    },
+    {
+     "text": "What care needs would mean my family member has to move out? Who decides?"
+    },
+    {
+     "text": "How many staff are here overnight?"
+    },
+    {
+     "text": "What is refundable if we leave, or if they pass away?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Medicare does not pay for most long-term care, including non-medical care in assisted living.",
+     "source": "med_ltc"
+    },
+    {
+     "text": "You may qualify for help through Medicaid if you meet your state's rules, or you may have private long-term care insurance.",
+     "source": "med_ltc"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A large \"community fee\" that is not refundable."
+    },
+    {
+     "text": "Care levels or points that raise the price without a new signature from you."
+    },
+    {
+     "text": "A clause that lets them move someone out with little notice."
+    },
+    {
+     "text": "A free placement service that shows you only a few places. Ask who pays them."
+    }
+   ],
+   "routes": [
+    "eldercare",
+    "local",
+    "legal"
+   ],
+   "varies": "Licensing, eviction rules and Medicaid help for assisted living are different in every state."
+  },
+  "cat-10": {
+   "intro": "Being worn out does not mean you are failing. Ask for one specific kind of help this week.",
+   "say": "I need help with one thing: can you stay with Mom on Thursday from 1 to 4?",
+   "do": [
+    {
+     "text": "Write down every task you do in a week. Circle the ones someone else could do."
+    },
+    {
+     "text": "Give each person one clear job, with a day and a time."
+    },
+    {
+     "text": "Call the Eldercare Locator, 1-800-677-1116, and ask for the caregiver support program near you. It can include breaks from care, training and counseling.",
+     "source": "acl_care"
+    },
+    {
+     "text": "Tell your own doctor that you are a caregiver and how you are sleeping and eating."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What respite care (short breaks) is available here, and is there a cost or a waiting list?"
+    },
+    {
+     "text": "Can I be paid for the care I give through our state's Medicaid program?",
+     "source": "usa_care"
+    },
+    {
+     "text": "Does our long-term care insurance pay family caregivers?",
+     "source": "usa_care"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If the person is a veteran, the VA has programs that may help pay for care at home.",
+     "source": "usa_care"
+    },
+    {
+     "text": "Some states have paid family leave. Your state labor office can tell you.",
+     "source": "usa_care"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You are always angry, not sleeping, drinking more, or making mistakes with medicines. Those are signs you need a break now."
+    },
+    {
+     "text": "You are afraid you might hurt yourself or the person you care for. Step away, make sure they are safe, and call or text 988."
+    }
+   ],
+   "routes": [
+    "eldercare",
+    "local",
+    "crisis"
+   ]
+  },
+  "cat-11": {
+   "intro": "A power of attorney gives someone real control of your money or care. Choose the person carefully, and choose while you are well.",
+   "say": "I want a lawyer who works for me, not for my agent, to explain this before I sign.",
+   "do": [
+    {
+     "text": "Pick someone honest who handles their own money well and will do what you want."
+    },
+    {
+     "text": "Name a backup person in case your first choice can't serve."
+    },
+    {
+     "text": "Spell out limits, such as no gifts, no changes to beneficiaries, and no selling the house without a second person's approval."
+    },
+    {
+     "text": "Require the agent to report regularly to another person you trust.",
+     "source": "cf1149"
+    },
+    {
+     "text": "Give a copy to your bank ahead of time.",
+     "source": "cf1151"
+    }
+   ],
+   "ask": [
+    {
+     "text": "Does this start now, or only if I can't decide for myself?"
+    },
+    {
+     "text": "Does it cover money, health care, or both? In many states those are separate papers."
+    },
+    {
+     "text": "What can my agent not do?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "\"Durable\" means it stays in effect even if you can no longer make decisions.",
+     "source": "cf1149"
+    },
+    {
+     "text": "You can change your mind and cancel it.",
+     "source": "cf1149"
+    },
+    {
+     "text": "An agent must act only in your best interest.",
+     "source": "cf1769"
+    },
+    {
+     "text": "Without one, your family may have to go to court to have a guardian named. That can be slow, costly and public.",
+     "source": "cf1149"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Someone brings you a form and a notary and wants it signed today."
+    },
+    {
+     "text": "The person who wants the power is the one who picked the lawyer."
+    },
+    {
+     "text": "Your agent spends your money on themself, or makes gifts you did not approve.",
+     "source": "cf1149"
+    }
+   ],
+   "routes": [
+    "legal",
+    "eldercare"
+   ],
+   "varies": "To cancel, put it in writing while you are able to decide, tell your agent, and tell every bank or office that has a copy. The exact steps and forms depend on your state."
+  },
+  "cat-12": {
+   "intro": "Start with the falls and fire risks in the home, then decide who does what, and who steps in when they can't.",
+   "say": "Before you start, I need your license or ID, two references I can call, and the price in writing.",
+   "do": [
+    {
+     "text": "Walk through each room. Clear loose rugs, cords and clutter from the floor."
+    },
+    {
+     "text": "Put grab bars by the toilet and in the shower, a non-slip mat in the tub, and rails on both sides of the stairs."
+    },
+    {
+     "text": "Add a lamp or nightlight between the bed and the bathroom. Test smoke and carbon monoxide alarms."
+    },
+    {
+     "text": "Ask the doctor or pharmacist whether any medicine causes dizziness."
+    },
+    {
+     "text": "Write a one-page plan: who visits, who drives, who pays bills, who has a key, and who to call at 2 a.m."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To an agency: Do you run background checks? Who comes if the helper is sick?"
+    },
+    {
+     "text": "To an agency: Is there a minimum number of hours? What does it cost at night and on weekends?"
+    },
+    {
+     "text": "To the doctor: Can you order a home safety visit by an occupational therapist?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Medicare can cover part-time skilled nursing and therapy at home if you are homebound and a provider orders it.",
+     "source": "med_hh"
+    },
+    {
+     "text": "Medicare does not cover round-the-clock care at home, meal delivery, or personal care when that is the only help you need.",
+     "source": "med_hh"
+    },
+    {
+     "text": "A local Area Agency on Aging may help with meals, day programs and care referrals.",
+     "source": "usa_care"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A helper asks for a loan, your bank card, or to be added to an account."
+    },
+    {
+     "text": "New bruises, spoiled food, unopened mail, missed medicine or getting lost. The plan needs to change."
+    },
+    {
+     "text": "Paying a helper in cash with no records. Household employer tax rules may apply, so ask a tax professional."
+    }
+   ],
+   "routes": [
+    "eldercare",
+    "local",
+    "medicare"
+   ]
+  },
+  "cat-13": {
+   "intro": "Not everyone needs a trust. Know what problem you want to solve before you pay for one.",
+   "say": "What would happen in my state if I had only a will? What does a trust fix that a will doesn't?",
+   "do": [
+    {
+     "text": "List what you own, how each thing is titled, and who is named as beneficiary."
+    },
+    {
+     "text": "Meet with an estate lawyer who is licensed in your state. Ask for a flat price in writing."
+    },
+    {
+     "text": "Name a person you trust, and a backup, to carry out your plan."
+    },
+    {
+     "text": "Tell that person where the signed originals are kept."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is the total cost, including moving my house and accounts into the trust?"
+    },
+    {
+     "text": "Who changes the titles, you or me? When will it be finished?"
+    },
+    {
+     "text": "Would beneficiary forms or a transfer-on-death deed do the job for less?"
+    },
+    {
+     "text": "What will it cost to make changes later?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "One reason for a living trust is to avoid probate, the court process after a death.",
+     "source": "cf1775"
+    },
+    {
+     "text": "You can usually be your own trustee while you are alive, and name a successor to take over.",
+     "source": "cf1775"
+    },
+    {
+     "text": "A trust usually costs more and is more complicated to set up than a standard will.",
+     "source": "heirs"
+    },
+    {
+     "text": "A trust can also let someone you name manage the money if you become unable to.",
+     "source": "cf1775"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A trust only controls what is moved into it. If the house or accounts were never retitled, the trust may not help."
+    },
+    {
+     "text": "Anyone who says a basic living trust will cut your taxes, or protect your money from nursing home costs. Ask a lawyer who is not selling it."
+    },
+    {
+     "text": "A one-size package sold at a seminar, by phone, or at your door."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Signing rules, probate costs, and whether transfer-on-death deeds are allowed depend on your state."
+  },
+  "cat-14": {
+   "intro": "Probate is the court process that settles an estate. Many small estates can use a shorter process, so ask the court first.",
+   "say": "Does this estate qualify for the small-estate process? What forms and deadlines apply?",
+   "do": [
+    {
+     "text": "Find the original will. Do not write on it or remove the staples."
+    },
+    {
+     "text": "Order several certified copies of the death certificate."
+    },
+    {
+     "text": "Call the probate court in the county where the person lived. Ask about the small-estate process and deadlines for filing the will."
+    },
+    {
+     "text": "Open a separate estate account. Never mix estate money with your own."
+    },
+    {
+     "text": "Do not hand out money or belongings until debts, taxes and court rules are handled."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the court: Is there a self-help center or a simple checklist?"
+    },
+    {
+     "text": "To a lawyer: Do you charge by the hour, a flat fee or a percentage? What is the likely total?"
+    },
+    {
+     "text": "Which things pass outside probate, such as joint accounts or accounts with a named beneficiary?"
+    },
+    {
+     "text": "To the court: How long does a simple estate usually take here?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The executor named in the will collects the property, pays debts and taxes, and gives out what is left, under court supervision.",
+     "source": "wexpr"
+    },
+    {
+     "text": "If there is no executor, the court appoints someone.",
+     "source": "wexpr"
+    },
+    {
+     "text": "The person in charge must also file the final tax returns.",
+     "source": "irs_dec"
+    },
+    {
+     "text": "In some states, a \"transfer on death\" deed passes your home to the person you name without probate or a trust. Many states don't allow it.",
+     "source": "heirs"
+    },
+    {
+     "text": "A living trust can keep a home out of probate, but it costs more to set up than a will.",
+     "source": "heirs"
+    },
+    {
+     "text": "Relatives usually do not have to pay a dead person's debts from their own money. There are exceptions, such as a loan you cosigned.",
+     "source": "cf1469"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Relatives take things from the house \"before probate\". Make a list, take photos, and change the locks if you are in charge."
+    },
+    {
+     "text": "Someone offers quick cash for the house or for your share of the inheritance."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Time, cost, small-estate limits and deadlines are all set by state law."
+  },
+  "cat-15": {
+   "intro": "Take the free meal, not the contract. Never sign estate papers or move savings at a seminar or on a follow-up visit.",
+   "say": "I don't sign anything at a presentation. Give me the papers and I'll have my own lawyer read them.",
+   "do": [
+    {
+     "text": "Leave without giving your address, bank details or Social Security number."
+    },
+    {
+     "text": "Look up the lawyer with your state bar. If no lawyer will meet with you and sign off on the work, walk away."
+    },
+    {
+     "text": "Check anyone who suggests moving investments, free, at Investor.gov.",
+     "source": "inv_check"
+    },
+    {
+     "text": "Already signed? Call a lawyer today. You may have only a few days to cancel."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Who is the lawyer, and will they meet with me in person?"
+    },
+    {
+     "text": "Who moves my house and accounts into the trust? Is that in the price?"
+    },
+    {
+     "text": "What do you earn if I buy an annuity or insurance?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If you buy goods or services at a hotel, restaurant or your home, a federal rule may give you until midnight of the third business day to cancel.",
+     "source": "cool"
+    },
+    {
+     "text": "That federal rule does not cover the sale of insurance. Annuities have their own state \"free look\" period.",
+     "source": "cool0"
+    },
+    {
+     "text": "The free look period for an annuity is usually 10 to 30 days after you receive the contract.",
+     "source": "inv_ann"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They scare you about probate, taxes or nursing homes, then offer one product that fixes all of it."
+    },
+    {
+     "text": "The trust is a way to see your accounts. Next comes a push to buy an annuity."
+    },
+    {
+     "text": "You paid for a trust, but nobody moved anything into it. It may be close to useless until that is done."
+    },
+    {
+     "text": "\"This price is only good tonight.\""
+    }
+   ],
+   "routes": [
+    "legal",
+    "aarp",
+    "ftc"
+   ]
+  },
+  "cat-16": {
+   "intro": "Start with paper, not an argument. Ask the trustee in writing for a copy of the trust and an accounting.",
+   "say": "Please send me a copy of the trust and a full accounting of what came in and what was paid out. I'd like it in writing by [date].",
+   "do": [
+    {
+     "text": "Send a short, polite written request, and keep a copy."
+    },
+    {
+     "text": "Write a timeline of what happened, with dates and amounts."
+    },
+    {
+     "text": "If money may be disappearing, see a trust lawyer right away. A court can step in, and deadlines can be short."
+    },
+    {
+     "text": "If you are the trustee, keep every receipt, and don't borrow from the trust or pay yourself without checking the rules."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To a lawyer: What am I entitled to see as a beneficiary in this state?"
+    },
+    {
+     "text": "To a lawyer: What is my deadline to object?"
+    },
+    {
+     "text": "To the family: Would everyone agree to a neutral mediator before we go to court?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A trustee may not use trust property for their own benefit.",
+     "source": "wextr"
+    },
+    {
+     "text": "When there are several beneficiaries, the trustee should treat them impartially.",
+     "source": "wextr"
+    },
+    {
+     "text": "A successor trustee can act only when the earlier trustee can no longer serve.",
+     "source": "cf1775"
+    },
+    {
+     "text": "Good records, and keeping trust money separate from their own, are part of a trustee's job.",
+     "source": "trustpdf"
+    }
+   ],
+   "watch": [
+    {
+     "text": "The trustee won't answer, says \"trust me\", or won't show statements."
+    },
+    {
+     "text": "Trust property is sold to the trustee, or to a friend, at a low price."
+    },
+    {
+     "text": "You are asked to sign a release before you see the numbers. Don't sign until a lawyer has read it."
+    }
+   ],
+   "routes": [
+    "legal",
+    "eldercare"
+   ],
+   "varies": "Your right to see the trust, and your time limits, depend on state law and on the trust itself."
+  },
+  "cat-17": {
+   "intro": "You can choose only what you want. The funeral home must give you a price list that is yours to keep.",
+   "say": "Please give me your General Price List. I want to choose items one at a time, not a package.",
+   "do": [
+    {
+     "text": "Call or visit at least two or three funeral homes and compare the same items."
+    },
+    {
+     "text": "Bring someone who is less upset than you are, and set a spending limit before you go."
+    },
+    {
+     "text": "Get the final itemized statement and read it before you pay."
+    },
+    {
+     "text": "For a prepaid plan, ask where the money is held and get the answer in writing."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is the price of direct cremation or immediate burial, with everything included?"
+    },
+    {
+     "text": "Which of these charges can I say no to?"
+    },
+    {
+     "text": "Prepaid: What happens if I move, cancel, or your business closes? Is the price locked in?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "They must give you a printed price list to keep when you ask in person about services or prices.",
+     "source": "fun2"
+    },
+    {
+     "text": "They must give you prices over the phone.",
+     "source": "fun2"
+    },
+    {
+     "text": "They can't make you buy one item to get another, with limited exceptions.",
+     "source": "fun4"
+    },
+    {
+     "text": "They can't require a casket for direct cremation.",
+     "source": "fun4"
+    },
+    {
+     "text": "Embalming is not required by law except in certain special cases.",
+     "source": "fun3"
+    },
+    {
+     "text": "They must show you a casket price list before showing you caskets.",
+     "source": "fun2"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Being shown only the costly caskets. Ask to see the whole list."
+    },
+    {
+     "text": "\"The law requires it.\" Ask which law, and get that in writing."
+    },
+    {
+     "text": "Pressure to decide in the first hour. You can take time to compare."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local",
+    "legal"
+   ],
+   "varies": "Rules for prepaid funeral money, and for refunds, are set by each state."
+  },
+  "cat-18": {
+   "intro": "The name on a beneficiary form usually decides who gets that account, even if the will says something else.",
+   "say": "Please confirm in writing who is listed as beneficiary on this account.",
+   "do": [
+    {
+     "text": "Check the beneficiary on every retirement account, life insurance policy and bank account. Do it again after a marriage, divorce, birth or death."
+    },
+    {
+     "text": "Name a backup beneficiary on each one."
+    },
+    {
+     "text": "After a death, gather the will or trust, account statements, insurance policies, deeds, and the last tax return."
+    },
+    {
+     "text": "Order certified copies of the death certificate. Many offices will ask for one.",
+     "source": "usa_death"
+    },
+    {
+     "text": "Before a disagreement grows, put the facts in one shared document that everyone can see."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the plan or insurer: What do you need from me to pay this claim?"
+    },
+    {
+     "text": "To a tax professional: If I inherit a retirement account, how fast must I take the money out?"
+    },
+    {
+     "text": "To the family: What matters most to each of us, the item or the memory?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Social Security needs to be told about the death. Give the funeral director the person's Social Security number so they can report it.",
+     "source": "usa_ssdeath"
+    },
+    {
+     "text": "Someone must file the person's final tax return.",
+     "source": "irs_dec"
+    },
+    {
+     "text": "Without a will, state law decides who gets the property.",
+     "source": "heirs"
+    }
+   ],
+   "watch": [
+    {
+     "text": "An ex-spouse is still named on an old account."
+    },
+    {
+     "text": "Someone wants you to sign away your share quickly."
+    },
+    {
+     "text": "A letter or call says you inherited money from a stranger and must pay a fee. That is a scam."
+    },
+    {
+     "text": "Taking money from an inherited retirement account before you know the tax cost."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Rights of spouses and children, and rules after divorce, depend on your state and the type of account."
+  },
+  "cat-25": {
+   "intro": "Don't tap the link. If the message might be real, contact the company yourself another way.",
+   "say": "I don't use links in messages. I'll call the number on my card or bill.",
+   "do": [
+    {
+     "text": "Don't tap, reply, or use the \"unsubscribe\" link.",
+     "source": "cisa_phish"
+    },
+    {
+     "text": "To check, find the company's contact details on your own.",
+     "source": "cisa_phish"
+    },
+    {
+     "text": "Forward scam texts to 7726 (SPAM), then report and delete them."
+    },
+    {
+     "text": "Tapped it already? Close the page. Change the password for that account from another device, and call your bank if you typed card or bank details."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Was I expecting this message?"
+    },
+    {
+     "text": "Does the web address match the real company's address exactly?"
+    },
+    {
+     "text": "Why does this need to happen today?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Government agencies usually contact you first by letter, not by text or a surprise call.",
+     "source": "usa_imp"
+    },
+    {
+     "text": "QR codes can be faked too. Don't scan one you were not expecting.",
+     "source": "cf2094"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Urgent or scary wording that says something bad will happen if you don't act.",
+     "source": "cisa_phish"
+    },
+    {
+     "text": "A delivery text that wants a small \"redelivery fee\", or a toll text with a link to pay."
+    },
+    {
+     "text": "A misspelled or odd web address or email address.",
+     "source": "cisa_phish"
+    },
+    {
+     "text": "A code arrives that you didn't ask for, and someone wants you to read it to them. Never share it."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "ic3"
+   ]
+  },
+  "cat-26": {
+   "intro": "If someone you have never met in person asks for money, stop. That is how romance scams work.",
+   "say": "I don't send money to people I haven't met. If you care about me, you'll understand.",
+   "do": [
+    {
+     "text": "Stop sending money, gift cards, crypto and private photos."
+    },
+    {
+     "text": "Search the person's photo with a reverse image search. Search their story plus the word \"scam\"."
+    },
+    {
+     "text": "Tell one person you trust what is going on, and show them the messages."
+    },
+    {
+     "text": "Already paid? Call your bank or card company right away. Save the messages before you block the person."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Have we ever met face to face? Why does the meeting always fall through?"
+    },
+    {
+     "text": "Has this person asked me to keep it secret?"
+    },
+    {
+     "text": "What would I tell a friend who told me this story?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Scammers often ask for unusual kinds of payment: gift cards, wire transfers, crypto or payment apps.",
+     "source": "cf2094"
+    },
+    {
+     "text": "You can report it to the FTC and to the FBI's internet crime center.",
+     "source": "cf1777"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They say they love you very fast, but can never meet or do a clear video call."
+    },
+    {
+     "text": "They work far away: military, oil rig, ship, overseas doctor."
+    },
+    {
+     "text": "There is always an emergency: a hospital bill, a plane ticket, a customs fee."
+    },
+    {
+     "text": "They offer to teach you how to invest in crypto."
+    },
+    {
+     "text": "They ask you to receive and send on money or packages. That could make you part of a crime."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "ic3"
+   ]
+  },
+  "cat-27": {
+   "intro": "No real investment has guaranteed high returns. Check the person and the company before you send a dollar.",
+   "say": "Send me your full name and registration number. I'll check them at Investor.gov before we talk again.",
+   "do": [
+    {
+     "text": "Look up the person, free, at Investor.gov. It shows licenses and any disciplinary history.",
+     "source": "inv_check"
+    },
+    {
+     "text": "Call the real firm at a number you find yourself, and ask if this person works there."
+    },
+    {
+     "text": "Talk it over with someone who earns nothing from your choice."
+    },
+    {
+     "text": "Money stuck? Stop paying. Don't pay a \"tax\" or \"fee\" to get it out. Report it today."
+    }
+   ],
+   "ask": [
+    {
+     "text": "How could I lose money on this?"
+    },
+    {
+     "text": "What fees do I pay, and what do you earn?"
+    },
+    {
+     "text": "Can I take my money out any time? Show me where it says so."
+    }
+   ],
+   "facts": [
+    {
+     "text": "Promises of guaranteed returns or \"risk-free\" investing are red flags for fraud.",
+     "source": "inv_flags"
+    },
+    {
+     "text": "Some fake crypto sites demand extra \"taxes\" before you can take out profits that were never real.",
+     "source": "inv_crypto"
+    },
+    {
+     "text": "Unlicensed people commit much of the investment fraud in the United States.",
+     "source": "inv_check"
+    }
+   ],
+   "watch": [
+    {
+     "text": "The tip came from someone you met online, a group chat, or an ad with a celebrity."
+    },
+    {
+     "text": "The app shows big gains, and a small early withdrawal worked. That is part of the trick."
+    },
+    {
+     "text": "Pressure to invest right now.",
+     "source": "inv_flags"
+    },
+    {
+     "text": "You are told to say something untrue to your bank."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "ic3"
+   ]
+  },
+  "cat-28": {
+   "intro": "If the price looks too good, check the store before you pay. Use a credit card, not a debit card or payment app.",
+   "say": "The item never came. I dispute this charge and I'm sending you a written notice today.",
+   "do": [
+    {
+     "text": "Search the store's name with the words \"scam\" and \"complaint\" first."
+    },
+    {
+     "text": "Look for a street address, a working phone number and a clear return policy."
+    },
+    {
+     "text": "Save the order page, the ad, the receipt and every message."
+    },
+    {
+     "text": "Never arrived? Contact the seller first, then file a complaint with your state consumer office.",
+     "source": "usa_online"
+    },
+    {
+     "text": "Dispute the charge with your card company if the seller doesn't fix it."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is this web address the real brand's address, or close to it?"
+    },
+    {
+     "text": "Who pays for return shipping, and where does it go?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If no ship date is given, an online seller generally must ship within 30 days, or offer you the choice to cancel for a refund.",
+     "source": "mailorder"
+    },
+    {
+     "text": "For a credit card, send your written dispute so it arrives within 60 days after the first bill with the charge was sent. Use the address for billing disputes.",
+     "source": "fcba"
+    },
+    {
+     "text": "The card company must confirm it got your letter within 30 days, and settle the dispute within two billing cycles, 90 days at most.",
+     "source": "fcba"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They accept only gift cards, wire, crypto or a payment app."
+    },
+    {
+     "text": "The tracking number shows a delivery to a different address or town. Tell your card company."
+    },
+    {
+     "text": "A site that opened recently and sells everything at 70 to 90 percent off."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "aarp",
+    "local"
+   ]
+  },
+  "cat-29": {
+   "intro": "Act in this order: stop the account that was hit, freeze your credit, then report it.",
+   "say": "My identity was stolen. Please close or freeze this account and send me a letter that confirms it.",
+   "do": [
+    {
+     "text": "Call the fraud department where it happened. Ask them to freeze or close the account, then change the password."
+    },
+    {
+     "text": "Freeze your credit with all three companies: Equifax, Experian and TransUnion. It is free.",
+     "source": "usa_freeze"
+    },
+    {
+     "text": "Report it at IdentityTheft.gov or call 877-438-4338, and use the recovery plan it gives you.",
+     "source": "usa_id"
+    },
+    {
+     "text": "Check your credit reports at AnnualCreditReport.com, and list anything that isn't yours."
+    },
+    {
+     "text": "Keep a folder with every letter, date and name."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What accounts or loans were opened in my name, and on what date?"
+    },
+    {
+     "text": "Will you remove this debt and tell the credit companies in writing?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If you ask online or by phone, the freeze must be in place within one business day.",
+     "source": "usa_freeze"
+    },
+    {
+     "text": "When you need new credit, a freeze must be lifted within one hour of an online or phone request.",
+     "source": "usa_freeze"
+    },
+    {
+     "text": "A \"credit lock\" is no more effective than a free freeze, and it may cost money.",
+     "source": "cf1341"
+    },
+    {
+     "text": "For tax identity theft, the IRS form is 14039.",
+     "source": "usa_id"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Your mail stops coming, or bills arrive for things you didn't buy.",
+     "source": "usa_id"
+    },
+    {
+     "text": "Your phone suddenly loses service. Someone may have moved your number. Call your phone company from another phone."
+    },
+    {
+     "text": "Debt collectors call about accounts you never opened.",
+     "source": "usa_id"
+    }
+   ],
+   "routes": [
+    "ftc",
+    "aarp",
+    "local"
+   ]
+  },
+  "cat-30": {
+   "intro": "Move fast on the payment, and be careful of anyone who promises to get your money back for a fee.",
+   "say": "I was scammed. Please try to stop or reverse this payment, and tell me your fraud claim number.",
+   "do": [
+    {
+     "text": "Card or bank transfer: call the bank's fraud line now. Ask them to reverse it and to protect the account."
+    },
+    {
+     "text": "Wire: call the bank or wire company and ask for a recall right away."
+    },
+    {
+     "text": "Gift card: call the card company on the back of the card. Keep the card and the receipt."
+    },
+    {
+     "text": "Crypto: report it to the exchange you used. Save the wallet address and transaction ID."
+    },
+    {
+     "text": "Report it to the FTC, the FBI at ic3.gov, and your local police.",
+     "source": "cf1777"
+    },
+    {
+     "text": "Change your passwords, starting with email and bank."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the bank: What is my claim number, and when will I hear back?"
+    },
+    {
+     "text": "To the bank: If you say no, how do I appeal?"
+    },
+    {
+     "text": "To a tax professional: Can I deduct any of this loss?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Real agencies do not ask you to send money to \"protect\" it, or to buy gift cards.",
+     "source": "cf1777"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A \"recovery expert\", lawyer or agent contacts you first and wants a fee, your bank login, or crypto. That is often the second scam."
+    },
+    {
+     "text": "Someone says your money was found and you must pay tax to release it."
+    },
+    {
+     "text": "You feel ashamed and want to hide it. These are professional criminals, and telling someone helps you stop the loss."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "ic3",
+    "elderFraud"
+   ]
+  },
+  "cat-31": {
+   "intro": "Set your rules now, so you don't have to think under pressure later.",
+   "say": "I don't make decisions on the phone. I'm hanging up now.",
+   "do": [
+    {
+     "text": "Write your exit line on a card and keep it by the phone."
+    },
+    {
+     "text": "Pick one trusted person. Agree that you'll call them before you send money to anyone new."
+    },
+    {
+     "text": "Choose a family code word for emergency calls."
+    },
+    {
+     "text": "If a loved one calls in trouble, hang up and call them on the number you already have.",
+     "source": "cf2094"
+    },
+    {
+     "text": "Name a \"trusted contact\" on your investment accounts.",
+     "source": "finra_tc"
+    },
+    {
+     "text": "Turn on alerts for large withdrawals at your bank."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Did I start this contact, or did they?"
+    },
+    {
+     "text": "What happens if I wait until tomorrow?"
+    },
+    {
+     "text": "Who can I check this with?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A trusted contact cannot trade in your account or make decisions for you.",
+     "source": "finra_tc"
+    },
+    {
+     "text": "For many sales at your home, or at a place like a hotel, you have until midnight of the third business day to cancel.",
+     "source": "cool"
+    },
+    {
+     "text": "Saturday counts as a business day for this rule. Sundays and federal holidays do not.",
+     "source": "cool0"
+    }
+   ],
+   "watch": [
+    {
+     "text": "There is no general right to cancel every purchase. Things you buy in a store or online usually follow the seller's own policy."
+    },
+    {
+     "text": "They hurry you, or say the deal won't last.",
+     "source": "cf2094"
+    },
+    {
+     "text": "\"Don't tell anyone.\" Secrecy is a reason to tell someone."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc"
+   ]
+  },
+  "cat-32": {
+   "intro": "Check the license, ask how they are paid, and get a second opinion on anything big.",
+   "say": "How are you paid, and do you earn more if I choose this? Please put that in writing.",
+   "do": [
+    {
+     "text": "Look up the license yourself on the state's website: state bar for lawyers, insurance department for agents, licensing board for contractors."
+    },
+    {
+     "text": "Check financial people, free, at Investor.gov.",
+     "source": "inv_check"
+    },
+    {
+     "text": "Ask for the price and the scope of work in writing before they start."
+    },
+    {
+     "text": "For big choices, pay for one hour with a second professional who won't get the job."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Are you licensed in this state? What is your license number?"
+    },
+    {
+     "text": "Are you a fiduciary, required to put my interests first, at all times?"
+    },
+    {
+     "text": "Have you ever been disciplined?"
+    },
+    {
+     "text": "What are my other choices, including doing nothing?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A fiduciary who manages your money must act for your benefit, not theirs.",
+     "source": "cf1769"
+    },
+    {
+     "text": "People 60 and older may qualify for free legal help. Your local Area Agency on Aging can point you to it.",
+     "source": "cf1159"
+    },
+    {
+     "text": "Free or low-cost legal help is available for people with lower incomes.",
+     "source": "usa_legal"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Titles such as \"senior specialist\". Ask what training it took to get the title."
+    },
+    {
+     "text": "They ask you to sign blank forms, or make the check out to them personally."
+    },
+    {
+     "text": "They tell you not to talk with your family or your current adviser."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ]
+  },
+  "cat-33": {
+   "intro": "An annuity ties up money for years. Know the surrender charge and the seller's commission before you sign.",
+   "say": "Show me the page with the surrender charges and the free look period. I'll read it at home.",
+   "do": [
+    {
+     "text": "Ask for the full contract and the summary page. Take them home."
+    },
+    {
+     "text": "Keep enough cash outside the annuity for emergencies."
+    },
+    {
+     "text": "Get a second opinion from someone who is paid by the hour."
+    },
+    {
+     "text": "Already signed? Check the free look date today. Most states give you 10 to 30 days after you receive the contract.",
+     "source": "inv_ann"
+    }
+   ],
+   "ask": [
+    {
+     "text": "How many years until I can take out all my money with no charge? What is the charge in each year?"
+    },
+    {
+     "text": "What commission do you earn on this?"
+    },
+    {
+     "text": "Is any part guaranteed? Who stands behind that guarantee?"
+    },
+    {
+     "text": "If I'm switching: What do I lose by leaving my old annuity?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If you take money out early, you may owe a surrender charge.",
+     "source": "inv_ann"
+    },
+    {
+     "text": "The promise is only as strong as the insurance company behind it.",
+     "source": "inv_ann"
+    },
+    {
+     "text": "A \"bonus\" can cost more than it is worth, because fees may be higher.",
+     "source": "inv_vann"
+    },
+    {
+     "text": "Taking money out can also bring taxes and tax penalties.",
+     "source": "inv_ann"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You are told to move money from an annuity you already have. A new surrender period may start."
+    },
+    {
+     "text": "\"Market gains with no risk.\" Ask about caps, limits and fees that reduce your gain."
+    },
+    {
+     "text": "Most of your savings would go into one contract."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Your state insurance department regulates annuities, licenses the agent, and takes complaints."
+  },
+  "cat-34": {
+   "intro": "Go for the food if you like, but leave your checkbook and account statements at home.",
+   "say": "Thanks for the meal. I don't book home visits or sign anything at events.",
+   "do": [
+    {
+     "text": "Look up the speaker and the company before you go."
+    },
+    {
+     "text": "Use only your first name on the sign-in sheet. You don't have to give your phone or address."
+    },
+    {
+     "text": "Ask your faith or community leader whether they checked this speaker, or were paid."
+    },
+    {
+     "text": "Wait at least a week, and talk with someone you trust, before any meeting."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Who is paying for this event?"
+    },
+    {
+     "text": "What are you licensed to sell? What do you earn if I buy?"
+    },
+    {
+     "text": "Can you give me the written details to take to my own adviser?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You can check a financial speaker's license and record, free, at Investor.gov.",
+     "source": "inv_check"
+    },
+    {
+     "text": "\"Everyone is buying it\" is a warning sign of investment fraud.",
+     "source": "inv_flags"
+    },
+    {
+     "text": "The federal three-day cancel rule covers many sales at hotels, meeting rooms and homes, but not insurance, or securities sold by registered brokers.",
+     "source": "cool0"
+    }
+   ],
+   "watch": [
+    {
+     "text": "The speaker leans on shared faith, language or background in place of facts."
+    },
+    {
+     "text": "They want to visit your home to \"review your documents\"."
+    },
+    {
+     "text": "Fear first, then a trust or an annuity as the answer."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "legal"
+   ]
+  },
+  "cat-35": {
+   "intro": "A reverse mortgage is a loan on your home. You can still lose the home if you fall behind on taxes, insurance or repairs.",
+   "say": "I won't decide until I've met alone with a HUD-approved counselor.",
+   "do": [
+    {
+     "text": "Talk to a HUD-approved reverse mortgage counselor before you talk to a lender."
+    },
+    {
+     "text": "Bring your spouse and anyone who lives with you into the talk."
+    },
+    {
+     "text": "Look at other choices first: a smaller home, property tax relief, a home repair program, or benefits you haven't claimed."
+    },
+    {
+     "text": "Never let a contractor choose your loan or get the money directly."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What happens to my spouse or family if I die or move to a nursing home?"
+    },
+    {
+     "text": "What are all the upfront costs, and what will I owe in 5 and 10 years?"
+    },
+    {
+     "text": "Can I afford taxes, insurance and repairs for as long as I live here?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The most common type requires counseling from a HUD-approved agency first. They can't charge you if you can't afford it.",
+     "source": "cf237"
+    },
+    {
+     "text": "You must pay property taxes and insurance on time, keep up the home, and live there. If you don't, you could face foreclosure.",
+     "source": "cf235"
+    },
+    {
+     "text": "The amount you owe grows over time.",
+     "source": "cf237"
+    },
+    {
+     "text": "It usually must be paid back when you die, sell or move out. Being in a care facility for more than 12 months in a row can count as moving out.",
+     "source": "cf236"
+    },
+    {
+     "text": "For most loans against a home you already own, you have until midnight of the third business day to cancel in writing.",
+     "source": "resc"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A contractor or salesperson says the loan makes repairs \"free\"."
+    },
+    {
+     "text": "One spouse is left off the loan. That person may have to leave later.",
+     "source": "cf235"
+    },
+    {
+     "text": "You are told to use the money to buy an annuity or another investment."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local",
+    "eldercare"
+   ]
+  },
+  "cat-36": {
+   "intro": "You can say no to every extra. A bank account or card does not depend on buying add-ons.",
+   "say": "No add-ons, please. Send me the terms in writing and I'll read them at home.",
+   "do": [
+    {
+     "text": "Ask, \"Is this a bank deposit covered by FDIC insurance, or an investment that can lose money?\""
+    },
+    {
+     "text": "Read the monthly fee, how to avoid it, and how to cancel, before you agree."
+    },
+    {
+     "text": "Check your statement next month for anything you didn't ask for."
+    },
+    {
+     "text": "Charged for something you didn't agree to? Dispute it with the bank in writing, then complain to the Consumer Financial Protection Bureau."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What does this cost each month and each year?"
+    },
+    {
+     "text": "What do I lose if I say no?"
+    },
+    {
+     "text": "Do you, or the bank, earn a commission on this?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You do not have to buy extras such as \"credit protection\" or \"identity monitoring\" to activate a card.",
+     "source": "cf1541"
+    },
+    {
+     "text": "The benefit may not match what you were told, so get the terms first.",
+     "source": "cf1541"
+    },
+    {
+     "text": "You can freeze your credit for free. You don't need a paid plan to do that.",
+     "source": "usa_freeze"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A \"free trial\" that turns into a monthly charge.",
+     "source": "cf1541"
+    },
+    {
+     "text": "An annuity or investment sold at the bank desk as if it were a savings account."
+    },
+    {
+     "text": "You are asked to sign on a screen without seeing the pages. Ask for paper."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal"
+   ]
+  },
+  "cat-37": {
+   "intro": "Get it in writing, pay as the work gets done, and hold back the last payment until everything is finished.",
+   "say": "Put that change in writing with the price, and we'll both sign it before the work goes on.",
+   "do": [
+    {
+     "text": "Get written estimates from two or three contractors.",
+     "source": "cf1517"
+    },
+    {
+     "text": "Look up the license number with your state.",
+     "source": "cf1517"
+    },
+    {
+     "text": "Ask for the insurance certificate, sent straight from their insurer."
+    },
+    {
+     "text": "Tie each payment to a finished step. Keep the final payment until the punch list is done and any inspection has passed."
+    },
+    {
+     "text": "Before the last payment, get signed lien releases from the contractor and the suppliers."
+    },
+    {
+     "text": "Take photos before, during and after."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Who gets the permits?",
+     "source": "cf1517"
+    },
+    {
+     "text": "What is the start date, the finish date, and what happens if you're late?"
+    },
+    {
+     "text": "Who will be in my home, and are they your employees?"
+    },
+    {
+     "text": "What does your warranty cover, and for how long?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "An unpaid contractor, worker or supplier may be able to put a claim, called a lien, on your home.",
+     "source": "wexli"
+    },
+    {
+     "text": "Don't pay anything up front without a signed contract, and don't pay in cash.",
+     "source": "cf1517"
+    },
+    {
+     "text": "For many contracts signed at your home, you have until midnight of the third business day to cancel.",
+     "source": "cool"
+    },
+    {
+     "text": "If the job is paid with a loan secured by your home, you usually get three business days to cancel the loan.",
+     "source": "resc"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They want most of the money first. Many states limit the deposit, so check yours."
+    },
+    {
+     "text": "\"We found something else\" with no price in writing."
+    },
+    {
+     "text": "They ask you to get the permit yourself. That can make you responsible for the work."
+    },
+    {
+     "text": "They want the final payment today, with work left to do."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local",
+    "ftc"
+   ],
+   "varies": "License rules, deposit limits, and lien deadlines depend on your state."
+  },
+  "cat-38": {
+   "intro": "After a storm, slow down. Call your insurer first, and don't sign or pay anyone who just showed up.",
+   "say": "I only hire people I've called myself. Please leave your card and go.",
+   "do": [
+    {
+     "text": "If the home isn't safe, get out first. Stay away from downed power lines, and call 911 if there is danger."
+    },
+    {
+     "text": "Take photos and video of all the damage before you move anything."
+    },
+    {
+     "text": "Call your insurance company, and ask before you make anything more than a temporary fix."
+    },
+    {
+     "text": "Ask to see ID and the contractor's license.",
+     "source": "cf1529"
+    },
+    {
+     "text": "Get two or three written estimates, even if you're in a hurry."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Where is your permanent office, and how long have you worked in this area?"
+    },
+    {
+     "text": "What exactly am I signing? Does this give you my insurance claim or payment?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Government workers will not generally ask you for payment or your bank account number.",
+     "source": "cf1529"
+    },
+    {
+     "text": "Never pay by wire, gift card, crypto or cash.",
+     "source": "cf1529"
+    },
+    {
+     "text": "Insurance checks are often made out to both you and your mortgage company, so call them early.",
+     "source": "cf1523"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They push for a snap decision, or say prices go up tomorrow.",
+     "source": "cf1529"
+    },
+    {
+     "text": "They offer to pay or hide your insurance deductible. In many states that is illegal, and you could be blamed too."
+    },
+    {
+     "text": "You are asked to sign an \"assignment of benefits\" or a blank contract."
+    },
+    {
+     "text": "Someone wants a fee to apply for FEMA help. Applying is free."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local",
+    "legal"
+   ],
+   "varies": "Licensing, emergency price rules and public adjuster rules depend on your state."
+  },
+  "cat-39": {
+   "intro": "You don't have to open the door. If you signed at home, you may have three business days to cancel.",
+   "say": "I don't buy at the door. Please leave.",
+   "do": [
+    {
+     "text": "Don't let them in to \"check\" something. If they won't go, call the police non-emergency line, or 911 if you feel in danger."
+    },
+    {
+     "text": "Signed something? Find the date on the contract and count three business days. Saturday counts. Sundays and federal holidays don't."
+    },
+    {
+     "text": "To cancel, sign and date the cancellation form. Send it by certified mail before the deadline, and keep a copy."
+    },
+    {
+     "text": "No form? Write your own letter that says you cancel, and send it the same way."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What company are you with? May I see ID and your local permit?"
+    },
+    {
+     "text": "What is the total price, including interest?"
+    },
+    {
+     "text": "Where is the cancellation notice?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You may cancel any time before midnight of the third business day after the sale.",
+     "source": "cool"
+    },
+    {
+     "text": "The seller must tell you about this right out loud and give you two copies of a cancellation form.",
+     "source": "cool"
+    },
+    {
+     "text": "After you cancel, they have 10 business days to return your money.",
+     "source": "cool"
+    },
+    {
+     "text": "The rule doesn't cover everything. It leaves out insurance, real estate, sales made entirely by mail or phone, and some emergency repairs.",
+     "source": "cool0"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They say work has already started, so you can't cancel."
+    },
+    {
+     "text": "You are asked to sign a paper that gives up your right to cancel."
+    },
+    {
+     "text": "One person talks while another walks around your home."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "aarp",
+    "local"
+   ],
+   "varies": "Many states add longer cancel periods or cover more kinds of sales."
+  },
+  "cat-40": {
+   "intro": "Never let a roofer who knocked on your door be the only one to say you need a roof.",
+   "say": "I'll have my own roofer and my insurance company look at it first.",
+   "do": [
+    {
+     "text": "Take your own photos from the ground, and get a second inspection from a roofer you chose."
+    },
+    {
+     "text": "Call your insurer yourself. Don't let the roofer file or speak for you unless you understand what you're signing."
+    },
+    {
+     "text": "Get two or three written estimates with the same details: materials, layers removed, flashing, cleanup and warranty."
+    },
+    {
+     "text": "Check the license and insurance, and call two recent customers."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Can you show me the damage in photos with today's date?"
+    },
+    {
+     "text": "Can this be repaired, not replaced? For how much?"
+    },
+    {
+     "text": "Who does the work, your crew or a subcontractor?"
+    },
+    {
+     "text": "What if the insurance company pays less than your price?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Policies pay either replacement cost or actual cash value. Actual cash value takes off for the age of the roof, so you may get much less.",
+     "source": "cf1523"
+    },
+    {
+     "text": "The insurer's adjuster looks at the damage and sets the amount, not the roofer.",
+     "source": "cf1523"
+    },
+    {
+     "text": "If you signed at home, you may have until midnight of the third business day to cancel.",
+     "source": "cool"
+    },
+    {
+     "text": "A supplier the roofer didn't pay may be able to put a lien on your home. Ask for lien releases.",
+     "source": "wexli"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"Free roof.\" You still owe your deductible."
+    },
+    {
+     "text": "They climb up alone and come down with damage."
+    },
+    {
+     "text": "You sign a \"permission to inspect\" that turns out to be a contract."
+    },
+    {
+     "text": "They want the whole insurance check up front."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local",
+    "ftc"
+   ],
+   "varies": "Rules on deductibles, cancellation after an insurance denial, and roofer licenses depend on your state."
+  },
+  "cat-41": {
+   "intro": "If the system is off but no one is in danger, you have time for a second opinion before you replace it.",
+   "say": "Please write down what failed, the part number, and the price to repair it. I'm getting a second quote.",
+   "do": [
+    {
+     "text": "Smell gas? Leave the house right away, then call the gas company or 911 from outside."
+    },
+    {
+     "text": "A carbon monoxide alarm goes off, or people feel sick or dizzy? Get outside and call 911."
+    },
+    {
+     "text": "Try the simple things first: thermostat, breaker, filter, and vents that are closed or blocked."
+    },
+    {
+     "text": "Get at least two written quotes for any replacement. Ask each one to work out the right size for your home."
+    },
+    {
+     "text": "Check whether the part or unit is still under the maker's warranty."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What does it cost to repair, and how long would that likely last?"
+    },
+    {
+     "text": "Show me the broken part. Can I take a photo?"
+    },
+    {
+     "text": "What are the model number, size and efficiency of the new unit?"
+    },
+    {
+     "text": "Are there rebates from my utility company?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Federal programs may help with energy bills and home weatherization if your income is low.",
+     "source": "usa_util"
+    },
+    {
+     "text": "If you called them for a real emergency and signed a handwritten statement giving up your cancel right, the three-day rule may not apply.",
+     "source": "cool0"
+    }
+   ],
+   "watch": [
+    {
+     "text": "The low-price tune-up that always finds a dangerous problem."
+    },
+    {
+     "text": "\"I have to shut it off and I can't leave until you decide.\" Ask for the reading in writing, then call your gas company or another firm."
+    },
+    {
+     "text": "A maintenance plan that renews by itself. Ask how to cancel."
+    },
+    {
+     "text": "Older adults, babies and sick people can be in danger fast in extreme heat or cold. Call 211 for a cooling or warming center."
+    }
+   ],
+   "routes": [
+    "local",
+    "ftc"
+   ]
+  },
+  "cat-42": {
+   "intro": "Compare the total cost, not the monthly payment. Don't count on a federal tax credit until a tax professional says you get it.",
+   "say": "What is the cash price, the loan price, and the total I'll pay by the end? Write down all three.",
+   "do": [
+    {
+     "text": "Get three quotes, including one from a local installer who didn't come to your door."
+    },
+    {
+     "text": "Have a roofer check your roof first. Taking panels off later to fix a roof costs money."
+    },
+    {
+     "text": "Read the whole contract on paper, not on the salesperson's tablet."
+    },
+    {
+     "text": "Ask your utility company what it will pay for the extra power you send back."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Do I own the panels, or am I leasing them? What happens when I sell the house?"
+    },
+    {
+     "text": "Does the payment go up each year, or jump if I don't pay in a tax credit?"
+    },
+    {
+     "text": "Who fixes roof leaks, and who fixes panels if your company closes?"
+    },
+    {
+     "text": "How much power is guaranteed, and what do you pay me if it falls short?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The federal home solar credit (the Residential Clean Energy Credit) is not available for systems placed in service after December 31, 2025.",
+     "source": "irs_solar"
+    },
+    {
+     "text": "Some solar loans hide \"dealer fees\" that raise the price above what the system costs.",
+     "source": "sol1"
+    },
+    {
+     "text": "Some loans jump to a higher payment after 18 months if you don't pay in the expected tax credit.",
+     "source": "sol1"
+    },
+    {
+     "text": "Panels usually do best on south-facing roofs with little shade.",
+     "source": "en4"
+    },
+    {
+     "text": "If you signed at home, you may have until midnight of the third business day to cancel.",
+     "source": "cool"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"Free solar\", \"no more electric bill\", or \"the government pays for it\"."
+    },
+    {
+     "text": "They say they are from your utility company."
+    },
+    {
+     "text": "They run your credit or sign for you on a tablet before you agree."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local",
+    "legal"
+   ],
+   "varies": "State and utility rebates and the price paid for extra power change often. Check with your utility and your state energy office."
+  },
+  "cat-43": {
+   "intro": "Read the numbers and the inspection before you give up your right to back out. The deal can wait for you to read it.",
+   "say": "I need the full documents to read today. I won't sign what I haven't read.",
+   "do": [
+    {
+     "text": "Get your own inspector, and go along if you can."
+    },
+    {
+     "text": "Ask your lawyer or agent which contingencies (ways to back out) you have, and the date each one ends."
+    },
+    {
+     "text": "Compare Loan Estimates from at least three lenders."
+    },
+    {
+     "text": "Before you wire money, call the closing office on a number you already had and read the account details back to them."
+    },
+    {
+     "text": "Read the buyer-agent agreement before you sign it. Check the fee, who pays it, how long it lasts, and how to end it."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Which inspection problems are about safety or cost a lot, and what would each cost to fix?"
+    },
+    {
+     "text": "What do I lose if I back out today? After next week?"
+    },
+    {
+     "text": "Has the home flooded, and what will insurance cost?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You can shop for the closing services listed in section C on page 2 of your Loan Estimate.",
+     "source": "cf154"
+    },
+    {
+     "text": "You can hire your own lawyer. The lender's lawyer doesn't work for you.",
+     "source": "cf177"
+    },
+    {
+     "text": "Check your Loan Estimate against the Closing Disclosure, and ask about any change in fees.",
+     "source": "cf182"
+    },
+    {
+     "text": "Your lender must send you the Closing Disclosure at least three business days before closing. Use that time to read it.",
+     "source": "cf1907"
+    }
+   ],
+   "watch": [
+    {
+     "text": "An email with new wire instructions. Treat it as a scam until you have called and checked."
+    },
+    {
+     "text": "You're told to skip the inspection to win the house."
+    },
+    {
+     "text": "Your agent also works for the seller. Ask in writing who they represent."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "What a seller must tell you, and whether a lawyer must be at the closing, depend on your state."
+  },
+  "cat-44": {
+   "intro": "Look at what you take home after costs, not just the offer price.",
+   "say": "Show me what I'd walk away with under each offer, in writing.",
+   "do": [
+    {
+     "text": "Interview two or three agents. Ask what their sale prices are based on."
+    },
+    {
+     "text": "Read how long the listing agreement lasts, and how you can end it, before you sign."
+    },
+    {
+     "text": "Tell buyers about problems you know of, in writing. Hiding them can lead to a lawsuit."
+    },
+    {
+     "text": "Ask to see the buyer's loan approval or proof of cash."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is your fee, what does it include, and can we agree on a different amount?"
+    },
+    {
+     "text": "What happens if I find the buyer myself, or change my mind?"
+    },
+    {
+     "text": "Which repairs are worth doing before we list?"
+    },
+    {
+     "text": "Which closing costs will I pay, and about how much?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You may not owe tax on up to $250,000 of profit from your main home, or $500,000 on a joint return.",
+     "source": "irs_home"
+    },
+    {
+     "text": "In general you must have owned it and lived in it for at least 2 of the last 5 years.",
+     "source": "irs_home"
+    }
+   ],
+   "watch": [
+    {
+     "text": "An investor letter with a fast cash offer. Get the home's value checked before you answer."
+    },
+    {
+     "text": "A buyer who sends too much money and asks for some back."
+    },
+    {
+     "text": "A contract that lasts for years, or gives a company rights to list your home later for a small payment today."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Seller disclosure forms and closing steps depend on your state."
+  },
+  "cat-45": {
+   "intro": "Compare at least three loans on the same day, and compare the total cost, not only the monthly payment.",
+   "say": "Please send me a Loan Estimate. I'm comparing it with two other lenders.",
+   "do": [
+    {
+     "text": "Ask each lender for a Loan Estimate for the same loan amount and type."
+    },
+    {
+     "text": "On page 1, check the rate, whether it is locked, and whether it can go up later."
+    },
+    {
+     "text": "On page 2, compare the lender's own fees line by line."
+    },
+    {
+     "text": "Behind on payments? Call your loan company now and ask for \"loss mitigation\". Then call a HUD-approved housing counselor.",
+     "source": "cf1803"
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is the rate locked, and until what date?"
+    },
+    {
+     "text": "Is there a penalty for paying early, or a big payment at the end?"
+    },
+    {
+     "text": "For a refinance: How many months until the savings cover the costs? Does the loan start over at 30 years?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Some costs can't go up at closing, some can rise by up to 10 percent in total, and some can change by any amount.",
+     "source": "cf172"
+    },
+    {
+     "text": "If you refinance your main home with a new lender, or borrow against it, you usually have until midnight of the third business day to cancel.",
+     "source": "resc"
+    },
+    {
+     "text": "This right to cancel does not cover the loan you use to buy a home.",
+     "source": "cf186"
+    },
+    {
+     "text": "If your loan company was supposed to pay your property tax and didn't, send it the bill with a \"notice of error\" letter.",
+     "source": "cf2082"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Your new costs at closing don't match the Loan Estimate. Stop and ask why before you sign."
+    },
+    {
+     "text": "A company wants a fee first to save your home, or tells you to stop talking to your lender."
+    },
+    {
+     "text": "You're asked to sign over your deed."
+    },
+    {
+     "text": "Calls or letters that push you to refinance \"today\". Work out the full cost first, and call lenders you picked."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ]
+  },
+  "cat-46": {
+   "intro": "Before you buy, read the rules and the money reports. If you already live there, keep paying the dues while you argue about a fine.",
+   "say": "Please send me the exact rule, the date and the proof, and tell me how to ask for a hearing.",
+   "do": [
+    {
+     "text": "Before buying, ask for the rules, the budget, the reserve fund report, recent meeting minutes, and any lawsuits."
+    },
+    {
+     "text": "Ask for a written statement of all dues and special assessments, now and planned."
+    },
+    {
+     "text": "Got a fine? Reply in writing before the deadline, with photos, and ask for a hearing."
+    },
+    {
+     "text": "Don't start a change such as paint, a fence or solar panels until you have written approval."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Can the board raise dues or charge a special assessment without a vote?"
+    },
+    {
+     "text": "How much is in the reserve fund, and is it enough for the roof and roads?"
+    },
+    {
+     "text": "What are the rental and pet rules?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "HOA or condo dues are usually paid separately from your mortgage, so add them to your monthly cost.",
+     "source": "cf1945"
+    },
+    {
+     "text": "Housing rules cannot discriminate because of race, color, national origin, religion, sex, family status or disability.",
+     "source": "hud_fair"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Not paying your dues to make a point. In many states the HOA can put a lien on your home, and may be able to foreclose."
+    },
+    {
+     "text": "A big special assessment, or low reserves, that the seller did not mention."
+    },
+    {
+     "text": "Rules used only against you. Collect examples with dates and photos."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "HOA powers, notice, hearings, fines and liens are set by state law and by your HOA's own papers."
+  },
+  "cat-47": {
+   "intro": "Property tax bills can be wrong, and you can appeal. The deadline is often short, so find it today.",
+   "say": "Please send me my property record card. How do I appeal, and what is the last day?",
+   "do": [
+    {
+     "text": "Look on the notice for the appeal deadline and write it down."
+    },
+    {
+     "text": "Get your property record card. Check the square feet, bedrooms, lot size and condition."
+    },
+    {
+     "text": "Find three to five similar homes nearby that sold for less, or are assessed for less."
+    },
+    {
+     "text": "Take photos of problems that lower the value, and get repair quotes."
+    },
+    {
+     "text": "Ask about exemptions for age, disability, veterans, or living in the home."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What value did you use, and what sales is it based on?"
+    },
+    {
+     "text": "Do I have to pay the bill while I appeal?"
+    },
+    {
+     "text": "Can I get a payment plan, or put off the tax because of my age or income?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If your mortgage company pays your taxes from an escrow account, send it any tax bill that has gone unpaid.",
+     "source": "cf2082"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A company charges you to apply for an exemption that is free from the county."
+    },
+    {
+     "text": "A letter that looks official but asks for payment to a private company."
+    },
+    {
+     "text": "Ignoring a late tax bill. You could lose the home over unpaid tax. Call the tax office and legal aid early."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal"
+   ],
+   "varies": "Values, deadlines, exemptions and tax sales are run by your county and state."
+  },
+  "cat-48": {
+   "intro": "Take photos first, then call your insurer. Don't accept a final payment until you know what the repair really costs.",
+   "say": "Please give me your decision in writing, with the exact policy words you relied on.",
+   "do": [
+    {
+     "text": "Make sure everyone is safe. Then photograph and video everything before you clean up."
+    },
+    {
+     "text": "Report the claim soon. Write down the claim number and the adjuster's name."
+    },
+    {
+     "text": "Do only what stops more damage, such as a tarp or shutting off the water. Keep the receipts, and keep damaged items until the adjuster sees them."
+    },
+    {
+     "text": "Ask for a full certified copy of your policy."
+    },
+    {
+     "text": "Get your own written repair estimate, and compare it line by line with the insurer's."
+    },
+    {
+     "text": "Claim denied? Send a written appeal with photos, estimates and the policy words that support you. Then complain to your state insurance department."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is this payment final, or can I send more costs later?"
+    },
+    {
+     "text": "Is it replacement cost or actual cash value? What was taken off for age?"
+    },
+    {
+     "text": "Will you pay for a place to stay while my home can't be lived in?"
+    },
+    {
+     "text": "What is the deadline to finish repairs or dispute this?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Replacement cost pays to repair with similar materials at today's prices. Actual cash value counts the age and condition, so it usually pays less.",
+     "source": "cf1523"
+    },
+    {
+     "text": "The check is often made out to you and your mortgage company, which may release the money in parts.",
+     "source": "cf1523"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You're asked to sign a release with a small check."
+    },
+    {
+     "text": "Regular home policies usually leave out floods. Flood insurance is a separate policy."
+    },
+    {
+     "text": "A public adjuster or contractor wants a share of your claim. Read the percentage, and check the license first."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Your state insurance department takes complaints and sets time limits for insurers."
+  },
+  "cat-49": {
+   "intro": "See the place and read the whole lease before you pay anything.",
+   "say": "I'd like to see the inside and read the full lease before I pay.",
+   "do": [
+    {
+     "text": "Visit in person, or send someone you trust. Look for the same photos under another name online."
+    },
+    {
+     "text": "Check who owns the home in county property records."
+    },
+    {
+     "text": "Take dated photos of every room on the day you move in, and send them to the landlord."
+    },
+    {
+     "text": "Get every promise in the lease, such as repairs, pets, parking and paint."
+    },
+    {
+     "text": "Keep the signed lease and every receipt."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is the total each month with all fees and utilities?"
+    },
+    {
+     "text": "How much notice must I give, and what does it cost to leave early?"
+    },
+    {
+     "text": "Does the lease renew by itself? How much can the rent go up?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If a screening report is why you were turned down, the landlord must tell you, and you can get a free copy if you ask within 60 days.",
+     "source": "cf2102"
+    },
+    {
+     "text": "You can dispute mistakes in that report. The company generally has 30 days to look into it.",
+     "source": "cf2105"
+    },
+    {
+     "text": "A landlord can't turn you down because of race, color, national origin, religion, sex, family status or disability.",
+     "source": "hud_fair"
+    }
+   ],
+   "watch": [
+    {
+     "text": "The rent is far below others nearby, and the \"owner\" is away and can't show it."
+    },
+    {
+     "text": "They want a deposit by wire, gift card, crypto or payment app before you've been inside."
+    },
+    {
+     "text": "A lease that says you accept the place \"as is\" or give up your rights."
+    },
+    {
+     "text": "Problem with your deposit, or locked out with no court order? Open Security Deposits or Lockouts and Shutoffs."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local",
+    "ftc"
+   ],
+   "varies": "Limits on deposits, fees and rent increases depend on your state and city."
+  },
+  "cat-50": {
+   "intro": "A notice is not the same as a court order. Get free legal help today, and never miss a court date.",
+   "say": "I got your notice. Please send everything in writing. I am getting legal advice.",
+   "do": [
+    {
+     "text": "Read the paper. Is it a landlord's notice or court papers? Find the date you must act by."
+    },
+    {
+     "text": "Call legal aid today, or 211 for rent help and a tenant hotline."
+    },
+    {
+     "text": "If it's court papers, file your answer on time and go to the hearing, even if you've paid."
+    },
+    {
+     "text": "Pay with something that leaves a record, and get a receipt. Before you pay part of the rent, ask legal aid whether it helps you."
+    },
+    {
+     "text": "Bring your lease, payment records, photos and messages to court."
+    },
+    {
+     "text": "A \"pay or quit\" notice means pay by a date or a case may be filed. A 30-day notice usually asks you to move, with no chance to pay. Ask legal aid what yours means."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To legal aid: Is this notice valid here? What are my defenses?"
+    },
+    {
+     "text": "To the landlord: Will you agree in writing to a payment plan, and drop the case?"
+    },
+    {
+     "text": "To the court: Is there a mediation or rent help program?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You may qualify for free legal aid based on your income.",
+     "source": "usa_evict"
+    },
+    {
+     "text": "In many federally assisted homes, you can't be evicted because you were a victim of domestic violence, sexual assault or stalking.",
+     "source": "vawa"
+    },
+    {
+     "text": "An eviction case can stay on tenant screening reports for up to seven years, so settling or fighting it matters.",
+     "source": "cf2104"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Your landlord changes the locks, shuts off power or removes your things without a court order. That is illegal in most places. Go to Lockouts."
+    },
+    {
+     "text": "Leaving because of a scary notice, before you've had advice."
+    },
+    {
+     "text": "You're asked to sign an agreement at the courthouse that you don't understand."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "How many days you have, and what defenses count, depend on your state and city."
+  },
+  "cat-51": {
+   "intro": "In most places a landlord can't lock you out or cut off utilities on their own. They need a court order.",
+   "say": "I live here. Please let me back in now. You need a court order to remove me.",
+   "do": [
+    {
+     "text": "Stay calm, and don't break in. If you feel in danger, call 911."
+    },
+    {
+     "text": "Collect proof you live there: lease, mail, ID, a key, photos."
+    },
+    {
+     "text": "Call the police non-emergency line. Say you're a tenant locked out without a court order. Ask for a report number."
+    },
+    {
+     "text": "Call legal aid right away and ask for an emergency order to get back in."
+    },
+    {
+     "text": "Take photos of the locks, notices and anything left outside. Save all messages."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the landlord: Do you have a court order? Please send me a copy."
+    },
+    {
+     "text": "To legal aid: Can a judge order the landlord to let me in today? Can I get my costs back?"
+    },
+    {
+     "text": "To 211: Where can I sleep tonight, and who can store my medicines?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You may qualify for free legal aid, based on your income.",
+     "source": "cf_ev"
+    },
+    {
+     "text": "If a utility was disconnected, there are programs that may help.",
+     "source": "usa_util"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Your medicine or medical equipment is inside. Tell the police and the landlord right away. Call your pharmacy for an emergency refill."
+    },
+    {
+     "text": "Police say, \"It's a civil matter\". Ask politely for a supervisor and a written report, then call legal aid."
+    },
+    {
+     "text": "A real court eviction has already happened. Then only the court can help, so call legal aid at once."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local",
+    "emergency"
+   ],
+   "varies": "Lockout law, and who counts as a tenant, depend on your state and city. A hotel guest or roommate may have different rights."
+  },
+  "cat-52": {
+   "intro": "Most states give the landlord a set number of days to return your deposit or list the reasons. Ask in writing.",
+   "say": "Please return my deposit, or send an itemized list with receipts, by [date].",
+   "do": [
+    {
+     "text": "Clean, then take dated photos and video of every room, inside cabinets and appliances too."
+    },
+    {
+     "text": "Ask for a walk-through with the landlord, and get the list of problems in writing."
+    },
+    {
+     "text": "Give the landlord your new address in writing. Return all the keys and get a receipt."
+    },
+    {
+     "text": "Look up your state's deadline, then send a dated demand letter. Keep a copy."
+    },
+    {
+     "text": "No answer? Small claims court is made for this kind of dispute."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Which exact damage is this charge for? Can I see the receipt?"
+    },
+    {
+     "text": "How old was the carpet or paint?"
+    },
+    {
+     "text": "Where is my deposit being held, and does it earn interest?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Small claims courts handle smaller disputes. The dollar limit is set by each state, and is generally between $2,500 and $25,000.",
+     "source": "wexsc"
+    },
+    {
+     "text": "Most states limit deposits and set rules for when the landlord must return them.",
+     "source": "ucp"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Charges for normal wear, such as faded paint, small nail holes or worn carpet. Most states don't allow that."
+    },
+    {
+     "text": "Using your deposit as the last month's rent without the landlord's written OK."
+    },
+    {
+     "text": "A new owner says they never got your deposit. Send your request to both."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "The deadline, deposit limits, and extra money for wrongful withholding are all set by your state."
+  },
+  "cat-53": {
+   "intro": "Put every repair request in writing. Don't stop paying rent until you've had local legal advice.",
+   "say": "The heat has been out since [date]. Please fix it by [date]. I'm sending photos.",
+   "do": [
+    {
+     "text": "Gas smell, fire, sparks or no safe way out? Leave and call 911."
+    },
+    {
+     "text": "Send a dated text, email or letter with photos. Keep copies."
+    },
+    {
+     "text": "Set a fair deadline, shorter for heat, water, sewage or locks."
+    },
+    {
+     "text": "No repair? Call the city or county housing inspector and ask for an inspection."
+    },
+    {
+     "text": "Keep receipts and a list of days and rooms you couldn't use."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the inspector: How soon can you come, and can I get a copy of the report?"
+    },
+    {
+     "text": "To legal aid: Can I hold back rent, or fix it and take off the cost here? What steps must I follow?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "In most places a landlord must keep the home fit to live in, even if the lease doesn't say so.",
+     "source": "wexhab"
+    },
+    {
+     "text": "If HUD insures or manages your building, you can report the landlord to HUD’s housing complaint line.",
+     "source": "usa_tenant"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Stopping rent on your own. It can lead to an eviction case, even when the landlord is wrong."
+    },
+    {
+     "text": "A rent increase, threat or notice soon after you complain. Many states ban that. Save it and call legal aid."
+    },
+    {
+     "text": "Mold or lead paint, with children, older people or anyone with breathing problems at home. Ask the health department for help."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Repair deadlines, rent withholding and repair-and-deduct are different in every state."
+  },
+  "cat-54": {
+   "intro": "Write down what happened today, while it's fresh. You can file a complaint for free.",
+   "say": "Please tell me in writing why I was turned down.",
+   "do": [
+    {
+     "text": "Write the date, time, address, names and exact words used."
+    },
+    {
+     "text": "Save ads, texts, emails, voicemails and the application."
+    },
+    {
+     "text": "Ask a friend to call about the same home, and note what they are told."
+    },
+    {
+     "text": "File a housing complaint with HUD. Your state or city may have its own fair housing office too.",
+     "source": "usa_hdisc"
+    },
+    {
+     "text": "For a disability, ask in writing for the change you need, such as an assistance animal or a closer parking spot."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is the home still available? When can I see it?"
+    },
+    {
+     "text": "What are your rules on income and credit, and are they the same for everyone?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Federal law covers seven things: race, color, national origin, religion, sex, family status (such as having children) and disability.",
+     "source": "hud_fair"
+    },
+    {
+     "text": "It is against the law to threaten or punish you for using your fair housing rights.",
+     "source": "fha17"
+    },
+    {
+     "text": "You have one year from what happened to file with HUD, so start now.",
+     "source": "fha10"
+    },
+    {
+     "text": "In many federally assisted homes, survivors of domestic violence, sexual assault or stalking can't be turned down or evicted for being a victim.",
+     "source": "vawa"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"It was just rented\", but the ad is still up."
+    },
+    {
+     "text": "You're steered to other areas, or told families wouldn't be happy there."
+    },
+    {
+     "text": "Different rent, deposit or rules than other people get."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Many states and cities protect more groups, such as people who use housing vouchers."
+  },
+  "cat-55": {
+   "intro": "You can say no to any repair. Ask for the written price first, and ask to see the worn part.",
+   "say": "Please don't do any work until I approve a written estimate.",
+   "do": [
+    {
+     "text": "Describe the problem, not the repair: what you hear, feel or see, and when."
+    },
+    {
+     "text": "Get a written estimate with parts, labor and fees. Say they must call before going over it."
+    },
+    {
+     "text": "If it's not a safety problem, get a second quote."
+    },
+    {
+     "text": "Check for free recall repairs. Look up your 17-digit VIN on the federal safety site, nhtsa.gov."
+    },
+    {
+     "text": "Keep every invoice, and ask for your old parts back."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What happens if I wait a month? Is it safe to drive today?"
+    },
+    {
+     "text": "Are the parts new, used or rebuilt? What is the warranty?"
+    },
+    {
+     "text": "Is there a fee just to find the problem? Does it come off the repair?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Safety recall repairs must be done free, though very old cars may not qualify.",
+     "source": "nhtsa120"
+    },
+    {
+     "text": "A car maker generally can't make you use its own brand of parts or service to keep your warranty, unless it gives them free or has a federal waiver.",
+     "source": "mag2"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A cheap oil change turns into a long list of urgent repairs."
+    },
+    {
+     "text": "\"You can't drive it like this.\" Ask them to write down why, then get it checked or towed."
+    },
+    {
+     "text": "They won't give the car back over a bill you didn't approve. Don't just take it. Call your state consumer office."
+    }
+   ],
+   "routes": [
+    "local",
+    "ftc"
+   ],
+   "varies": "Written estimate rules, and a shop's right to hold your car, depend on your state."
+  },
+  "cat-56": {
+   "intro": "A \"vehicle service contract\" is not your car maker's warranty. You don't have to buy one to get a car or a loan.",
+   "say": "Take me off your list. I don't buy car coverage over the phone.",
+   "do": [
+    {
+     "text": "Hang up on calls and ignore cards that say your warranty is about to expire. Your dealer can tell you your real coverage."
+    },
+    {
+     "text": "If you want one, get the full contract and read what is not covered before you pay."
+    },
+    {
+     "text": "Search the company's name with \"complaints\", and check it with your state insurance department."
+    },
+    {
+     "text": "Already bought it? Look for the cancel section today, and cancel in writing."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Who pays the claim: the dealer, the maker, or another company?"
+    },
+    {
+     "text": "Can I use my own mechanic? Is there a deductible for each visit?"
+    },
+    {
+     "text": "What records must I keep? What voids it?"
+    },
+    {
+     "text": "On what date or mileage does it start, and when does it end?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Extended warranties and similar add-ons are generally optional when you get a car loan.",
+     "source": "cf807"
+    },
+    {
+     "text": "You can cancel these add-on products. That can lower your cost.",
+     "source": "cf825"
+    },
+    {
+     "text": "Check that it doesn't cover the same time and problems as the maker's warranty.",
+     "source": "cf825"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"Final notice\" cards that look like they come from your dealer or the state."
+    },
+    {
+     "text": "They won't send the contract until you pay."
+    },
+    {
+     "text": "The cost is rolled into your car loan, so you pay interest on it."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local"
+   ]
+  },
+  "cat-57": {
+   "intro": "Settle the full price first, then the loan. Don't take the car home until the money and the papers are final.",
+   "say": "Let's agree on the full out-the-door price in writing before we talk about payments.",
+   "do": [
+    {
+     "text": "Get a loan offer from a bank or credit union before you go."
+    },
+    {
+     "text": "Used car? Pay your own mechanic to check it, and look up the VIN for recalls and history."
+    },
+    {
+     "text": "Read the \"Buyers Guide\" sign on a used car at a dealer. It says whether it comes with a warranty."
+    },
+    {
+     "text": "Get every promise written into the contract."
+    },
+    {
+     "text": "Take home signed copies of everything."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is the total price with tax, title and every fee?"
+    },
+    {
+     "text": "What are the APR, the number of months, and the total I'll pay?"
+    },
+    {
+     "text": "Is this financing final today, or can you call me back?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A used car marked \"as is\" comes with no warranty, not even the basic \"implied\" one your state may give.",
+     "source": "usedcar"
+    },
+    {
+     "text": "The dealer may charge you a higher interest rate than the one the lender offered. You can ask for a lower rate.",
+     "source": "cf795"
+    },
+    {
+     "text": "You can say no to add-ons such as GAP coverage and extended warranties.",
+     "source": "cf807"
+    },
+    {
+     "text": "The seller must put the mileage in writing when the title changes hands.",
+     "source": "odo"
+    },
+    {
+     "text": "State lemon laws may help with a bad car that can't be fixed. They mostly cover new cars.",
+     "source": "wexlemon"
+    }
+   ],
+   "watch": [
+    {
+     "text": "There is usually no three-day right to return a car. Once you sign, it's most likely yours."
+    },
+    {
+     "text": "They only talk about the monthly payment, or stretch the loan to 72 or 84 months."
+    },
+    {
+     "text": "The dealer calls days later and says the loan \"fell through\". Don't sign a new deal until you've had advice."
+    },
+    {
+     "text": "A private seller wants payment before you've seen the car and the title."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal",
+    "ftc"
+   ],
+   "varies": "Lemon laws and used car protections depend on your state."
+  },
+  "cat-58": {
+   "intro": "No title, no money. Make sure the name on the title matches the seller's ID before you pay.",
+   "say": "I'll pay when I can see the title and your ID together. We can meet at the DMV or my bank.",
+   "do": [
+    {
+     "text": "Match the VIN on the title with the VIN on the dashboard and the door."
+    },
+    {
+     "text": "Look for a loan or lien on the title. If there is one, meet at the lender and pay it off there."
+    },
+    {
+     "text": "Write a bill of sale with the date, price, mileage and both names. Each of you keeps a copy."
+    },
+    {
+     "text": "Take the title to your state motor vehicle office right away. Don't wait."
+    },
+    {
+     "text": "Selling? Take off your plates if your state says to, and file the notice that you sold it."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is there any loan on this car? Do you have the release?"
+    },
+    {
+     "text": "Has it ever been salvaged, flooded or rebuilt?"
+    },
+    {
+     "text": "To the DMV: What papers, fees and deadlines apply to me?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "When ownership changes, the seller must give the mileage in writing.",
+     "source": "odo"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"I lost the title, but I'll mail it.\" Have them get a new one first."
+    },
+    {
+     "text": "The title is already signed by someone other than the seller, with the buyer's name left blank."
+    },
+    {
+     "text": "Correction fluid, erased spots or a mileage number that doesn't fit the car's wear."
+    },
+    {
+     "text": "A dealer hasn't given you the title or plates after a few weeks. Complain to the state motor vehicle office."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal"
+   ],
+   "varies": "Forms, fees, deadlines and plate rules are set by your state."
+  },
+  "cat-59": {
+   "intro": "Call your lender before you miss a payment. If the car is already gone, act fast, because it may be sold soon.",
+   "say": "I want to keep my car. What are my options, and will you put them in writing?",
+   "do": [
+    {
+     "text": "Ask about moving a payment, a new payment plan, or refinancing."
+    },
+    {
+     "text": "Take your personal things out of the car if you're behind."
+    },
+    {
+     "text": "Already taken? Ask where the car is, how to get your things, and the exact amount and date to get it back."
+    },
+    {
+     "text": "Make a list of what was inside, with values."
+    },
+    {
+     "text": "Keep every notice, and call legal aid."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Can I catch up on the loan, or must I pay it all off? By what date?"
+    },
+    {
+     "text": "When and how will the car be sold?"
+    },
+    {
+     "text": "After the sale: How did you work out what I still owe?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "In many states a lender can take the car without warning or a court order after a missed payment.",
+     "source": "cf865"
+    },
+    {
+     "text": "They can't \"breach the peace\" when they take it. If they use force or threats, call the police and a lawyer.",
+     "source": "ucc609"
+    },
+    {
+     "text": "You have the right to be told before the car is sold.",
+     "source": "cf865"
+    },
+    {
+     "text": "If it sells for less than you owe, you may have to pay the rest. If it sells for more, you get the extra.",
+     "source": "cf865"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Hiding the car. In some states that can cause legal trouble."
+    },
+    {
+     "text": "They want money to give back your own belongings. Ask a lawyer."
+    },
+    {
+     "text": "Giving the car back on your own doesn't erase the debt."
+    },
+    {
+     "text": "Bankruptcy might stop a repossession. Talk with a lawyer before the sale, not after."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Warning notices and the right to catch up depend on your state."
+  },
+  "cat-60": {
+   "intro": "You don't have to take the first offer. Ask how they got the number, and send your own proof.",
+   "say": "Please send me the full valuation report. I don't agree with this amount, and here is why.",
+   "do": [
+    {
+     "text": "Report the claim, and write down the claim number, name and date."
+    },
+    {
+     "text": "Take photos of all the damage, inside and out, before repairs."
+    },
+    {
+     "text": "Get an estimate from a shop you chose."
+    },
+    {
+     "text": "Totaled? Check the report for wrong mileage, trim or options. Send three to five ads for similar cars near you."
+    },
+    {
+     "text": "Keep receipts for towing, storage and a rental car."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Will you pay for hidden damage found later?"
+    },
+    {
+     "text": "Are you using new, used or aftermarket parts?"
+    },
+    {
+     "text": "Do I have rental coverage, and for how many days?"
+    },
+    {
+     "text": "If it's the other driver's insurer: Will you pay for the drop in my car's value?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If the car is totaled and you owe more than it is worth, GAP coverage may pay some or all of the gap. Check whether you have it.",
+     "source": "cf731"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You're asked to sign a release or cash a \"final\" check before you know the full cost or how badly you're hurt."
+    },
+    {
+     "text": "The other driver's insurer wants a recorded statement. You can say you'd like to get advice first."
+    },
+    {
+     "text": "Storage fees grow every day. Ask who is paying and when it stops."
+    },
+    {
+     "text": "You keep paying the car loan during the claim. Stopping can hurt your credit."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Your state insurance department takes complaints. Time limits and lost-value rules depend on your state."
+  },
+  "cat-61": {
+   "intro": "Don't pay, or agree that you owe it, until they show you proof in writing.",
+   "say": "I don't discuss debts by phone. Send me the details in writing.",
+   "do": [
+    {
+     "text": "Ask for the collector's name, company, address and phone number. Give no bank or Social Security details."
+    },
+    {
+     "text": "When their notice comes, mark 30 days on your calendar."
+    },
+    {
+     "text": "Not sure it's yours? Dispute it in writing within those 30 days, and ask for proof."
+    },
+    {
+     "text": "Send letters by certified mail and keep copies."
+    },
+    {
+     "text": "Real debt? Get any deal in writing before you pay."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Who did I first owe, how much, and when was my last payment?"
+    },
+    {
+     "text": "Is this debt too old to sue over in my state?"
+    },
+    {
+     "text": "If I pay this amount, will you confirm in writing that nothing more is owed?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "They must send you written details of the debt within five days of first contacting you, unless they already included them.",
+     "source": "val"
+    },
+    {
+     "text": "If you dispute it in writing within 30 days, they must stop collecting until they send you proof.",
+     "source": "val"
+    },
+    {
+     "text": "You can tell them in writing to stop contacting you. The debt doesn't go away, and they could still sue.",
+     "source": "cf1411"
+    },
+    {
+     "text": "A collector can't have you arrested, or threaten to, over an unpaid debt.",
+     "source": "cf1537"
+    }
+   ],
+   "watch": [
+    {
+     "text": "They want gift cards, a wire or crypto today."
+    },
+    {
+     "text": "A small \"good faith\" payment on an old debt. In some states it can restart the clock for a lawsuit."
+    },
+    {
+     "text": "They call your family or your work to shame you."
+    }
+   ],
+   "routes": [
+    "legal",
+    "ftc",
+    "local"
+   ],
+   "varies": "How long someone can sue over a debt is set by your state. It is often three to six years."
+  },
+  "cat-62": {
+   "intro": "Don't ignore court papers. If you don't answer by the date on them, you can lose automatically.",
+   "say": "To the court clerk: How do I file an answer, what does it cost, and is there a fee waiver?",
+   "do": [
+    {
+     "text": "Find the deadline and the court on the papers. Write them down today."
+    },
+    {
+     "text": "Call the court, on a number you look up yourself, to check that the case is real."
+    },
+    {
+     "text": "Call legal aid. Ask about defenses such as wrong amount, wrong person or too old."
+    },
+    {
+     "text": "File a written answer on time, and keep the stamped copy."
+    },
+    {
+     "text": "Go to every hearing with your papers."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Who owns this debt now, and can they prove it?"
+    },
+    {
+     "text": "How much is the original debt, and how much is interest and fees?"
+    },
+    {
+     "text": "If we settle: Will you dismiss the case, and put that in writing?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Read the papers carefully and respond by the date they give.",
+     "source": "cf334"
+    },
+    {
+     "text": "Answering doesn't mean you agree that you owe the debt.",
+     "source": "cf334"
+    },
+    {
+     "text": "In most cases, a creditor needs a court judgment before it can take money from your pay.",
+     "source": "cf1439"
+    },
+    {
+     "text": "Laws protect some of your wages, and benefits such as Social Security, from most collectors.",
+     "source": "cf1439"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You're asked to sign a \"consent judgment\". That means you lose the case. Get advice first."
+    },
+    {
+     "text": "Thinking a payment plan by phone stops the case. It doesn't. You still have to answer."
+    },
+    {
+     "text": "Money has already been taken. You may be able to claim it back, but the time is short. Call legal aid today."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "You may have only a few weeks to answer. The time, forms and fees depend on your court."
+  },
+  "cat-63": {
+   "intro": "Small claims court is made for people without a lawyer. Your proof matters more than your speech.",
+   "say": "You owe me $[amount] for [reason]. If I'm not paid by [date], I will file in small claims court.",
+   "do": [
+    {
+     "text": "Send a short demand letter first, and keep a copy."
+    },
+    {
+     "text": "Get the exact legal name and address of the person or business you're suing."
+    },
+    {
+     "text": "Ask the court for the dollar limit, the filing fee, and the last date you can file."
+    },
+    {
+     "text": "Make three copies of your proof: contract, receipts, photos, messages, and a one-page timeline."
+    },
+    {
+     "text": "Practice telling your story in two minutes."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the clerk: How do I deliver the papers to the other side the right way?"
+    },
+    {
+     "text": "To the clerk: Is there free mediation?"
+    },
+    {
+     "text": "To the clerk: If I win, how do I collect?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The rules of evidence are usually relaxed, and many people speak for themselves.",
+     "source": "wexsc"
+    },
+    {
+     "text": "The most you can ask for depends on your state. It is generally between $2,500 and $25,000.",
+     "source": "wexsc"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Winning is not the same as being paid. Think about whether they have a job, a bank account or property."
+    },
+    {
+     "text": "You are the one being sued and don't show up. You will most likely lose."
+    },
+    {
+     "text": "Suing the wrong name. Check the business name with your state first."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Limits, fees, time limits, and whether lawyers are allowed depend on your state."
+  },
+  "cat-64": {
+   "intro": "These loans are built to be paid back all at once, and that's how people get stuck. Try other choices first.",
+   "say": "I'm taking back my permission for you to take money from my account.",
+   "do": [
+    {
+     "text": "Ask for more time on the bill you're trying to pay. Many companies will say yes."
+    },
+    {
+     "text": "Ask a credit union about a small loan. Call 211 for help with rent, food or power."
+    },
+    {
+     "text": "Already have one? Ask the lender for an extended payment plan before the due date."
+    },
+    {
+     "text": "To stop them taking money from your bank, tell the lender and the bank in writing. Give the bank a stop payment order at least three business days before the payment.",
+     "source": "cf1605"
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is the total I'll pay back, in dollars?"
+    },
+    {
+     "text": "What happens if I can't pay it all on that day?"
+    },
+    {
+     "text": "Is this lender licensed in my state?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A fee of $15 for each $100 is common. On a two-week loan, that is an APR of almost 400%.",
+     "source": "cf1589"
+    },
+    {
+     "text": "If you \"roll over\" the loan, you pay a new fee and still owe the full amount.",
+     "source": "cf1573"
+    },
+    {
+     "text": "You may be able to pay in smaller amounts over a longer time. It depends on your state's law or the lender's policy.",
+     "source": "cf1601"
+    },
+    {
+     "text": "You can't be arrested for not paying back a payday loan. But don't ignore a court order.",
+     "source": "cf1631b"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A title loan uses your car. Miss a payment and you could lose it."
+    },
+    {
+     "text": "They want your bank login, or a fee before you get the loan."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal"
+   ],
+   "varies": "Some states ban these loans or limit the cost."
+  },
+  "cat-65": {
+   "intro": "Help with federal student loans is free. Never pay a company to change your plan or promise forgiveness.",
+   "say": "I don't pay for student loan help. I'll call my loan servicer myself.",
+   "do": [
+    {
+     "text": "Sign in at studentaid.gov to see your loans and the name of your servicer."
+    },
+    {
+     "text": "Ask your servicer for the lowest payment you qualify for, and get it in writing."
+    },
+    {
+     "text": "Tell your servicer early if you can't pay. Ask what each choice does to your interest."
+    },
+    {
+     "text": "Already in default? Ask how to get out of it, before they take money from your pay or tax refund."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Are my loans federal or private?"
+    },
+    {
+     "text": "Which repayment plans are open to me now, and when must I renew?"
+    },
+    {
+     "text": "Does my job count toward forgiveness? How many payments count so far?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A company that wants payment before it helps you with student debt is breaking the law.",
+     "source": "cf2100"
+    },
+    {
+     "text": "Don't give your FSA ID to anyone.",
+     "source": "cf2100"
+    },
+    {
+     "text": "No company can get you a \"special deal\" on your federal loans.",
+     "source": "cf2100"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"Immediate forgiveness\", or \"act today, before the law changes\"."
+    },
+    {
+     "text": "They tell you to stop paying or talking to your servicer."
+    },
+    {
+     "text": "Turning federal loans into a private loan. You lose the federal protections."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "legal"
+   ],
+   "varies": "Repayment and forgiveness rules have been changing. Check studentaid.gov for today's rules before you decide."
+  },
+  "cat-66": {
+   "intro": "Only cosign if you can pay the whole loan yourself. That's what you are promising.",
+   "say": "I care about you, but I don't cosign loans. Can we find another way to help?",
+   "do": [
+    {
+     "text": "Ask to see the full loan papers and the borrower's budget."
+    },
+    {
+     "text": "Work out if you could make every payment, including late fees."
+    },
+    {
+     "text": "If you say yes, ask the lender for copies of everything and online access to the loan."
+    },
+    {
+     "text": "Set an alert for each due date."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Will you tell me right away if a payment is missed?"
+    },
+    {
+     "text": "Is there a way to take me off the loan later? What does it take?"
+    },
+    {
+     "text": "Will this affect my own chance of getting a loan?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If the borrower doesn't pay, you will have to.",
+     "source": "cosign"
+    },
+    {
+     "text": "The lender may be able to come to you first, without trying to collect from the borrower.",
+     "source": "cosign"
+    },
+    {
+     "text": "Missed payments can show up on your credit report too.",
+     "source": "cf813"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"It's only a signature.\" or \"You'll never have to pay.\""
+    },
+    {
+     "text": "You're pushed to decide at the dealer's desk."
+    },
+    {
+     "text": "Your name is on the loan, but not on the car's title or the lease."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ]
+  },
+  "cat-67": {
+   "intro": "Ask for time to read it. A fair employer will let you take a contract home.",
+   "say": "Thank you. I'd like two days to read this before I sign.",
+   "do": [
+    {
+     "text": "Check that pay, hours, title, start date and benefits match what you were told."
+    },
+    {
+     "text": "Circle these words: non-compete, arbitration, repay, confidential, and \"work we own\"."
+    },
+    {
+     "text": "Ask for changes in writing. Keep a signed copy."
+    },
+    {
+     "text": "For a big job, or a strict non-compete, pay a job lawyer to read it."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What does the non-compete stop me from doing, where, and for how long?"
+    },
+    {
+     "text": "Do I have to pay anything back if I leave?"
+    },
+    {
+     "text": "How is the bonus or commission worked out, and when is it paid?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Non-compete rules differ by state. Most states allow reasonable ones, and a few ban almost all of them.",
+     "source": "wexnc"
+    },
+    {
+     "text": "Even with an arbitration agreement, you can choose to go to court for a sexual harassment or assault claim.",
+     "source": "faa"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"Everyone signs it, don't worry.\" Ask them to put that answer in an email."
+    },
+    {
+     "text": "You must pay for training, gear or a background check before you start. Fake jobs often do this."
+    },
+    {
+     "text": "They send you a check to deposit and ask you to send part of it on. That's a scam."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Non-compete, final pay and repayment rules depend on your state."
+  },
+  "cat-68": {
+   "intro": "Don't sign a severance paper on the spot. If pay is missing, write down your hours now and act soon.",
+   "say": "I'd like to read this at home and get advice. What is the deadline to answer?",
+   "do": [
+    {
+     "text": "Missing pay: make your own list of days, start and stop times, and what you were paid. Save pay stubs."
+    },
+    {
+     "text": "Ask for the missing pay in writing."
+    },
+    {
+     "text": "Not fixed? File a free complaint with the federal Wage and Hour Division, or your state labor office."
+    },
+    {
+     "text": "Severance: ask what you give up, what you get beyond what you're already owed, and what happens to your health insurance."
+    },
+    {
+     "text": "Apply for unemployment right away, usually in the state where you worked.",
+     "source": "usa_unemp"
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is unused vacation paid? When do I get my last paycheck?"
+    },
+    {
+     "text": "Can we change this? More weeks, a good reference, or no non-compete?"
+    },
+    {
+     "text": "Will you fight my unemployment claim?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If you are covered and not exempt, you must get at least one and a half times your hourly pay for hours over 40 in a week.",
+     "source": "usa_ot"
+    },
+    {
+     "text": "If you're 40 or older and are asked to give up age claims, you must get at least 21 days to think about it, or 45 days in a group layoff.",
+     "source": "owbpa"
+    },
+    {
+     "text": "After you sign that kind of agreement, you have 7 days to change your mind.",
+     "source": "owbpa"
+    },
+    {
+     "text": "You usually have two years to sue for unpaid wages, or three if the employer broke the law on purpose.",
+     "source": "flsa_sol"
+    }
+   ],
+   "watch": [
+    {
+     "text": "\"This offer ends today.\""
+    },
+    {
+     "text": "You're paid as a contractor but told when, where and how to work. You may really be an employee."
+    },
+    {
+     "text": "You're told to work before clocking in or after clocking out."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Last paycheck, vacation pay and unemployment rules depend on your state."
+  },
+  "cat-69": {
+   "intro": "Read the date on the letter first. You usually have 60 days to appeal, and faster action can keep money coming.",
+   "say": "I got a letter dated [date]. I want to appeal. Please tell me the form and the last day.",
+   "do": [
+    {
+     "text": "Find the letter's date and what it says you can do next."
+    },
+    {
+     "text": "Call Social Security at 1-800-772-1213, or sign in at ssa.gov. Don't use a number from an ad or text.",
+     "source": "usa_ssdeath"
+    },
+    {
+     "text": "Overpaid? You can ask them to look again, ask them to forgive it, or both."
+    },
+    {
+     "text": "Can't afford what they're taking? Ask for a smaller monthly amount."
+    },
+    {
+     "text": "Keep copies of everything you send, and proof of the date."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What exactly was decided, and what records did you use?"
+    },
+    {
+     "text": "If I appeal now, will my payments continue?"
+    },
+    {
+     "text": "Can you send me a copy of my file?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "You have 60 days after you get the notice to ask for the first appeal, called reconsideration.",
+     "source": "ss909"
+    },
+    {
+     "text": "If the overpayment wasn't your fault and paying it back would be unfair or too hard, they may forgive it. This is called a waiver.",
+     "source": "ss506"
+    },
+    {
+     "text": "Ask for a waiver within 30 days of the notice, and they won't start taking money until they decide.",
+     "source": "ss506"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Someone calls and says your Social Security number is suspended. Hang up. It's a scam."
+    },
+    {
+     "text": "Working while on benefits and not reporting it. It can cause a big overpayment."
+    },
+    {
+     "text": "You missed the 60 days. Appeal anyway, and explain the good reason you were late."
+    }
+   ],
+   "routes": [
+    "legal",
+    "eldercare",
+    "local"
+   ]
+  },
+  "cat-70": {
+   "intro": "You can appeal a cut or a denial. If you act before the date on the notice, your benefits may continue while you wait.",
+   "say": "I want a fair hearing. Please keep my benefits going until there's a decision.",
+   "do": [
+    {
+     "text": "Find two dates on the notice: the last day to appeal, and the last day to keep your benefits."
+    },
+    {
+     "text": "Ask for the hearing in writing. Keep proof of the date, such as a stamped copy."
+    },
+    {
+     "text": "Ask to see your case file before the hearing."
+    },
+    {
+     "text": "Gather pay stubs, rent, bills and medical papers that show the mistake."
+    },
+    {
+     "text": "Call legal aid. They do this for free."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What rule did you use, and what facts did you rely on?"
+    },
+    {
+     "text": "What document is missing? Can I send it today?"
+    },
+    {
+     "text": "Can someone come with me or speak for me?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "For SNAP (food stamps), you can ask for a hearing within 90 days of the action.",
+     "source": "snap15"
+    },
+    {
+     "text": "If you ask within the time on the notice, your SNAP usually continues at the old amount until the decision.",
+     "source": "snap15"
+    },
+    {
+     "text": "For a state hearing, the state must decide within 60 days of your request.",
+     "source": "snap15"
+    }
+   ],
+   "watch": [
+    {
+     "text": "If you lose, you may have to pay back benefits you got while you waited. Ask about this first."
+    },
+    {
+     "text": "You missed a renewal letter. Call and ask how to fix it. You may not need to start over."
+    },
+    {
+     "text": "A text says your EBT card is locked. Don't tap it. Call the number on the back of the card."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "Medicaid, cash help and unemployment each have their own deadline, and some are very short. Go by the date on your notice."
+  },
+  "cat-71": {
+   "intro": "Stay calm and polite. You can say you want to stay silent and want a lawyer. Never miss a court date.",
+   "say": "I want to stay silent. I want a lawyer. Am I free to go?",
+   "do": [
+    {
+     "text": "Stopped by police? Keep your hands where they can see them. Don't run, argue or resist, even if you think it's unfair."
+    },
+    {
+     "text": "Ask, \"Am I free to go?\" If yes, leave calmly."
+    },
+    {
+     "text": "Afterward, write down names, badge numbers, times, and who saw it."
+    },
+    {
+     "text": "Ticket or summons? Find the court date or the pay-by date, and check it on the court's own website."
+    },
+    {
+     "text": "Can't pay a fine? Ask the court for a payment plan, a lower amount, or community service before it's due."
+    }
+   ],
+   "ask": [
+    {
+     "text": "To the court: What happens if I just pay? Does it count as guilty or add points?"
+    },
+    {
+     "text": "To the court: How do I ask for a hearing or a public defender?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "When you're in custody, police must tell you about your right to stay silent and to have a lawyer before they question you.",
+     "source": "wexm"
+    },
+    {
+     "text": "If you agree to a search, you give up some protection. You can say, \"I don't agree to a search.\"",
+     "source": "wexf"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Trying to talk your way out of it. Ask for a lawyer, then stop talking about what happened."
+    },
+    {
+     "text": "Lying, or showing false papers. That can be a crime by itself."
+    },
+    {
+     "text": "A call that says there's a warrant and you must pay now. Real courts don't take gift cards or crypto."
+    },
+    {
+     "text": "Skipping court because you can't pay. That can lead to a warrant."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ],
+   "varies": "In some states you must give your name when police stop you. Drivers must show a license. Fine rules depend on your court."
+  },
+  "cat-72": {
+   "intro": "Only a lawyer or a representative approved by the Justice Department can give you immigration legal advice.",
+   "say": "Are you a lawyer or a DOJ-accredited representative? Please show me proof.",
+   "do": [
+    {
+     "text": "Check a lawyer's license with the state bar. Check a representative on the Justice Department's list."
+    },
+    {
+     "text": "Get a written contract with the price, in a language you read well."
+    },
+    {
+     "text": "Keep copies of every form and every receipt number."
+    },
+    {
+     "text": "Never sign a blank form, or one with facts that aren't true."
+    },
+    {
+     "text": "Check your case yourself at uscis.gov. Go to every court date."
+    },
+    {
+     "text": "Write down every deadline and court date. If one is close, tell the lawyer in your first call."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What are my choices, and what are the risks of applying?"
+    },
+    {
+     "text": "What do I pay you, and what is the government fee?"
+    },
+    {
+     "text": "Who will come to court with me?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "In the United States, a notary public (\"notario\") is not a lawyer and can't represent you in an immigration case.",
+     "source": "usc4"
+    },
+    {
+     "text": "USCIS won't contact you through your personal social media.",
+     "source": "usc3"
+    },
+    {
+     "text": "You can change your lawyer or representative at any time.",
+     "source": "usc4"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Someone promises a result, a work permit or a fast green card."
+    },
+    {
+     "text": "They keep your original papers."
+    },
+    {
+     "text": "You're asked to pay USCIS by gift card, wire or payment app."
+    },
+    {
+     "text": "Leaving the country, or applying for anything, before you've had advice. It could hurt your case."
+    }
+   ],
+   "routes": [
+    "legal",
+    "local"
+   ]
+  },
+  "cat-73": {
+   "intro": "Cancel in writing, save the proof, and check your next statement.",
+   "say": "Please cancel my subscription today and send me an email that confirms it.",
+   "do": [
+    {
+     "text": "Go through your card and bank statements for charges that repeat."
+    },
+    {
+     "text": "Find out where you signed up: the website, your phone's app store, or by phone. Cancel in that same place."
+    },
+    {
+     "text": "Take a screenshot of the page that confirms you cancelled."
+    },
+    {
+     "text": "Still charged? Dispute it with your card company in writing."
+    },
+    {
+     "text": "Put the end date of every free trial on your calendar, a few days early."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What is the last date I'll be charged?"
+    },
+    {
+     "text": "Is there a fee to cancel? Show me where I agreed to it."
+    },
+    {
+     "text": "Can I have a refund for the time I didn't use?"
+    },
+    {
+     "text": "When does this renew, and what will the new price be?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "An online seller that keeps charging you must give you a simple way to stop the charges.",
+     "source": "rosca"
+    },
+    {
+     "text": "For a credit card, your written dispute must reach the card company within 60 days after the first bill with the charge was sent.",
+     "source": "fcba"
+    },
+    {
+     "text": "You can stop an automatic bank payment by telling your bank at least three business days before it's due.",
+     "source": "efta"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You're sent from person to person, or offered deals, until you give up. Just repeat, \"Please cancel it now.\""
+    },
+    {
+     "text": "Stopping the card payment without cancelling. The company may say you still owe it."
+    },
+    {
+     "text": "A \"refund\" caller who wants to get into your computer."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local"
+   ]
+  },
+  "cat-74": {
+   "intro": "You can leave the presentation at any time. If you signed, look for the cancel date in the contract today.",
+   "say": "No, thank you. I'm leaving now. Please give me the gift you promised.",
+   "do": [
+    {
+     "text": "Before you go, set a time to leave, and leave your credit card in the room."
+    },
+    {
+     "text": "Just signed? Your state probably gives you a few days to cancel. Send the letter the exact way the contract says, and keep proof."
+    },
+    {
+     "text": "Want out of an older one? Call the resort first, and ask if it has a program to take it back."
+    },
+    {
+     "text": "Look up what the same timeshare sells for used. It is often very little."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What are the yearly fees, and how much have they gone up?"
+    },
+    {
+     "text": "When does this contract end? Would my children be stuck with it?"
+    },
+    {
+     "text": "Can I really book the weeks I want?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The federal three-day rule doesn't cover the sale of real estate, so your state's timeshare law and your contract matter most.",
+     "source": "cool0"
+    },
+    {
+     "text": "If a timeshare \"exit\" or resale company took your money, report it to the FTC and your state attorney general.",
+     "source": "cf1777"
+    }
+   ],
+   "watch": [
+    {
+     "text": "An exit or resale company that wants a big fee first, or says it already has a buyer."
+    },
+    {
+     "text": "Someone tells you to stop paying your fees. That can hurt your credit."
+    },
+    {
+     "text": "\"It's an investment.\" Most timeshares lose value."
+    },
+    {
+     "text": "They open a new credit card for you during the sale."
+    }
+   ],
+   "routes": [
+    "legal",
+    "ftc",
+    "aarp"
+   ],
+   "varies": "The number of days to cancel, and how to do it, are set by state law."
+  },
+  "cat-75": {
+   "intro": "Get a written estimate after they look at your things. Never pay a large deposit, and never sign blank papers.",
+   "say": "Please give me a binding estimate in writing, after you've looked at everything I'm moving.",
+   "do": [
+    {
+     "text": "Get three estimates from companies that look at your home in person or by video."
+    },
+    {
+     "text": "For a move to another state, look up the company's USDOT number on the federal mover site, FMCSA."
+    },
+    {
+     "text": "Make your own list of boxes and furniture, with photos."
+    },
+    {
+     "text": "Carry medicines, papers, jewelry and keys with you."
+    },
+    {
+     "text": "Check everything before you sign at delivery. Write any damage on the form."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Are you the mover, or a broker who gives the job to someone else?"
+    },
+    {
+     "text": "Is this estimate binding? What could make the price go up?"
+    },
+    {
+     "text": "What do you pay if you lose or break something?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "For a move between states, the mover must give you a written estimate.",
+     "source": "mv401"
+    },
+    {
+     "text": "With a non-binding estimate, the mover must hand over your things once you pay up to 110 percent of it. You may be billed for the rest later.",
+     "source": "mv407"
+    },
+    {
+     "text": "With a binding estimate, you pay the price in the estimate, unless you add things or services.",
+     "source": "mv403"
+    }
+   ],
+   "watch": [
+    {
+     "text": "The price jumps once your things are on the truck. If they won't unload, call the police and file a complaint with FMCSA."
+    },
+    {
+     "text": "No company name on the truck, no address, and cash only."
+    },
+    {
+     "text": "The basic coverage is free, but pays only a small amount for each pound. Ask about full value protection."
+    }
+   ],
+   "routes": [
+    "local",
+    "legal",
+    "ftc"
+   ],
+   "varies": "Moves inside one state follow that state's rules, not the federal ones."
+  },
+  "cat-76": {
+   "intro": "No course can promise you income. Take a week, and check the refund rules before you pay.",
+   "say": "Please email me the full price, the refund policy and the contract. I'll decide next week.",
+   "do": [
+    {
+     "text": "Search the name with \"refund\", \"complaint\" and \"lawsuit\"."
+    },
+    {
+     "text": "Look for free classes first, at your library, community college or local small business center."
+    },
+    {
+     "text": "Pay by credit card, not a loan, wire or payment app."
+    },
+    {
+     "text": "Already paid? Read the refund terms today, and ask for your money back in writing."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What do most students earn, not just the best ones? Can I see proof?"
+    },
+    {
+     "text": "What is the total price, including the next levels?"
+    },
+    {
+     "text": "Who will teach me, and how many hours of their time do I get?"
+    },
+    {
+     "text": "When does my access end? What is the last day to ask for a refund?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Promises of great wealth are a common sign of fraud.",
+     "source": "inv_flags"
+    },
+    {
+     "text": "If you paid by credit card and didn't get what was promised, you may be able to dispute it. Write within 60 days after the bill was sent.",
+     "source": "fcba"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You're told to open new credit cards or tell lenders something untrue."
+    },
+    {
+     "text": "\"The price goes up at midnight.\""
+    },
+    {
+     "text": "The cheap class is mostly a sales pitch for a much more expensive one."
+    },
+    {
+     "text": "You must sign that you won't post a bad review."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "aarp",
+    "local"
+   ]
+  },
+  "cat-77": {
+   "intro": "If the airline cancels and you choose not to go, you can get your money back. You don't have to take a voucher.",
+   "say": "You cancelled my flight and I'm not taking another one. I want a refund to my card, not a voucher.",
+   "do": [
+    {
+     "text": "Take a photo of the board, and save every message from the airline."
+    },
+    {
+     "text": "Ask for a new flight and a refund price at the same time, then choose."
+    },
+    {
+     "text": "Keep receipts for food, a hotel and rides."
+    },
+    {
+     "text": "Bag missing? File a report before you leave the airport, and keep the number."
+    },
+    {
+     "text": "No help? Complain to the airline in writing, then to the U.S. Department of Transportation."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Can you put me on another airline at no extra cost?"
+    },
+    {
+     "text": "Will you pay for a meal or hotel? Where is that written?"
+    },
+    {
+     "text": "To a hotel or rental site: What is the full price with all fees? What is the last day to cancel for free?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "If a flight is cancelled or changed a lot and you choose not to travel, you must get a full refund, even on a nonrefundable ticket.",
+     "source": "air260"
+    },
+    {
+     "text": "A big change includes leaving much earlier or arriving much later: 3 hours or more for U.S. flights, 6 hours or more for international.",
+     "source": "air2602"
+    },
+    {
+     "text": "If you book at least a week before the flight, airlines must let you hold the price or cancel without penalty for 24 hours.",
+     "source": "air259"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A \"customer service\" number from an online search. Use the number on the airline's own site or your ticket."
+    },
+    {
+     "text": "A rental host asks you to pay outside the website."
+    },
+    {
+     "text": "Travel insurance that doesn't cover changing your mind. Read what is not covered."
+    },
+    {
+     "text": "\"You won a free trip\", and all you have to pay is the fees."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local"
+   ]
+  },
+  "cat-78": {
+   "intro": "Look for the return date and the warranty before you argue. Then ask in writing for what you want: repair, replacement or refund.",
+   "say": "This broke on [date]. It's under warranty. Please repair it, replace it or refund me by [date].",
+   "do": [
+    {
+     "text": "Find the receipt, the order email, the serial number and the warranty."
+    },
+    {
+     "text": "Take photos or a video of the problem."
+    },
+    {
+     "text": "Contact the store first, then the maker. Write down names and dates."
+    },
+    {
+     "text": "Check whether your credit card adds extra warranty or return coverage."
+    },
+    {
+     "text": "Still no? Dispute the charge, complain to your state consumer office, or use small claims court."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What does the warranty cover, and who pays for shipping?"
+    },
+    {
+     "text": "Is there a restocking fee?"
+    },
+    {
+     "text": "Which words in the warranty are you using to say no?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A company generally can't cancel your warranty just because you used another brand's part or a different repair shop.",
+     "source": "mag2"
+    },
+    {
+     "text": "If a company gives you a written warranty, it can't take away the basic \"implied\" warranty that a product should work. It may limit how long that lasts.",
+     "source": "mag4"
+    },
+    {
+     "text": "An online order that doesn't ship on time: the seller must let you cancel and get your money back.",
+     "source": "mailorder"
+    }
+   ],
+   "watch": [
+    {
+     "text": "No federal law makes a store take back something just because you changed your mind. The store's policy decides."
+    },
+    {
+     "text": "An extended warranty that repeats what the maker already gives you."
+    },
+    {
+     "text": "You're told to call a \"support\" number that wants to get into your computer."
+    }
+   ],
+   "routes": [
+    "local",
+    "ftc",
+    "legal"
+   ],
+   "varies": "Some states give you more warranty and refund rights."
+  },
+  "cat-79": {
+   "intro": "Ask for the price before the treatment, and ask what is most important today. Good vets are used to this question.",
+   "say": "I love my pet, and my budget is $[amount]. What would you do first?",
+   "do": [
+    {
+     "text": "Emergency signs: trouble breathing, collapse, bleeding that won't stop, a seizure, can't pass urine, a swollen hard belly, or eating something poisonous. Call the nearest emergency vet now."
+    },
+    {
+     "text": "Write down what you've seen: when it began, eating, drinking, bathroom, energy."
+    },
+    {
+     "text": "Bring all medicines, food names and any past records."
+    },
+    {
+     "text": "Ask for a written estimate with a low and a high price."
+    }
+   ],
+   "ask": [
+    {
+     "text": "What do you think is wrong, and how sure are you?"
+    },
+    {
+     "text": "What will this test change about the treatment?"
+    },
+    {
+     "text": "Is there a less costly choice that is still kind to my pet?"
+    },
+    {
+     "text": "What should I watch for at home, and when should I come back?"
+    },
+    {
+     "text": "Is it safe to wait a day for a second opinion? Can I have the records and X-rays to take with me?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Vet offices may offer a medical credit card. If you don't pay it all off in the promotion time, you may owe a lot of interest.",
+     "source": "cf1827"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You're asked to sign a blank or \"as needed\" approval. Set a dollar limit, and ask them to call you before they go over it."
+    },
+    {
+     "text": "You feel guilty about the cost. Choosing a simpler plan is not being a bad owner."
+    },
+    {
+     "text": "You can't pay. Ask about payment plans, vet schools, local shelters and pet charities."
+    }
+   ],
+   "routes": [
+    "local"
+   ]
+  },
+  "cat-80": {
+   "intro": "Read what isn't covered before you look at the price. Problems your pet already has usually aren't covered.",
+   "say": "Please send me the full policy and a list of what is not covered, before I buy.",
+   "do": [
+    {
+     "text": "Get your pet's full vet records first. The company will look at them."
+    },
+    {
+     "text": "Compare three plans with the same deductible, payback percent and yearly limit."
+    },
+    {
+     "text": "Work out the cost over your pet's whole life. The price usually goes up as pets get older."
+    },
+    {
+     "text": "Think about saving the same amount each month."
+    }
+   ],
+   "ask": [
+    {
+     "text": "How do you decide what is \"pre-existing\"?"
+    },
+    {
+     "text": "How long do I wait before coverage starts, for accidents, illness and knee or hip problems?"
+    },
+    {
+     "text": "Do you pay the vet, or do I pay first and wait?"
+    },
+    {
+     "text": "Does the exam fee count? What about dental, or special food?"
+    },
+    {
+     "text": "How much did prices go up last year for a pet like mine?"
+    },
+    {
+     "text": "Is there a yearly or lifetime limit on what you pay?"
+    }
+   ],
+   "facts": [],
+   "watch": [
+    {
+     "text": "A \"wellness plan\" isn't insurance. Add up what you would really use."
+    },
+    {
+     "text": "Switching companies. A problem covered now may count as pre-existing with the new one."
+    },
+    {
+     "text": "A claim is denied. Ask for the reason in writing, and ask your vet to help you appeal."
+    }
+   ],
+   "routes": [
+    "local"
+   ],
+   "varies": "Your state insurance department oversees these policies and takes complaints. Free look periods depend on the state."
+  },
+  "cat-81": {
+   "intro": "Never give a pet human medicine unless your vet says so. Some common ones can kill.",
+   "say": "May I have a written prescription, so I can compare prices?",
+   "do": [
+    {
+     "text": "Swallowed something bad? Call your vet or an animal poison line right away. Have the package with you."
+    },
+    {
+     "text": "Ask the vet the exact dose, how often, for how long, and what to do if you miss one."
+    },
+    {
+     "text": "Tell the vet about everything your pet takes, including flea products and supplements."
+    },
+    {
+     "text": "Compare prices at your vet, a local pharmacy and an online pharmacy."
+    },
+    {
+     "text": "Buy online only from a pharmacy that asks for a prescription and is licensed in your state."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Is there a generic, or a human pharmacy that sells the same thing for less?"
+    },
+    {
+     "text": "What side effects mean I should stop and call you?"
+    },
+    {
+     "text": "Can it be given with food? Does it need to be kept cold?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Pain pills for people, such as ibuprofen, naproxen or acetaminophen, may harm your pet. Call the vet before you give any.",
+     "source": "fda_pain"
+    },
+    {
+     "text": "Xylitol, a sweetener in many sugar-free gums and candies, can poison dogs. Call a vet right away if your dog eats some.",
+     "source": "fda_xyl"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Dog flea medicine on a cat. Some kinds are poisonous to cats."
+    },
+    {
+     "text": "A website that says \"no prescription needed\", or has no address or phone number."
+    },
+    {
+     "text": "The pills look different from last time. Call before you give them."
+    }
+   ],
+   "routes": [
+    "local"
+   ],
+   "varies": "Whether a vet must give you a written prescription depends on your state. Most will if you ask."
+  },
+  "cat-82": {
+   "intro": "Start with your email. If someone gets into it, they can reset everything else.",
+   "say": "I never share codes or passwords, not even with support.",
+   "do": [
+    {
+     "text": "Make each password long, at least 16 characters, and different for every account.",
+     "source": "cisa_pw"
+    },
+    {
+     "text": "Use a password manager to make and remember them.",
+     "source": "cisa_pw"
+    },
+    {
+     "text": "Turn on two-step sign-in (MFA) for email, bank and phone accounts.",
+     "source": "cisa_mfa"
+    },
+    {
+     "text": "Turn on automatic updates for your phone and computer.",
+     "source": "cisa_upd"
+    },
+    {
+     "text": "Hacked? From another device, change the password, sign out everywhere, and check that the recovery phone and email are still yours."
+    },
+    {
+     "text": "Then tell your contacts, and call your bank if money accounts could be involved."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Did I use this same password anywhere else?"
+    },
+    {
+     "text": "Who can get into my accounts if I'm sick or die? Where is that written down?"
+    },
+    {
+     "text": "Can I use an app or a security key, not a text code?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A second step protects you even if someone steals your password.",
+     "source": "cisa_mfa"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Someone asks you to read back a code. That code is the key to your account."
+    },
+    {
+     "text": "A pop-up or caller says you're hacked and must call now."
+    },
+    {
+     "text": "You get a sign-in approval you didn't ask for. Tap \"No\", then change your password."
+    },
+    {
+     "text": "A notebook of passwords is fine at home if it's locked away. Don't carry it with you."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc"
+   ]
+  },
+  "cat-83": {
+   "intro": "You don't have to fill in every box. Share the least you can.",
+   "say": "Why do you need that, and what happens if I don't give it?",
+   "do": [
+    {
+     "text": "On your phone, open Settings, then Privacy. Turn off location, microphone and contacts for apps that don't need them."
+    },
+    {
+     "text": "On social media, set your posts to friends only. Hide your birthday, phone number and hometown."
+    },
+    {
+     "text": "Delete apps and accounts you don't use."
+    },
+    {
+     "text": "Search your own name. Ask people-search sites to take your page down. It's free to ask."
+    },
+    {
+     "text": "Freeze your credit, so stolen details are less useful."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Will you sell or share my information? How do I say no?"
+    },
+    {
+     "text": "Can I use this without making an account?"
+    },
+    {
+     "text": "How do I delete my data?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "A credit freeze is free. You ask each of the three credit companies.",
+     "source": "usa_freeze"
+    },
+    {
+     "text": "Phishing messages try to get you to open something harmful or share private details.",
+     "source": "cisa_phish"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Quizzes that ask your first pet, first car or mother's maiden name. Those are security answers."
+    },
+    {
+     "text": "Posting travel plans while you're away."
+    },
+    {
+     "text": "A friend request from someone you're already friends with. The account may be fake."
+    },
+    {
+     "text": "Someone is using your phone or accounts to track you. If you're afraid of a partner, get help from a safer device. Call 1-800-799-7233."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "local"
+   ],
+   "varies": "Some states give you the right to see or delete the data a company has on you."
+  },
+  "cat-84": {
+   "intro": "Change the password first, then turn off what you don't use. Cameras and speakers need the most care.",
+   "say": "Before you leave, please show me how to change the password, and take your own access off.",
+   "do": [
+    {
+     "text": "Change the password that came with your Wi-Fi router and every device.",
+     "source": "cisa_home"
+    },
+    {
+     "text": "Turn on two-step sign-in for the camera and lock apps."
+    },
+    {
+     "text": "Turn on automatic updates. Replace devices the maker no longer updates."
+    },
+    {
+     "text": "Put guests and smart devices on a separate \"guest\" Wi-Fi network."
+    },
+    {
+     "text": "Point cameras away from bedrooms, bathrooms and the neighbors."
+    },
+    {
+     "text": "Look at who has access to the app. Remove old roommates, ex-partners and installers."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Before you buy: Is there a monthly fee, and what stops working without it?"
+    },
+    {
+     "text": "Where are the videos kept, and who can see them?"
+    },
+    {
+     "text": "How many years will you send security updates?"
+    },
+    {
+     "text": "Will the door lock or heat still work if the internet goes out?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Use long passwords, at least 16 characters, with a different one for each device.",
+     "source": "cisa_pw"
+    },
+    {
+     "text": "Updates fix security problems, so turn on automatic ones.",
+     "source": "cisa_upd"
+    }
+   ],
+   "watch": [
+    {
+     "text": "Moving in or selling? Reset every lock, camera and thermostat that stays with the house."
+    },
+    {
+     "text": "Lights, heat or locks change by themselves. Someone may still have access. If you feel unsafe, call 911."
+    },
+    {
+     "text": "Buying things by voice is turned on. Add a PIN or turn it off."
+    },
+    {
+     "text": "Don't count on a smart speaker to reach 911. Many can't. Keep a phone close."
+    }
+   ],
+   "routes": [
+    "ftc",
+    "local"
+   ],
+   "varies": "Rules about recording sound and video of other people depend on your state."
+  }
+ }
+}

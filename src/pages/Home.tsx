@@ -2,13 +2,14 @@ import { useMemo, useState } from 'react'
 import { categories, categoryHref, homeCards, routesFor, searchCategories, type Category } from '../data/categories'
 import { GENERAL_LINE } from '../data/copy'
 import { Link } from '../lib/router'
-import { Page, RouteCard, Sourced } from '../ui'
+import { GuideList, Page, RouteCard, Sourced } from '../ui'
+import { guides, GUIDES_CHECKED } from '../data/guides'
 import { scamTopics } from '../data/scams'
 import { isCrisis } from '../lib/guide'
 
 const clusters = [...new Set(categories.map((c) => c.cluster))]
 const CatLink = ({ c }: { c: Category }) => (
-  <Link className="card" to={categoryHref(c)}><h3>{c.name}</h3><span>{c.subtopics.join(', ')}</span>{!c.live && <p className="soon">Coming soon</p>}</Link>
+  <Link className="card" to={categoryHref(c)}><h3>{c.name}</h3><span>{c.subtopics.join(', ')}</span></Link>
 )
 
 export function Home() {
@@ -31,7 +32,7 @@ export function Home() {
           <ul className="grid">
             {homeCards.map((c) => (
               <li key={c.title}><Link className="card" to={c.href}><h2>{c.title}</h2>
-                <ul className="rows">{c.rows.map((r) => <li key={r}>{r}</li>)}</ul>{!c.live && <p className="soon">Coming soon</p>}</Link></li>
+                <ul className="rows">{c.rows.map((r) => <li key={r}>{r}</li>)}</ul></Link></li>
             ))}
           </ul>
           <button className="btn second" aria-expanded={all} onClick={() => setAll(!all)}>{all ? 'Hide the full list' : 'See all 85 topics'}</button>
@@ -44,26 +45,31 @@ export function Home() {
   )
 }
 
-/** Finished scam topics show their content. A topic that isn't ready gives no coaching, only a person to talk to. */
+/** Every topic: the six phone scams, or a guide built from content/topics. */
 export function CategoryPage({ c }: { c: Category }) {
   const ids = routesFor(c)
   const scam = scamTopics[c.id]
-  if (scam) return (
-    <Page title={c.name} back={{ to: '/', label: 'All topics' }} line={GENERAL_LINE}>
-      <p>{scam.intro}</p>
-      <Link className="btn second" to="/emergency/paid">I already sent money or shared details</Link>
-      <h2>Signs it is a scam</h2><Sourced items={scam.signs} />
-      <h2>What to do</h2><Sourced items={scam.steps} />
-      <h2>Talk to a person</h2>{ids.map((id) => <RouteCard key={id} id={id} />)}
-    </Page>
-  )
+  const g = guides[c.id]
+  const paid = <Link className="btn second" to="/emergency/paid">I already sent money or shared details</Link>
   return (
     <Page title={c.name} back={{ to: '/', label: 'All topics' }} line={GENERAL_LINE}>
-      <p><strong>Coming soon.</strong> We have not finished this topic, so we won't guess. Here is who can help now.</p>
-      {c.id === 'cat-08' && <p>If someone is in danger right now, call 911.</p>}
-      {c.tag === 'scam' && <Link className="btn" to="/emergency">This is happening now</Link>}
-      <h2>Talk to a person</h2>
-      {ids.map((id) => <RouteCard key={id} id={id} />)}
+      {scam ? <>
+        <p>{scam.intro}</p>
+        {paid}
+        <h2>Signs it is a scam</h2><Sourced items={scam.signs} />
+        <h2>What to do</h2><Sourced items={scam.steps} />
+      </> : g && <>
+        <p>{g.intro}</p>
+        {c.tag === 'scam' && c.id !== 'cat-08' && paid}
+        <section className="card" style={{ marginTop: 16 }}><h2 style={{ marginTop: 0 }}>What you can say</h2><p className="say">"{g.say}"</p></section>
+        <h2>What to do</h2><GuideList items={g.do} />
+        <h2>Questions to ask</h2><GuideList items={g.ask} />
+        {g.facts.length > 0 && <><h2>Good to know</h2><GuideList items={g.facts} /></>}
+        <h2>Watch for these</h2><GuideList items={g.watch} />
+        {g.varies && <><h2>Rules vary by state</h2><p>{g.varies}</p></>}
+        <p className="source">Lines with a source link were matched to that page on {GUIDES_CHECKED}. Other lines are general tips that an expert has not reviewed yet.</p>
+      </>}
+      <h2>Talk to a person</h2>{ids.map((id) => <RouteCard key={id} id={id} />)}
     </Page>
   )
 }

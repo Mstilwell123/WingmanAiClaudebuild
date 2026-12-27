@@ -56,12 +56,13 @@ test('medical: exact line on every screen, emergency routes to 911 and 988', asy
   await expect(page.getByRole('link', { name: 'Call 911' })).toBeVisible()
   await expect(page.getByRole('link', { name: 'Call 988' })).toBeVisible()
 })
-test('search: crisis words show 988; unfinished topics give no coaching', async ({ page }) => {
+test('search: crisis words show 988; a topic has words to say, sourced facts and people to call', async ({ page }) => {
   await page.goto('/')
   await page.getByLabel('Or search for a topic').fill('suicidal')
   await expect(page.getByRole('link', { name: 'Call 988' })).toBeVisible()
   await page.goto('/category/cat-13')
-  await expect(page.getByText('Coming soon.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'What you can say' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Source: CFPB/ }).first()).toHaveAttribute('href', /^https:\/\//)
   await expect(page.getByRole('link', { name: 'Open website: Find free legal aid' })).toBeVisible()
 })
 test('accident: 911 before capture, and no walkaround when unsafe', async ({ page }) => {

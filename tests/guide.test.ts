@@ -18,6 +18,8 @@ describe('CG-I3: the right topic comes first', () => {
     ['I see a new specialist tomorrow', 'cat-01'], ['insurance denied my surgery', 'cat-01'], ['help me get ready for a doctor appointment', 'cat-01'],
     ['Free living trust seminar', 'cat-15'], ['I got an eviction notice', 'cat-50'], ['landlord changed the locks', 'cat-51'],
     ['landlord won\u2019t give my deposit back', 'cat-52'], ['huge hospital bill', 'cat-03'], ['I met a man online and he wants money for dating', 'cat-26'],
+    ['the funeral home wants $12,000', 'cat-17'], ['my nephew is taking money from grandma', 'cat-08'], ['they say I was overpaid by social security', 'cat-69'], ['the HOA fined me', 'cat-46'], ['the airline cancelled my flight', 'cat-77'],
+    ['my dog ate something and is sick', 'cat-79'], ['my son wants me to cosign his loan', 'cat-66'], ['the furnace guy says I need a new one', 'cat-41'], ['I am turning 65 next month', 'cat-04'], ['I was laid off and they want me to sign a severance paper', 'cat-68'],
   ])('%s', (t, id) => expect(suggest(t)[0]?.id).toBe(id))
   it('gives at most three, and nothing when it does not know', () => {
     expect(suggest('IRS microsoft lottery medicare card jail bail').length).toBeLessThanOrEqual(3)

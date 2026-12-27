@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { categoryById, categoryHref, routesFor, searchCategories, type Category } from '../data/categories'
 import { GENERAL_LINE, MEDICAL_LINE } from '../data/copy'
+import { guides } from '../data/guides'
 import { topics } from '../data/medical'
 import { routes, type Route } from '../data/routes'
 import { scamTopics } from '../data/scams'
@@ -13,18 +14,18 @@ type Step = 'danger' | 'pressure' | 'who' | 'what' | 'pick' | 'recap' | 'crisis'
 type Who = 'me' | 'parent' | 'other'
 const order: Step[] = ['danger', 'pressure', 'who', 'what', 'pick', 'recap']
 
-/** What to do first, taken only from the reviewed topic content. */
+/** What to do first, taken only from the topic's own content. */
 function firstSteps(c: Category): string[] {
   const s = scamTopics[c.id]
   if (s) return s.steps.map((x) => x.text).slice(0, 3)
   if (c.id === 'cat-01') return topics[0]!.ask.map((x) => `Ask: ${x.text}`).slice(0, 3)
   if (c.id === 'cat-85') return ['Check that no one is hurt. Call 911 if anyone is.', 'Get safely away from traffic.', 'Then open Car Accident to record the scene and details.']
-  return []
+  return guides[c.id]?.do.map((x) => x.text).slice(0, 3) ?? []
 }
 export function recapText(c: Category): string {
   const steps = firstSteps(c)
   const r: Route[] = routesFor(c).map((id) => routes[id])
-  return [`Topic: ${c.name}`, ...(steps.length ? ['', 'First steps:', ...steps.map((s, n) => `${n + 1}. ${s}`)] : []), '', 'Who can help:',
+  return [`Topic: ${c.name}`, '', 'First steps:', ...steps.map((s, n) => `${n + 1}. ${s}`), '', 'Who can help:',
     ...r.map((x) => `- ${x.name}${x.tel ? `: ${x.tel}` : ''}${x.url ? ` ${x.url}` : ''}`), '', c.id === 'cat-01' ? MEDICAL_LINE : GENERAL_LINE].join('\n')
 }
 
@@ -75,16 +76,16 @@ export function Check() {
     <p id="w-h" className="saved">Not saved and not sent anywhere. Leave out account and ID numbers.</p>
     <p role="alert">{err}</p><button className="btn">Next</button></form>)
   if (step === 'pick') return found.length ? shell('Which is closest?', <div className="stack">
-    {found.map((c) => <button key={c.id} className="btn second big" onClick={() => { setPicked(c); setStep('recap') }}>{c.name}{!c.live && ' (coming soon)'}</button>)}
+    {found.map((c) => <button key={c.id} className="btn second big" onClick={() => { setPicked(c); setStep('recap') }}>{c.name}</button>)}
     {big('None of these', () => { setFound([]) })}</div>)
     : shell("We can't match that yet", <><p>We won't guess. These people can point you the right way.</p><RouteCard id="local" /><RouteCard id="legal" /><RouteCard id="aarp" />
       <Link className="btn second" to="/">Look through all topics</Link></>)
   const c = picked ?? categoryById('cat-32')!
   const steps = firstSteps(c)
-  return shell(c.live ? `Your next steps: ${c.name}` : c.name, <>
+  return shell(`Your next steps: ${c.name}`, <>
     {who !== 'me' && <p><strong>Start by asking what they want.</strong> {who === 'parent' ? 'Your parent or relative' : 'The person this is about'} decides. You are there to help.</p>}
-    {steps.length ? <ol className="list">{steps.map((s) => <li key={s}>{s}</li>)}</ol> : <p>We have not finished this topic, so we won't guess. Here is who can help now.</p>}
-    {c.live && <Link className="btn" to={categoryHref(c)}>Open {c.name}</Link>}
+    <ol className="list">{steps.map((s) => <li key={s}>{s}</li>)}</ol>
+    <Link className="btn" to={categoryHref(c)}>Open {c.name}</Link>
     {(c.tag === 'scam') && <p style={{ marginTop: 12 }}><Link className="btn second" to="/emergency/known">Someone I know is part of this</Link></p>}
     <h2>Talk to a person</h2>{routesFor(c).map((id) => <RouteCard key={id} id={id} />)}
     <button className="btn second" onClick={async () => { try { await navigator.clipboard.writeText(recapText(c)); setCopied('Copied. You can paste it into a message or note.') } catch { setCopied('Copying is blocked in this browser. Take a screenshot instead.') } }}>Copy these steps</button>

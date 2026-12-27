@@ -26,6 +26,13 @@ const rules: [RegExp, string, number][] = [
   [/\b(roof\w*|siding)\b/, 'cat-40', 4], [/\b(contractor|handyman|remodel\w*)\b/, 'cat-37', 4], [/\bsolar\b/, 'cat-42', 5], [/\b(debt collector|collections?|collection agency)\b/, 'cat-61', 5], [/\b(sued|lawsuit|summons)\b/, 'cat-62', 4],
   [/\b(crypto\w*|bitcoin)\b/, 'cat-27', 4], [/\b(met online|dating|online (boyfriend|girlfriend))\b/, 'cat-26', 5], [/\b(suspicious|strange|weird) (text|email)\b|\b(text|email)\b.{0,30}\b(link|package|delivery)\b/, 'cat-25', 5],
   [/\bsocial security\b/, 'cat-69', 3], [/\btimeshare\b/, 'cat-74', 6], [/\b(repossess\w*|repo man)\b/, 'cat-59', 6], [/\bannuit\w+\b/, 'cat-33', 5], [/\breverse mortgage\b/, 'cat-35', 6], [/\b(mechanic|car repair|repair shop)\b/, 'cat-55', 5], [/\bidentity\b/, 'cat-29', 4],
+  [/\b(funeral|cremat\w*|casket|burial)\b/, 'cat-17', 5], [/\b(probate|executor)\b/, 'cat-14', 5], [/\bpower of attorney\b/, 'cat-11', 6], [/\binherit\w*\b/, 'cat-18', 4],
+  [/\b(caregiver|aide|nephew|niece|son|daughter|neighbor)\b.{0,40}\b(stealing|taking|took|stole) .{0,20}(money|checks?|savings|jewelry)\b/, 'cat-08', 7], [/\bburn(ed|t)? ?out\b/, 'cat-10', 4],
+  [/\b(dentist|dental|crown|root canal|implants?|eye exam)\b/, 'cat-05', 5], [/\bmedicaid\b/, 'cat-04', 4], [/\bturn(ing|ed|s)? 65\b/, 'cat-04', 5],
+  [/\b(furnace|air condition\w*|hvac|heat pump)\b/, 'cat-41', 5], [/\b(hoa|homeowners'? association)\b/, 'cat-46', 6], [/\bproperty tax\w*\b/, 'cat-47', 6], [/\b(refinanc\w*|foreclos\w*|mortgage)\b/, 'cat-45', 4], [/\b(mold|no heat|won'?t fix)\b/, 'cat-53', 4],
+  [/\b(payday|title) loan\b/, 'cat-64', 6], [/\bstudent loans?\b/, 'cat-65', 6], [/\bco-?sign\w*\b/, 'cat-66', 6], [/\b(severance|laid off|unpaid wages|overtime|last paycheck)\b/, 'cat-68', 5], [/\b(food stamps|snap benefits|ebt)\b/, 'cat-70', 6], [/\boverpa(id|yment)\b.{0,40}\bsocial security\b|\bsocial security\b.{0,40}\boverpa(id|yment)\b/, 'cat-69', 5],
+  [/\b(immigration|green card|notario|uscis|visa application)\b/, 'cat-72', 5], [/\b(subscription|free trial|gym membership)\b/, 'cat-73', 5], [/\b(movers?|moving company)\b/, 'cat-75', 5], [/\b(flight|airline|hotel booking)\b/, 'cat-77', 5], [/\b(car dealer\w*|used car|buying a car)\b/, 'cat-57', 5], [/\b(car|extended|vehicle) warranty\b/, 'cat-56', 5],
+  [/\b(my|the) (dog|cat|puppy|kitten|pet)\b.{0,40}\b(sick|hurt|ate|vet|surgery|limping)\b|\bvet bill\b/, 'cat-79', 6], [/\bpet insurance\b/, 'cat-80', 6], [/\b(small claims)\b/, 'cat-63', 6],
 ]
 const harm: Record<Category['tag'], number> = { urgent: 3, scam: 2, legal: 1, standard: 0 }
 

@@ -1,0 +1,337 @@
+@cat-25
+i: Don't tap the link. If the message might be real, contact the company yourself another way.
+s: I don't use links in messages. I'll call the number on my card or bill.
+d: cisa_phish | Don't tap, reply, or use the "unsubscribe" link. | Don’t reply or click on any attachment or link, including any “unsubscribe” link.
+d: cisa_phish | To check, find the company's contact details on your own. | look up another way to contact the company or person directly
+d: Forward scam texts to 7726 (SPAM), then report and delete them.
+d: Tapped it already? Close the page. Change the password for that account from another device, and call your bank if you typed card or bank details.
+a: Was I expecting this message?
+a: Does the web address match the real company's address exactly?
+a: Why does this need to happen today?
+f: usa_imp | Government agencies usually contact you first by letter, not by text or a surprise call. | government agencies typically initiate communication with you by letter
+f: cf2094 | QR codes can be faked too. Don't scan one you were not expecting. | Don’t click on links or scan QR codes from messages you don’t recognize or trust.
+w: cisa_phish | Urgent or scary wording that says something bad will happen if you don't act. | claim dire consequences for not responding immediately
+w: A delivery text that wants a small "redelivery fee", or a toll text with a link to pay.
+w: cisa_phish | A misspelled or odd web address or email address. | Incorrect or misspelled email addresses or links
+w: A code arrives that you didn't ask for, and someone wants you to read it to them. Never share it.
+r: aarp ftc ic3
+@cat-26
+i: If someone you have never met in person asks for money, stop. That is how romance scams work.
+s: I don't send money to people I haven't met. If you care about me, you'll understand.
+d: Stop sending money, gift cards, crypto and private photos.
+d: Search the person's photo with a reverse image search. Search their story plus the word "scam".
+d: Tell one person you trust what is going on, and show them the messages.
+d: Already paid? Call your bank or card company right away. Save the messages before you block the person.
+a: Have we ever met face to face? Why does the meeting always fall through?
+a: Has this person asked me to keep it secret?
+a: What would I tell a friend who told me this story?
+f: cf2094 | Scammers often ask for unusual kinds of payment: gift cards, wire transfers, crypto or payment apps. | unusual payment methods, like gift cards, wire transfer, cryptocurrency, or payment apps
+f: cf1777 | You can report it to the FTC and to the FBI's internet crime center. | Report the fraud or scam to the FTC at reportfraud.ftc.gov or FBI Internet Crimes Complaint Center at ic3.gov
+w: They say they love you very fast, but can never meet or do a clear video call.
+w: They work far away: military, oil rig, ship, overseas doctor.
+w: There is always an emergency: a hospital bill, a plane ticket, a customs fee.
+w: They offer to teach you how to invest in crypto.
+w: They ask you to receive and send on money or packages. That could make you part of a crime.
+r: aarp ftc ic3
+@cat-27
+i: No real investment has guaranteed high returns. Check the person and the company before you send a dollar.
+s: Send me your full name and registration number. I'll check them at Investor.gov before we talk again.
+d: inv_check | Look up the person, free, at Investor.gov. It shows licenses and any disciplinary history. | You can also learn about any disciplinary history
+d: Call the real firm at a number you find yourself, and ask if this person works there.
+d: Talk it over with someone who earns nothing from your choice.
+d: Money stuck? Stop paying. Don't pay a "tax" or "fee" to get it out. Report it today.
+a: How could I lose money on this?
+a: What fees do I pay, and what do you earn?
+a: Can I take my money out any time? Show me where it says so.
+f: inv_flags | Promises of guaranteed returns or "risk-free" investing are red flags for fraud. | Promises of great wealth and guaranteed returns
+f: inv_crypto | Some fake crypto sites demand extra "taxes" before you can take out profits that were never real. | pay additional costs (such as purported taxes) to withdraw fake “profits”
+f: inv_check | Unlicensed people commit much of the investment fraud in the United States. | Unlicensed, unregistered persons commit much of the investment fraud in the United States.
+w: The tip came from someone you met online, a group chat, or an ad with a celebrity.
+w: The app shows big gains, and a small early withdrawal worked. That is part of the trick.
+w: inv_flags | Pressure to invest right now. | Pressure to invest right now
+w: You are told to say something untrue to your bank.
+r: aarp ftc ic3
+@cat-28
+i: If the price looks too good, check the store before you pay. Use a credit card, not a debit card or payment app.
+s: The item never came. I dispute this charge and I'm sending you a written notice today.
+d: Search the store's name with the words "scam" and "complaint" first.
+d: Look for a street address, a working phone number and a clear return policy.
+d: Save the order page, the ad, the receipt and every message.
+d: usa_online | Never arrived? Contact the seller first, then file a complaint with your state consumer office. | try to resolve it by contacting the seller or website first
+d: Dispute the charge with your card company if the seller doesn't fix it.
+a: Is this web address the real brand's address, or close to it?
+a: Who pays for return shipping, and where does it go?
+f: mailorder | If no ship date is given, an online seller generally must ship within 30 days, or offer you the choice to cancel for a refund. | within thirty (30) days after receipt of a properly completed order from the buyer
+f: fcba | For a credit card, send your written dispute so it arrives within 60 days after the first bill with the charge was sent. Use the address for billing disputes. | within sixty days after having transmitted to an obligor a statement
+f: fcba | The card company must confirm it got your letter within 30 days, and settle the dispute within two billing cycles, 90 days at most. | in no event later than ninety days
+w: They accept only gift cards, wire, crypto or a payment app.
+w: The tracking number shows a delivery to a different address or town. Tell your card company.
+w: A site that opened recently and sells everything at 70 to 90 percent off.
+r: ftc aarp local
+@cat-29
+i: Act in this order: stop the account that was hit, freeze your credit, then report it.
+s: My identity was stolen. Please close or freeze this account and send me a letter that confirms it.
+d: Call the fraud department where it happened. Ask them to freeze or close the account, then change the password.
+d: usa_freeze | Freeze your credit with all three companies: Equifax, Experian and TransUnion. It is free. | for free by contacting each of the three major credit reporting agencies
+d: usa_id | Report it at IdentityTheft.gov or call 877-438-4338, and use the recovery plan it gives you. | IdentityTheft.gov or call 1-877-438-4338
+d: Check your credit reports at AnnualCreditReport.com, and list anything that isn't yours.
+d: Keep a folder with every letter, date and name.
+a: What accounts or loans were opened in my name, and on what date?
+a: Will you remove this debt and tell the credit companies in writing?
+f: usa_freeze | If you ask online or by phone, the freeze must be in place within one business day. | Online or by phone: agencies must freeze your credit report within one business day
+f: usa_freeze | When you need new credit, a freeze must be lifted within one hour of an online or phone request. | Online or by phone: agencies must lift the freeze within one hour
+f: cf1341 | A "credit lock" is no more effective than a free freeze, and it may cost money. | Credit locks are no more effective than security freezes, which are free
+f: usa_id | For tax identity theft, the IRS form is 14039. | Form 14039
+w: usa_id | Your mail stops coming, or bills arrive for things you didn't buy. | Mail stops coming to or is missing from your mailbox
+w: Your phone suddenly loses service. Someone may have moved your number. Call your phone company from another phone.
+w: usa_id | Debt collectors call about accounts you never opened. | Debt collection calls for accounts you did not open
+r: ftc aarp local
+@cat-30
+i: Move fast on the payment, and be careful of anyone who promises to get your money back for a fee.
+s: I was scammed. Please try to stop or reverse this payment, and tell me your fraud claim number.
+d: Card or bank transfer: call the bank's fraud line now. Ask them to reverse it and to protect the account.
+d: Wire: call the bank or wire company and ask for a recall right away.
+d: Gift card: call the card company on the back of the card. Keep the card and the receipt.
+d: Crypto: report it to the exchange you used. Save the wallet address and transaction ID.
+d: cf1777 | Report it to the FTC, the FBI at ic3.gov, and your local police. | contact the Federal Bureau of Investigation (FBI), the Federal Trade Commission (FTC), your state attorney general, or your local police
+d: Change your passwords, starting with email and bank.
+a: To the bank: What is my claim number, and when will I hear back?
+a: To the bank: If you say no, how do I appeal?
+a: To a tax professional: Can I deduct any of this loss?
+f: cf1777 | Real agencies do not ask you to send money to "protect" it, or to buy gift cards. | Real government agencies and financial institutions do not threaten you or ask you to send money to “protect it”.
+w: A "recovery expert", lawyer or agent contacts you first and wants a fee, your bank login, or crypto. That is often the second scam.
+w: Someone says your money was found and you must pay tax to release it.
+w: You feel ashamed and want to hide it. These are professional criminals, and telling someone helps you stop the loss.
+r: aarp ftc ic3 elderFraud
+@cat-31
+i: Set your rules now, so you don't have to think under pressure later.
+s: I don't make decisions on the phone. I'm hanging up now.
+d: Write your exit line on a card and keep it by the phone.
+d: Pick one trusted person. Agree that you'll call them before you send money to anyone new.
+d: Choose a family code word for emergency calls.
+d: cf2094 | If a loved one calls in trouble, hang up and call them on the number you already have. | Contact the person yourself to verify the story. Use contact information you know is theirs.
+d: finra_tc | Name a "trusted contact" on your investment accounts. | you authorize your brokerage firm to contact in limited circumstances
+d: Turn on alerts for large withdrawals at your bank.
+a: Did I start this contact, or did they?
+a: What happens if I wait until tomorrow?
+a: Who can I check this with?
+f: finra_tc | A trusted contact cannot trade in your account or make decisions for you. | does not give that person authority to make decisions about your account
+f: cool | For many sales at your home, or at a place like a hotel, you have until midnight of the third business day to cancel. | prior to midnight of the third business day
+f: cool0 | Saturday counts as a business day for this rule. Sundays and federal holidays do not. | Any calendar day except Sunday or any federal holiday
+w: There is no general right to cancel every purchase. Things you buy in a store or online usually follow the seller's own policy.
+w: cf2094 | They hurry you, or say the deal won't last. | telling you the deal won’t last
+w: "Don't tell anyone." Secrecy is a reason to tell someone.
+r: aarp ftc
+@cat-32
+i: Check the license, ask how they are paid, and get a second opinion on anything big.
+s: How are you paid, and do you earn more if I choose this? Please put that in writing.
+d: Look up the license yourself on the state's website: state bar for lawyers, insurance department for agents, licensing board for contractors.
+d: inv_check | Check financial people, free, at Investor.gov. | find out if your investment professional and his/her firm is licensed
+d: Ask for the price and the scope of work in writing before they start.
+d: For big choices, pay for one hour with a second professional who won't get the job.
+a: Are you licensed in this state? What is your license number?
+a: Are you a fiduciary, required to put my interests first, at all times?
+a: Have you ever been disciplined?
+a: What are my other choices, including doing nothing?
+f: cf1769 | A fiduciary who manages your money must act for your benefit, not theirs. | manage the person’s money and property for their benefit, not yours
+f: cf1159 | People 60 and older may qualify for free legal help. Your local Area Agency on Aging can point you to it. | if you are 60 years old or older, you may qualify for free legal services
+f: usa_legal | Free or low-cost legal help is available for people with lower incomes. | Find free legal aid near you and get answers to your legal questions.
+w: Titles such as "senior specialist". Ask what training it took to get the title.
+w: They ask you to sign blank forms, or make the check out to them personally.
+w: They tell you not to talk with your family or your current adviser.
+r: legal local
+@cat-33
+i: An annuity ties up money for years. Know the surrender charge and the seller's commission before you sign.
+s: Show me the page with the surrender charges and the free look period. I'll read it at home.
+d: Ask for the full contract and the summary page. Take them home.
+d: Keep enough cash outside the annuity for emergencies.
+d: Get a second opinion from someone who is paid by the hour.
+d: inv_ann | Already signed? Check the free look date today. Most states give you 10 to 30 days after you receive the contract. | State law gives you a set number of days (usually 10 to 30 days) to change your mind
+a: How many years until I can take out all my money with no charge? What is the charge in each year?
+a: What commission do you earn on this?
+a: Is any part guaranteed? Who stands behind that guarantee?
+a: If I'm switching: What do I lose by leaving my old annuity?
+f: inv_ann | If you take money out early, you may owe a surrender charge. | the amount withdrawn may be subject to a surrender charge
+f: inv_ann | The promise is only as strong as the insurance company behind it. | an insurance company’s obligations under an annuity contract are subject to its financial strength and claims-paying ability
+f: inv_vann | A "bonus" can cost more than it is worth, because fees may be higher. | might outweigh the benefit of bonus credits
+f: inv_ann | Taking money out can also bring taxes and tax penalties. | subject you to surrender charges, taxes, and tax penalties
+w: You are told to move money from an annuity you already have. A new surrender period may start.
+w: "Market gains with no risk." Ask about caps, limits and fees that reduce your gain.
+w: Most of your savings would go into one contract.
+v: Your state insurance department regulates annuities, licenses the agent, and takes complaints.
+r: legal local
+@cat-34
+i: Go for the food if you like, but leave your checkbook and account statements at home.
+s: Thanks for the meal. I don't book home visits or sign anything at events.
+d: Look up the speaker and the company before you go.
+d: Use only your first name on the sign-in sheet. You don't have to give your phone or address.
+d: Ask your faith or community leader whether they checked this speaker, or were paid.
+d: Wait at least a week, and talk with someone you trust, before any meeting.
+a: Who is paying for this event?
+a: What are you licensed to sell? What do you earn if I buy?
+a: Can you give me the written details to take to my own adviser?
+f: inv_check | You can check a financial speaker's license and record, free, at Investor.gov. | Always check the background of any financial professional to make sure the person is licensed.
+f: inv_flags | "Everyone is buying it" is a warning sign of investment fraud. | “Everyone is buying it” pitches
+f: cool0 | The federal three-day cancel rule covers many sales at hotels, meeting rooms and homes, but not insurance, or securities sold by registered brokers. | facilities rented on a temporary or short-term basis, such as hotel or motel rooms
+w: The speaker leans on shared faith, language or background in place of facts.
+w: They want to visit your home to "review your documents".
+w: Fear first, then a trust or an annuity as the answer.
+r: aarp ftc legal
+@cat-35
+i: A reverse mortgage is a loan on your home. You can still lose the home if you fall behind on taxes, insurance or repairs.
+s: I won't decide until I've met alone with a HUD-approved counselor.
+d: Talk to a HUD-approved reverse mortgage counselor before you talk to a lender.
+d: Bring your spouse and anyone who lives with you into the talk.
+d: Look at other choices first: a smaller home, property tax relief, a home repair program, or benefits you haven't claimed.
+d: Never let a contractor choose your loan or get the money directly.
+a: What happens to my spouse or family if I die or move to a nursing home?
+a: What are all the upfront costs, and what will I owe in 5 and 10 years?
+a: Can I afford taxes, insurance and repairs for as long as I live here?
+f: cf237 | The most common type requires counseling from a HUD-approved agency first. They can't charge you if you can't afford it. | they cannot charge you a fee if you can’t afford it
+f: cf235 | You must pay property taxes and insurance on time, keep up the home, and live there. If you don't, you could face foreclosure. | If you don’t meet these requirements, you could lose your home to foreclosure.
+f: cf237 | The amount you owe grows over time. | the amount you owe on a reverse mortgage loan grows over time
+f: cf236 | It usually must be paid back when you die, sell or move out. Being in a care facility for more than 12 months in a row can count as moving out. | away for more than 12 consecutive months in a healthcare facility
+f: resc | For most loans against a home you already own, you have until midnight of the third business day to cancel in writing. | until midnight of the third business day following consummation
+w: A contractor or salesperson says the loan makes repairs "free".
+w: cf235 | One spouse is left off the loan. That person may have to leave later. | Anyone living with you will have to move out
+w: You are told to use the money to buy an annuity or another investment.
+r: legal local eldercare
+@cat-36
+i: You can say no to every extra. A bank account or card does not depend on buying add-ons.
+s: No add-ons, please. Send me the terms in writing and I'll read them at home.
+d: Ask, "Is this a bank deposit covered by FDIC insurance, or an investment that can lose money?"
+d: Read the monthly fee, how to avoid it, and how to cancel, before you agree.
+d: Check your statement next month for anything you didn't ask for.
+d: Charged for something you didn't agree to? Dispute it with the bank in writing, then complain to the Consumer Financial Protection Bureau.
+a: What does this cost each month and each year?
+a: What do I lose if I say no?
+a: Do you, or the bank, earn a commission on this?
+f: cf1541 | You do not have to buy extras such as "credit protection" or "identity monitoring" to activate a card. | You don’t have to buy these or other extra products or services from the credit card company to activate your credit card.
+f: cf1541 | The benefit may not match what you were told, so get the terms first. | the benefits you receive from the product may not match the benefits that you thought you were offered
+f: usa_freeze | You can freeze your credit for free. You don't need a paid plan to do that. | for free by contacting each of the three major credit reporting agencies
+w: cf1541 | A "free trial" that turns into a monthly charge. | It is also a good idea to avoid “trial periods”
+w: An annuity or investment sold at the bank desk as if it were a savings account.
+w: You are asked to sign on a screen without seeing the pages. Ask for paper.
+r: local legal
+@cat-37
+i: Get it in writing, pay as the work gets done, and hold back the last payment until everything is finished.
+s: Put that change in writing with the price, and we'll both sign it before the work goes on.
+d: cf1517 | Get written estimates from two or three contractors. | Get written estimates from at least two to three contractors to compare offers
+d: cf1517 | Look up the license number with your state. | look it up on your state contracting board or agency’s website
+d: Ask for the insurance certificate, sent straight from their insurer.
+d: Tie each payment to a finished step. Keep the final payment until the punch list is done and any inspection has passed.
+d: Before the last payment, get signed lien releases from the contractor and the suppliers.
+d: Take photos before, during and after.
+a: cf1517 | Who gets the permits? | Who will obtain necessary permits or licenses
+a: What is the start date, the finish date, and what happens if you're late?
+a: Who will be in my home, and are they your employees?
+a: What does your warranty cover, and for how long?
+f: wexli | An unpaid contractor, worker or supplier may be able to put a claim, called a lien, on your home. | extends to contractors , subcontractors , laborers, material suppliers
+f: cf1517 | Don't pay anything up front without a signed contract, and don't pay in cash. | Make any upfront payments without a signed contract
+f: cool | For many contracts signed at your home, you have until midnight of the third business day to cancel. | prior to midnight of the third business day
+f: resc | If the job is paid with a loan secured by your home, you usually get three business days to cancel the loan. | until midnight of the third business day following consummation
+w: They want most of the money first. Many states limit the deposit, so check yours.
+w: "We found something else" with no price in writing.
+w: They ask you to get the permit yourself. That can make you responsible for the work.
+w: They want the final payment today, with work left to do.
+v: License rules, deposit limits, and lien deadlines depend on your state.
+r: legal local ftc
+@cat-38
+i: After a storm, slow down. Call your insurer first, and don't sign or pay anyone who just showed up.
+s: I only hire people I've called myself. Please leave your card and go.
+d: If the home isn't safe, get out first. Stay away from downed power lines, and call 911 if there is danger.
+d: Take photos and video of all the damage before you move anything.
+d: Call your insurance company, and ask before you make anything more than a temporary fix.
+d: cf1529 | Ask to see ID and the contractor's license. | Can I see your identification and contractor’s license?
+d: Get two or three written estimates, even if you're in a hurry.
+a: Where is your permanent office, and how long have you worked in this area?
+a: What exactly am I signing? Does this give you my insurance claim or payment?
+f: cf1529 | Government workers will not generally ask you for payment or your bank account number. | government employees will not generally ask you for payment or financial information
+f: cf1529 | Never pay by wire, gift card, crypto or cash. | Never pay by wire transfer
+f: cf1523 | Insurance checks are often made out to both you and your mortgage company, so call them early. | with a check made out to both you and your mortgage servicer or lender
+w: cf1529 | They push for a snap decision, or say prices go up tomorrow. | say the price of materials will rise if you don’t act now
+w: They offer to pay or hide your insurance deductible. In many states that is illegal, and you could be blamed too.
+w: You are asked to sign an "assignment of benefits" or a blank contract.
+w: Someone wants a fee to apply for FEMA help. Applying is free.
+v: Licensing, emergency price rules and public adjuster rules depend on your state.
+r: ftc local legal
+@cat-39
+i: You don't have to open the door. If you signed at home, you may have three business days to cancel.
+s: I don't buy at the door. Please leave.
+d: Don't let them in to "check" something. If they won't go, call the police non-emergency line, or 911 if you feel in danger.
+d: Signed something? Find the date on the contract and count three business days. Saturday counts. Sundays and federal holidays don't.
+d: To cancel, sign and date the cancellation form. Send it by certified mail before the deadline, and keep a copy.
+d: No form? Write your own letter that says you cancel, and send it the same way.
+a: What company are you with? May I see ID and your local permit?
+a: What is the total price, including interest?
+a: Where is the cancellation notice?
+f: cool | You may cancel any time before midnight of the third business day after the sale. | may cancel this transaction at any time prior to midnight of the third business day after the date of this transaction
+f: cool | The seller must tell you about this right out loud and give you two copies of a cancellation form. | Fail to inform each buyer orally, at the time the buyer signs the contract
+f: cool | After you cancel, they have 10 business days to return your money. | within 10 business days after the receipt of such notice
+f: cool0 | The rule doesn't cover everything. It leaves out insurance, real estate, sales made entirely by mail or phone, and some emergency repairs. | Conducted and consummated entirely by mail or telephone
+w: They say work has already started, so you can't cancel.
+w: You are asked to sign a paper that gives up your right to cancel.
+w: One person talks while another walks around your home.
+v: Many states add longer cancel periods or cover more kinds of sales.
+r: ftc aarp local
+@cat-40
+i: Never let a roofer who knocked on your door be the only one to say you need a roof.
+s: I'll have my own roofer and my insurance company look at it first.
+d: Take your own photos from the ground, and get a second inspection from a roofer you chose.
+d: Call your insurer yourself. Don't let the roofer file or speak for you unless you understand what you're signing.
+d: Get two or three written estimates with the same details: materials, layers removed, flashing, cleanup and warranty.
+d: Check the license and insurance, and call two recent customers.
+a: Can you show me the damage in photos with today's date?
+a: Can this be repaired, not replaced? For how much?
+a: Who does the work, your crew or a subcontractor?
+a: What if the insurance company pays less than your price?
+f: cf1523 | Policies pay either replacement cost or actual cash value. Actual cash value takes off for the age of the roof, so you may get much less. | considering its age and condition or market value
+f: cf1523 | The insurer's adjuster looks at the damage and sets the amount, not the roofer. | sends out an adjuster to look at the damage
+f: cool | If you signed at home, you may have until midnight of the third business day to cancel. | prior to midnight of the third business day
+f: wexli | A supplier the roofer didn't pay may be able to put a lien on your home. Ask for lien releases. | extends to contractors , subcontractors , laborers, material suppliers
+w: "Free roof." You still owe your deductible.
+w: They climb up alone and come down with damage.
+w: You sign a "permission to inspect" that turns out to be a contract.
+w: They want the whole insurance check up front.
+v: Rules on deductibles, cancellation after an insurance denial, and roofer licenses depend on your state.
+r: legal local ftc
+@cat-41
+i: If the system is off but no one is in danger, you have time for a second opinion before you replace it.
+s: Please write down what failed, the part number, and the price to repair it. I'm getting a second quote.
+d: Smell gas? Leave the house right away, then call the gas company or 911 from outside.
+d: A carbon monoxide alarm goes off, or people feel sick or dizzy? Get outside and call 911.
+d: Try the simple things first: thermostat, breaker, filter, and vents that are closed or blocked.
+d: Get at least two written quotes for any replacement. Ask each one to work out the right size for your home.
+d: Check whether the part or unit is still under the maker's warranty.
+a: What does it cost to repair, and how long would that likely last?
+a: Show me the broken part. Can I take a photo?
+a: What are the model number, size and efficiency of the new unit?
+a: Are there rebates from my utility company?
+f: usa_util | Federal programs may help with energy bills and home weatherization if your income is low. | help pay for heating, cooling, and home weatherization
+f: cool0 | If you called them for a real emergency and signed a handwritten statement giving up your cancel right, the three-day rule may not apply. | expressly acknowledging and waiving the right to cancel the sale within 3 business days
+w: The low-price tune-up that always finds a dangerous problem.
+w: "I have to shut it off and I can't leave until you decide." Ask for the reading in writing, then call your gas company or another firm.
+w: A maintenance plan that renews by itself. Ask how to cancel.
+w: Older adults, babies and sick people can be in danger fast in extreme heat or cold. Call 211 for a cooling or warming center.
+r: local ftc
+@cat-42
+i: Compare the total cost, not the monthly payment. Don't count on a federal tax credit until a tax professional says you get it.
+s: What is the cash price, the loan price, and the total I'll pay by the end? Write down all three.
+d: Get three quotes, including one from a local installer who didn't come to your door.
+d: Have a roofer check your roof first. Taking panels off later to fix a roof costs money.
+d: Read the whole contract on paper, not on the salesperson's tablet.
+d: Ask your utility company what it will pay for the extra power you send back.
+a: Do I own the panels, or am I leasing them? What happens when I sell the house?
+a: Does the payment go up each year, or jump if I don't pay in a tax credit?
+a: Who fixes roof leaks, and who fixes panels if your company closes?
+a: How much power is guaranteed, and what do you pay me if it falls short?
+f: irs_solar | The federal home solar credit (the Residential Clean Energy Credit) is not available for systems placed in service after December 31, 2025. | The credit is not available for any property placed in service after December 31, 2025.
+f: sol1 | Some solar loans hide "dealer fees" that raise the price above what the system costs. | The dealer fees are rarely shown to the customer
+f: sol1 | Some loans jump to a higher payment after 18 months if you don't pay in the expected tax credit. | The monthly payment jumps higher after 18 months
+f: en4 | Panels usually do best on south-facing roofs with little shade. | solar panels perform best on south-facing roofs
+f: cool | If you signed at home, you may have until midnight of the third business day to cancel. | prior to midnight of the third business day
+w: "Free solar", "no more electric bill", or "the government pays for it".
+w: They say they are from your utility company.
+w: They run your credit or sign for you on a tablet before you agree.
+v: State and utility rebates and the price paid for extra power change often. Check with your utility and your state energy office.
+r: ftc local legal

@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { routes, type Route, type RouteId } from './data/routes'
 import { sources as medSources, type Item } from './data/medical'
 import { accidentSources } from './data/accident'
+import { guideSources, type GuideItem } from './data/guides'
 import { scamSources } from './data/scams'
 import { Link } from './lib/router'
 import { flushThenDial } from './lib/flush'
@@ -44,5 +45,14 @@ export function Sourced({ items }: { items: Item[] }) {
       <ul className="list">{items.map((i) => <li key={i.text}>{i.text}</li>)}</ul>
       <p className="source">Source: {used.map((s, n) => <span key={s}>{n > 0 && ' '}<a href={all[s]!.url} target="_blank" rel="noreferrer">{all[s]!.name}</a></span>)}</p>
     </>
+  )
+}
+/** Each checked line carries its own link, so it can be checked one by one. */
+export function GuideList({ items }: { items: GuideItem[] }) {
+  return (
+    <ul className="list">{items.map((i) => {
+      const s = i.source ? guideSources[i.source] : undefined
+      return <li key={i.text}>{i.text}{s && <span className="source"> <a href={s.url} target="_blank" rel="noreferrer" aria-label={`Source: ${s.org}, ${s.title}`}>Source: {s.org}</a></span>}</li>
+    })}</ul>
   )
 }

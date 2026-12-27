@@ -47,15 +47,17 @@ test('helper gets steps, a recap and a topic; nothing is saved or sent', async (
   expect(sent).toEqual([])
   expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0)
 })
-test('card numbers are cleared; unknown and unfinished topics do not guess', async ({ page }) => {
+test('card numbers are cleared; unknown topics do not guess', async ({ page }) => {
   await toWhat(page); await say(page, 'my card is 4111 1111 1111 1111')
   await expect(page.getByText(/so we cleared it/)).toBeVisible()
   await expect(page.getByLabel('A sentence or two is enough')).toHaveValue('')
   await say(page, 'zzz qqq')
   await h1(page, "We can't match that yet")
   await toWhat(page); await say(page, 'I got an eviction notice')
-  await tap(page, /Eviction Notices \(coming soon\)/)
-  await expect(page.getByText(/won't guess/)).toBeVisible()
+  await tap(page, 'Eviction Notices')
+  await expect(page.getByRole('listitem').first()).toContainText("landlord's notice or court papers")
+  await page.getByRole('link', { name: 'Open Eviction Notices' }).click()
+  await expect(page.getByRole('heading', { name: 'Rules vary by state' })).toBeVisible()
 })
 test('every step is accessible and fits', async ({ page }) => {
   const ok = async (where: string) => {

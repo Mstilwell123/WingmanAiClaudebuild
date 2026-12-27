@@ -1,0 +1,5 @@
+{
+  "name": "WingmanAI", "short_name": "WingmanAI", "start_url": "/", "display": "standalone",
+  "background_color": "#f6f9fe", "theme_color": "#3b6fd4",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

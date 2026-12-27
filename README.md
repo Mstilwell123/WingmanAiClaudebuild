@@ -1,3 +1,43 @@
 # WingmanAI (Claude build)
 
 Helps a person check a high-stakes situation before they sign, pay or decide.
+Release 1 has home and search, a scam emergency path, Medical, and Car Accident.
+
+**Status: preview for testing.** Content has not had legal review. Do not give it to real users yet.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+## Check it
+
+```bash
+npm test
+npm run e2e
+```
+
+`npm run e2e` builds the app and needs Chromium (`npx playwright install chromium` the first time).
+
+## Rules the code follows
+
+- No AI, accounts, analytics or server storage. What people enter stays in their browser (IndexedDB) until they share it.
+- The microphone is never requested. Walkaround video has no sound.
+- Safety questions come before capture. A danger answer shows 911 and no coaching.
+- Every coaching item in `src/data` names its source. Tests fail if one doesn't.
+- Category IDs look like `cat-85` and case IDs like `case-085`, so they can't be mixed up.
+
+## Before release
+
+- [ ] Legal review of all wording, routes and accident content
+- [ ] Re-check every entry in `src/data/routes.ts` on release day. `checked: null` means nobody has confirmed it yet
+- [ ] Open and read every source page linked in `src/data/medical.ts` and `src/data/accident.ts`
+- [ ] Match Medical content to the reviewed case library
+- [ ] Test on real iPhones and Android phones: camera, dialer, sharing, offline, VoiceOver and TalkBack
+- [ ] Remove the preview banner and the `noindex` tag
+
+## Hosting
+
+Static files. `vercel.json` sets page routing and security headers.

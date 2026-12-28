@@ -85,3 +85,4 @@ fieldset{border:0;padding:0;margin:0}
 .nums{background:var(--soft);border-radius:14px;padding:8px 12px;margin:0 0 10px}.nums h2{font-size:.9rem;margin:0 0 4px}.nums ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.9rem;line-height:1.2}.nums li strong{display:block;font-size:1.1rem;font-weight:800;color:var(--accent,#1f55d6)}
 /* Very large text: two numbers, so "hang up" and the help number stay on the first screen. All four are on the lesson page. */
 .nums{container-type:inline-size}@container (max-width:17rem){.nums h2{margin:0}.nums ul{line-height:1.1}.nums li:nth-child(n+3){display:none}}
+body:has(main .listen) .saved-strip{display:none}

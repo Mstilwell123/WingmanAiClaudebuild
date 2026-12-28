@@ -13,7 +13,11 @@ const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2,
 /** Always on screen while recording, on every page. */
 export function ListenStrip() {
   const l = useListening()
-  if (!l.on) return null
+  if (!l.on) return l.last ? ( // stopped on a page with no Listen card, so say where it went
+    <section className="listening saved-strip" aria-label="Recording saved"><div>
+      <strong>Recording saved</strong><Link className="btn second" to="/listen">Play it back</Link>
+    </div></section>
+  ) : null
   return (
     <section className="listening" aria-label="Listening now"><div>
       <strong><i aria-hidden="true" />Listening <span role="timer" aria-live="off">{clock(l.secs)}</span></strong>
@@ -49,7 +53,7 @@ export function MicLink() {
 export const People = () => <ul className="people">{people.map((p) => <li key={p.name}><Link className="btn" to={p.to}>{p.name}</Link></li>)}</ul>
 
 /** Sits at the top of each topic, so listening comes first and that topic's advice stays below it. */
-export function ListenCard({ title, kind = 'ask', lines = [] }: { title: string; kind?: ListenKind; lines?: string[] }) {
+export function ListenCard({ title, kind = 'ask', lines = [], list }: { title: string; kind?: ListenKind; lines?: string[]; list?: boolean }) {
   const l = useListening()
   const [no, setNo] = useState(false)
   const w = listenWords[kind]
@@ -59,6 +63,7 @@ export function ListenCard({ title, kind = 'ask', lines = [] }: { title: string;
       {l.on ? <>
         <h2>I'm listening</h2>
         <p className="clock" aria-hidden="true">{clock(l.secs)}</p><Wave />
+        {l.quiet && <p role="alert"><strong>I can't hear anything.</strong> Another app or a phone call may be using the microphone. End it, then stop and start again here.</p>}
         <p>{kind === 'note' ? 'Say:' : "Say this now, so it's on the recording:"}</p><p className="say">{kind === 'note' ? w.during : `"${w.during}"`}</p>
         {lines.length > 0 && <Next lines={lines} ask={kind === 'ask'} />}
         <p>More tips are below. Keep the app open and the screen on. Leaving the app stops and saves it.</p>
@@ -77,6 +82,7 @@ export function ListenCard({ title, kind = 'ask', lines = [] }: { title: string;
         <p className="saved">{w.rule}</p>
       </>}
       <p role="status"><strong>{l.on ? '' : l.msg}</strong></p>
+      {!l.on && l.last && !list && <><h2>Play it back</h2><Recording m={l.last} changed={clearListenMsg} /></>}
       {!l.on && <Link className="back" to="/listen">Your recordings</Link>}
     </section>
   )
@@ -95,7 +101,7 @@ export function ListenPage({ who }: { who?: string }) {
   )
   return (
     <Page title="Listen with me" back={{ to: '/', label: 'Home' }} line={GENERAL_LINE}>
-      <ListenCard title="Conversation" />
+      <ListenCard title="Conversation" list />
       <h2>Pick a person for better questions</h2>
       <People />
       <Recordings />
@@ -132,7 +138,8 @@ function Recording({ m, changed }: { m: Media; changed: () => void }) {
   const files = [new File([m.blob], name, { type: m.type.split(';')[0] })]
   return (
     <section className="card"><h3>{m.step}</h3><p>{when(m.at)}</p>
-      {url && <audio src={url} controls style={{ width: '100%' }} aria-label={`Recording: ${label}`} />}
+      {url && <audio src={url} controls preload="metadata" style={{ width: '100%' }} aria-label={`Recording: ${label}`} onError={() => setMsg('This phone could not play it here. Save a copy and open that.')} />}
+      <p className="saved">No sound? Turn up the volume while it plays, and end any phone or voice call.</p>
       <div className="row" style={{ marginTop: 8 }}>
         {navigator.canShare?.({ files }) && <button className="btn" onClick={() => navigator.share({ files, title: m.step }).catch((e: Error) => { if (e.name !== 'AbortError') setMsg('Sharing did not work. Save a copy instead.') })}>Share…</button>}
         <a className="btn second" href={url || undefined} download={name}>Save a copy</a>

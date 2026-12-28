@@ -39,16 +39,16 @@ test('scam help is one tap from every page, and essentials fit the first screen'
   for (const [w, h] of [[390, 844], [360, 800]] as const) {
     await page.setViewportSize({ width: w, height: h })
     await page.goto('/emergency')
-    for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /877-908-3360/ }), page.getByRole('button', { name: /someone you trust/ })]) {
+    for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /Call your bank first/ }), page.getByRole('link', { name: /877-908-3360/ }), page.getByRole('button', { name: /someone you trust/ })]) {
       const b = (await l.boundingBox())!
       expect(b.y + b.height).toBeLessThanOrEqual(h)
     }
   }
 })
-test('150% text: exit line and helpline still on the first screen', async ({ page }) => {
+test('150% text: exit line and the bank step still on the first screen', async ({ page }) => {
   await page.goto('/emergency')
   await page.addStyleTag({ content: 'html{font-size:150%}' })
-  for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /877-908-3360/ })]) {
+  for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /Call your bank first/ })]) {
     const b = (await l.boundingBox())!
     expect(b.y + b.height).toBeLessThanOrEqual(844)
   }
@@ -536,4 +536,42 @@ test('home contractors: licensed, bonded and insured is the first question, with
     await expect(page.getByText(rule)).toBeVisible()
     await scan(page)
   }
+})
+test('after stopping, the recording plays right there and has sound', async ({ page }) => {
+  await page.goto('/category/cat-37')
+  await page.getByRole('button', { name: /They said yes/ }).click()
+  await page.waitForTimeout(7000)
+  await expect(page.getByText("I can't hear anything.")).toHaveCount(0)
+  await page.getByRole('region', { name: 'Listening now' }).getByRole('button', { name: 'Stop and save' }).click()
+  const player = page.getByLabel(/^Recording: Home Contractors/)
+  await expect(player).toHaveCount(1)
+  await expect(page.getByRole('region', { name: 'Recording saved' })).toBeHidden()
+  await scan(page)
+  await player.evaluate((a: HTMLAudioElement) => a.play())
+  await expect.poll(() => player.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThan(0.5)
+  // Stopped on a page with no Listen card: a bar says where it went.
+  await page.getByRole('button', { name: /They said yes/ }).click()
+  await page.getByRole('link', { name: 'Home', exact: true }).click()
+  await page.getByRole('navigation', { name: 'Urgent help' }).getByRole('link', { name: 'Scam help' }).click()
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await scan(page)
+  await page.getByRole('link', { name: 'Play it back' }).click()
+  await expect(page.getByLabel(/^Recording: Home Contractors/)).toHaveCount(2)
+})
+test('a silent microphone gives a warning during and after', async ({ page }) => {
+  await page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = async () => { const c = new AudioContext(); const d = c.createMediaStreamDestination(); const g = c.createGain(); g.gain.value = 0; const o = c.createOscillator(); o.connect(g).connect(d); o.start(); return d.stream }
+  })
+  await page.goto('/category/cat-37')
+  await page.getByRole('button', { name: /They said yes/ }).click()
+  await expect(page.getByText("I can't hear anything.")).toBeVisible({ timeout: 12_000 })
+  await page.getByRole('button', { name: 'Stop and save' }).first().click()
+  await expect(page.getByText(/Saved, but I didn't hear any sound/)).toBeVisible()
+})
+test('scam help: the bank comes before AARP', async ({ page }) => {
+  await page.goto('/emergency')
+  const bank = page.getByRole('link', { name: /Call your bank first/ })
+  expect((await bank.boundingBox())!.y).toBeLessThan((await page.getByRole('link', { name: /877-908-3360/ }).boundingBox())!.y)
+  await bank.click()
+  await expect(page.getByText(/call the number on the back of your card/)).toBeVisible()
 })

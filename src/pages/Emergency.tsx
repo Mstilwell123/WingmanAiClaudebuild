@@ -52,9 +52,10 @@ export function Emergency({ branch }: { branch?: string }) {
       <p style={{ marginBottom: 4 }}>Say this, then hang up:</p>
       <p className="say">"{EXIT_LINE}"</p>
       <div className="stack">
-        <CallButton tel={routes.aarp.tel} className="btn big">Call AARP fraud help: <span className="nowrap">{routes.aarp.tel}</span></CallButton>
+        <Link className="btn big" to="/emergency/paid">Sent money? Call your bank first</Link>
+        <p style={{ margin: 0 }}>Use the number on the back of your card.</p>
+        <CallButton tel={routes.aarp.tel} className="btn second">Talk it over with AARP: <span className="nowrap" style={{ marginLeft: 6 }}>{routes.aarp.tel}</span></CallButton>
         <p style={{ margin: 0 }}>{open ? 'Usually open now' : 'Usually closed now'}. {routes.aarp.hours}.</p>
-        {!open && <Link className="btn second" to="/emergency/paid">Closed? Start with your bank and the FTC</Link>}
         <ContactButton />
       </div>
       <Link className="btn second big" to="/emergency/learn">Learn how scams work</Link>

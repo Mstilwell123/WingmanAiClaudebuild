@@ -25,16 +25,16 @@ npm run e2e
 ## Rules the code follows
 
 - No AI, accounts, analytics or server storage. What people enter stays in their browser (IndexedDB) until they share it.
-- The microphone is never requested. Walkaround video has no sound.
+- The microphone is used only for a walkaround video the person starts with sound. The app shows a recording notice, asks them to say it out loud, and lets them turn sound off.
 - Safety questions come before capture. A danger answer shows 911 and no coaching.
 - Every coaching item in `src/data` names its source. Tests fail if one doesn't.
 - Category IDs look like `cat-85` and case IDs like `case-085`, so they can't be mixed up.
 
 ## Before release
 
-- [ ] Legal review of all wording, routes and accident content
+- [ ] Legal review of all wording, routes and accident content, including state rules on recording sound
 - [ ] Re-check every entry in `src/data/routes.ts` on release day. `checked` is the date it matched the official source in a web search; nobody has called the numbers yet
-- [ ] Open and read every source page linked in `src/data/medical.ts`, `src/data/scams.ts` and `src/data/accident.ts`
+- [ ] Open and read every source page linked in `src/data/medical.ts` and `src/data/scams.ts` (accident pages are checked by `scripts/check_quotes.py`)
 - [ ] Match Medical content to the reviewed case library
 - [ ] Test on real iPhones and Android phones: camera, dialer, sharing, offline, VoiceOver and TalkBack
 - [ ] Remove the preview banner and the `noindex` tag

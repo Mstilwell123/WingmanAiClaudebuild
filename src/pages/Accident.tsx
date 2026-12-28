@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { avoidThis, detailGroups, homeChecks, pressure, sayThis, sceneSteps } from '../data/accident'
+import { avoidThis, claimGroup, claimSteps, detailGroups, fieldLabels, homeChecks, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../data/accident'
 import { ACCIDENT_LINE } from '../data/copy'
 import * as db from '../lib/db'
 import type { Incident, LogEntry, Media } from '../lib/db'
@@ -138,8 +138,8 @@ function Thumb({ m, reload }: { m: Media; reload: () => Promise<void> }) {
   const [url, setUrl] = useState('')
   useEffect(() => { const u = URL.createObjectURL(m.blob); setUrl(u); return () => URL.revokeObjectURL(u) }, [m.blob])
   const name = `${stepTitle(m.step)} ${m.kind}`
-  return <li>{url && (m.kind === 'photo' ? <img src={url} alt={name} /> : <video src={url} controls muted playsInline aria-label={name} />)}
-    <p style={{ margin: 0 }}>{stepTitle(m.step)}<br />{when(m.at)}</p>
+  return <li>{url && (m.kind === 'photo' ? <img src={url} alt={name} /> : <video src={url} controls muted={!m.sound} playsInline aria-label={name} />)}
+    <p style={{ margin: 0 }}>{stepTitle(m.step)}{m.kind === 'video' && (m.sound ? ', with sound' : ', no sound')}<br />{when(m.at)}</p>
     <button className="btn second" aria-label={`Delete ${name}, ${when(m.at)}`} onClick={async () => { if (confirm('Delete this from your device?')) { await db.deleteMedia(m.id); await reload() } }}>Delete</button></li>
 }
 const Thumbs = ({ media, reload }: { media: Media[]; reload: () => Promise<void> }) =>
@@ -185,7 +185,9 @@ function Field({ k, label, i, update }: { k: string; label: string } & PartProps
   useEffect(() => { const off = onFlush(save); return () => { off(); void save() } }, [save])
   const at = i.details[k]?.at
   return <div><label htmlFor={k}>{label}</label>
-    <input id={k} type={k === 'driverPhone' ? 'tel' : 'text'} autoComplete="off" value={v} onBlur={save} onChange={(e) => { setV(e.target.value); setState('') }} aria-describedby={`${k}-s`} />
+    {k === 'crashWhat' ? <textarea id={k} value={v} onBlur={save} onChange={(e) => { setV(e.target.value); setState('') }} aria-describedby={`${k}-s`} />
+      : <input id={k} type={k === 'driverPhone' ? 'tel' : k === 'driverEmail' ? 'email' : 'text'} autoComplete="off" value={v} onBlur={save} onChange={(e) => { setV(e.target.value); setState('') }} aria-describedby={`${k}-s`} />}
+    {k === 'crashWhen' && !v && <button type="button" className="btn second" style={{ marginTop: 8 }} onClick={() => setV(when(db.now()))}>It just happened: use the time now</button>}
     <p id={`${k}-s`} className="saved">{state === 'Not saved' ? state : at ? `Saved ${when(at)}` : ''}</p></div>
 }
 
@@ -194,6 +196,9 @@ function Details(p: PartProps) {
   const { i, update } = p
   return (
     <>
+      <details className="card"><summary><strong>What insurers ask for</strong></summary><Sourced items={insurerList} />
+        <p>Every policy and state is different. Your insurer has the final list.</p></details>
+      <p>Get what you can. You can add the rest later.</p>
       <p>Tip: a photo of their insurance card and license is quicker than typing.</p>
       <PhotoButton i={i} section="scene" step="cards" reload={p.reload} label="Photo of their cards" />
       {detailGroups.map((g) => <fieldset key={g.title}><legend><h2>{g.title}</h2></legend>{g.fields.map(([k, l]) => <Field key={k} k={k} label={l} {...p} />)}</fieldset>)}
@@ -245,7 +250,7 @@ function Talk({ i, update }: PartProps) {
       {pressure.map((p) => <section className="card" key={p.when}><h3>{p.when}</h3><p>{p.example}</p><p style={{ marginBottom: 4 }}>You can say:</p><p className="say">"{p.reply}"</p></section>)}
       <h2>What to say</h2><Sourced items={sayThis} />
       <h2>What to avoid</h2><Sourced items={avoidThis} />
-      <h2>Write down what was said</h2><p>The app does not record sound. Notes made right away are still useful.</p>
+      <h2>Write down what was said</h2><p>Sound is only recorded in a walkaround video you start. Notes made right away help too.</p>
       <NoteBox label="Your note" button="Save note" add={(text) => update((x) => { x.notes.push({ id: db.uid(), at: db.now(), kind: 'note', text }) })} />
       <Entries items={i.notes} remove={(id) => update((x) => { x.notes = x.notes.filter((n) => n.id !== id) })} />
     </>
@@ -268,6 +273,8 @@ function AtHome({ i, update, media, reload }: PartProps) {
       })}
       <PhotoButton i={i} section="home" step="home" reload={reload} label="Add a photo or screenshot" />
       <Thumbs media={media.filter((m) => m.section === 'home')} reload={reload} />
+      <h2>{claimGroup.title}</h2><Sourced items={claimSteps} />
+      {claimGroup.fields.map(([k, l]) => <Field key={k} k={k} label={l} i={i} update={update} media={media} reload={reload} />)}
       <h2>Calls and messages</h2>
       <p>Log every contact, especially if their story changes or they ask you to skip insurance.</p>
       <div className="row" role="group" aria-label="Type of contact">{(['call', 'message'] as const).map((k) => <button key={k} className={kind === k ? 'btn' : 'btn second'} aria-pressed={kind === k} onClick={() => setKind(k)}>{names[k]}</button>)}</div>
@@ -278,6 +285,8 @@ function AtHome({ i, update, media, reload }: PartProps) {
 }
 
 function Packet({ i, media }: PartProps) {
+  const missing: string[] = insurersAsk.filter((k) => !i.details[k]?.value).map((k) => ({ driverName: "Other driver's name", driverPhone: "Other driver's phone", driverAddress: "Other driver's address", insurer: 'Their insurance company', policy: 'Their policy number', vehicle: 'Their car: year, make, model and color' } as Record<string, string>)[k] ?? fieldLabels[k]!)
+  if (!media.some((m) => m.kind === 'photo')) missing.unshift('Photos')
   const [files, setFiles] = useState<File[]>()
   const [msg, setMsg] = useState('')
   const build = async () => {
@@ -290,6 +299,8 @@ function Packet({ i, media }: PartProps) {
     <>
       <p>This gathers your details, notes, photos and checks into one file. Videos are saved beside it.</p>
       <p>{media.filter((m) => m.kind === 'photo').length} photos, {media.filter((m) => m.kind === 'video').length} videos, {Object.keys(i.details).length} details, {i.notes.length + i.log.length} notes.</p>
+      {missing.length > 0 && <details className="card"><summary><strong>Insurers often ask for {missing.length} more {missing.length === 1 ? 'thing' : 'things'}</strong></summary>
+        <ul className="list">{missing.map((m) => <li key={m}>{m}</li>)}</ul><p>Skip what doesn't apply. You can still build your packet.</p></details>}
       <button className="btn big" onClick={build}>{files ? 'Build it again' : 'Build Accident Packet'}</button>
       <p role="status" style={{ marginTop: 12 }}>{msg}</p>
       {files && <section className="card"><h2 style={{ marginTop: 0 }}>Save or share</h2>

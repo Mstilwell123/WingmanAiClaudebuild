@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Downloads every page in content/sources.txt and confirms that each quote in
-content/topics is still on its page. Run it before each release, then update
+content/topics and content/accident.txt is still on its page. Run it before each release, then update
 GUIDES_CHECKED in src/data/guides.ts. Needs curl and pdftotext.
 
   python3 scripts/check_quotes.py
@@ -31,6 +31,10 @@ for f in sorted(glob.glob('content/topics/*.txt')):
         if l[0] == '@': topic = l[1:].strip()
         p = l.rstrip('\n').split(' | ')
         if len(p) == 3: items.append((topic, p[0][3:].strip(), p[1], p[2]))
+for l in open('content/accident.txt'):
+    url, claim, q = l.rstrip('\n').split(' | ')
+    src[url] = url
+    items.append(('accident', url, claim, q))
 with ThreadPoolExecutor(8) as ex: pages = dict(zip(src, ex.map(text, src.values())))
 bad = 0
 for k, v in pages.items():

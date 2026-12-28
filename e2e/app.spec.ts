@@ -5,6 +5,11 @@ import { expect, test, type Page } from '@playwright/test'
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64')
 const H = (p: Page, name: string | RegExp) => expect(p.getByRole('heading', { level: 1, name })).toBeVisible()
 
+const scan = async (p: Page) => expect((await new AxeBuilder({ page: p }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations).toEqual([])
+const hasAudio = (p: Page) => p.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
+  const buf = await (await fetch(v.src)).arrayBuffer()
+  return new AudioContext().decodeAudioData(buf).then((b) => b.getChannelData(0).some((x) => Math.abs(x) > 0.01), () => false)
+})
 async function toScene(p: Page) {
   await p.goto('/accident')
   await p.getByRole('button', { name: 'I was just in an accident' }).click()
@@ -77,23 +82,19 @@ test('accident: 911 before capture, and no walkaround when unsafe', async ({ pag
   await page.getByRole('button', { name: 'Help is on the way' }).click()
   await page.getByRole('button', { name: "I can't walk around safely" }).click()
   await expect(page.getByText('Take a photo from here')).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Start walkaround video' })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /Start video/ })).toHaveCount(0)
 })
 test('accident: whole flow, silent video, packet, delete, nothing uploaded', async ({ page }) => {
   const sent: string[] = []
   page.on('request', (r) => { if (r.method() !== 'GET' || !/^(http:\/\/localhost:4173|blob:|data:)/.test(r.url())) sent.push(`${r.method()} ${r.url()}`) })
   await toScene(page)
-  await page.getByRole('button', { name: 'Start walkaround video' }).click()
+  await page.getByRole('button', { name: 'Start video without sound' }).click()
   await expect(page.getByText(/Recording video, no sound/)).toBeVisible()
   for (let n = 0; n < 7; n++) await page.getByRole('button', { name: n % 2 ? 'Skip' : 'Got it, next' }).click()
   await page.waitForTimeout(2500)
   await page.getByRole('button', { name: 'Stop and save' }).click()
   await expect(page.getByText('Video saved on this device.')).toBeVisible()
-  const audio = await page.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
-    const buf = await (await fetch(v.src)).arrayBuffer()
-    return new AudioContext().decodeAudioData(buf).then(() => true, () => false)
-  })
-  expect(audio).toBe(false)
+  expect(await hasAudio(page)).toBe(false)
   await page.locator('input[type=file]').first().setInputFiles({ name: 'a.png', mimeType: 'image/png', buffer: png })
   await expect(page.locator('.thumbs img')).toHaveCount(1)
 
@@ -125,14 +126,69 @@ test('accident: whole flow, silent video, packet, delete, nothing uploaded', asy
   await H(page, 'Car accident')
   await expect(page.getByText('Saved on this device')).toHaveCount(0)
 })
+test('video with sound: spoken notice first, sound saved, packet says so', async ({ page }) => {
+  await toScene(page)
+  await page.getByRole('button', { name: 'Start video with sound' }).click()
+  await expect(page.getByText('Say this out loud now:')).toBeVisible()
+  await expect(page.getByText(/● I'm recording video and sound/)).toBeVisible()
+  for (const size of [{ width: 390, height: 844 }, { width: 375, height: 667 }]) {
+    await page.setViewportSize(size)
+    const bar = (await page.locator('.bar').boundingBox())!.y
+    for (const name of ['Turn sound off', 'Stop and save']) {
+      const b = (await page.getByRole('button', { name }).boundingBox())!
+      expect(b.y).toBeGreaterThan(0)
+      expect(b.y + b.height).toBeLessThanOrEqual(bar)
+    }
+  }
+  await scan(page)
+  await page.waitForTimeout(3000)
+  await page.getByRole('button', { name: 'I said it, next' }).click()
+  await expect(page.getByText(/1 of 7/)).toBeVisible()
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await expect(page.getByText(/Walkaround, with sound/)).toBeVisible()
+  expect(await hasAudio(page)).toBe(true)
+})
+test('turning sound off right away leaves the rest silent', async ({ page }) => {
+  await toScene(page)
+  await page.getByRole('button', { name: 'Start video with sound' }).click()
+  await page.getByRole('button', { name: 'Turn sound off' }).click()
+  await expect(page.getByText(/Recording video, no sound/)).toBeVisible()
+  await expect(page.getByText(/1 of 7/)).toBeVisible()
+  await page.waitForTimeout(3000)
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await expect(page.getByText('Video saved on this device.')).toBeVisible()
+  const loudAfter1s = await page.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
+    const b = await new AudioContext().decodeAudioData(await (await fetch(v.src)).arrayBuffer())
+    return b.getChannelData(0).slice(b.sampleRate).some((x) => Math.abs(x) > 0.01)
+  })
+  expect(loudAfter1s).toBe(false)
+})
+test('insurer details: time of the crash, missing list, claim number in the packet', async ({ page }) => {
+  await toScene(page)
+  await tab(page, 'Details')
+  await page.getByRole('button', { name: /use the time now/ }).click()
+  await expect(page.getByLabel('Date and time it happened')).toHaveValue(/20\d\d/)
+  await page.getByLabel('Street, cross street').fill('Main St at 3rd')
+  await scan(page)
+  await tab(page, 'At home')
+  await page.getByLabel('Your claim number').fill('CLM-77')
+  await tab(page, 'Packet')
+  await page.getByText(/Insurers often ask for 13 more things/).click()
+  await expect(page.getByText('Their policy number')).toBeVisible()
+  await page.getByRole('button', { name: 'Build Accident Packet' }).click()
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /Save accident-packet/ }).click()])
+  const html = readFileSync(await dl.path(), 'utf8')
+  for (const s of ['Date and time it happened', 'Main St at 3rd', 'CLM-77']) expect(html).toContain(s)
+})
 test('opening the dialer saves the running video first', async ({ page }) => {
   await page.goto('/accident')
   await page.getByRole('button', { name: /someone you trust/ }).click()
   await page.getByLabel('Name').fill('Sam')
   await page.getByLabel('Phone number').fill('555-010-1234')
   await page.getByRole('button', { name: 'Save contact' }).click()
+  await expect(page.getByRole('link', { name: 'Call My Wingman: Sam' })).toBeVisible() // saved
   await toScene(page)
-  await page.getByRole('button', { name: 'Start walkaround video' }).click()
+  await page.getByRole('button', { name: 'Start video without sound' }).click()
   await page.waitForTimeout(2500)
   await page.getByRole('link', { name: 'Call My Wingman: Sam' }).click()
   await expect(page.getByText('Video saved on this device.')).toBeVisible()

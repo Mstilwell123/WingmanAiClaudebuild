@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { categories, homeCards, searchCategories } from '../src/data/categories'
 import { topics, sources } from '../src/data/medical'
-import { accidentSources, avoidThis, pressure, sayThis, sceneSteps } from '../src/data/accident'
+import { accidentSources, avoidThis, claimSteps, fieldLabels, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../src/data/accident'
 import { scamSources, scamTopics } from '../src/data/scams'
 import { guides, guideSources } from '../src/data/guides'
 import { build } from '../scripts/content.mjs'
@@ -73,7 +73,7 @@ describe('content rules', () => {
       for (const i of [...t.ask, ...t.bring, ...t.flags]) expect(sources[i.source]?.url).toMatch(/^https:/)
       expect(t.ask.length && t.bring.length && t.flags.length && t.routes.length).toBeTruthy()
     }
-    for (const i of [...sayThis, ...avoidThis]) expect(accidentSources[i.source]?.url).toMatch(/^https:/)
+    for (const i of [...sayThis, ...avoidThis, ...insurerList, ...claimSteps]) expect(accidentSources[i.source]?.url).toMatch(/^https:/)
   })
   it('exact required lines', () => {
     expect(MEDICAL_LINE).toBe('WingmanAI helps you prepare. Your doctor makes the diagnosis.')
@@ -85,8 +85,8 @@ describe('content rules', () => {
       "Let's stick to exchanging license and insurance details. We don't need to argue fault here.",
     ])
   })
-  it('CG-A8 / CA-6: the app has no upload, no AI, no microphone', () => {
-    expect(code).not.toMatch(/XMLHttpRequest|sendBeacon|WebSocket|\bexa\b|openai|anthropic|audio:\s*true/i)
+  it('CG-A8 / CA-6: the app has no upload and no AI', () => {
+    expect(code).not.toMatch(/XMLHttpRequest|sendBeacon|WebSocket|\bexa\b|openai|anthropic/i)
     expect(src().filter((f) => f !== 'src/sw.template.js').map((f) => readFileSync(f, 'utf8')).join('')).not.toMatch(/\bfetch\(/)
   })
 })
@@ -112,6 +112,16 @@ describe('helpers', () => {
     expect(looksSensitive('card 4111 1111 1111 1111')).toBe(true)
     expect(looksSensitive('ssn 123-45-6789')).toBe(true)
     expect(looksSensitive('call 877-908-3360 at 3:15, case 2026-123456')).toBe(false)
+  })
+  it('every accident source has a checked quote, and every insurer item has a field', () => {
+    const quotes = readFileSync('content/accident.txt', 'utf8')
+    for (const s of Object.values(accidentSources)) expect(quotes).toContain(s.url + ' | ')
+    for (const k of insurersAsk) expect(fieldLabels[k]).toBeTruthy()
+  })
+  it('sound is only asked for by the camera, with a notice and an off switch', () => {
+    expect(src().filter((f) => readFileSync(f, 'utf8').includes('getUserMedia'))).toEqual(['src/pages/Camera.tsx'])
+    const cam = readFileSync('src/pages/Camera.tsx', 'utf8')
+    for (const s of ['recordingNotice', 'recordingRule', 'Turn sound off', 'Start video without sound']) expect(cam).toContain(s)
   })
   it('packet escapes what people type', () => {
     const at = '2026-12-27T10:00:00Z'

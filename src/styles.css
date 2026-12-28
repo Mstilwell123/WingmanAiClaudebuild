@@ -49,7 +49,7 @@ fieldset{border:0;padding:0;margin:0}
 .bar .mini{flex:none;min-height:44px;padding:6px 12px;font-size:.875rem;font-weight:600}
 .bar.float{left:auto;background:none;border:0;padding:0 12px calc(12px + env(safe-area-inset-bottom))}
 .camera{position:relative;background:var(--text);border-radius:14px;overflow:hidden}
-.camera video{display:block;width:100%;height:min(62vh,560px);object-fit:cover}
+.camera video{display:block;width:100%;height:min(48vh,560px);object-fit:cover}
 .camera .step{position:absolute;left:8px;right:8px;top:8px;background:var(--card);border-radius:10px;padding:8px 12px}
 .camera .step p{margin:0}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;list-style:none;padding:0}

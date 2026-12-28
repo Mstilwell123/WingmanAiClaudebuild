@@ -11,7 +11,7 @@ export interface Incident {
   steps: string[]
   location?: { lat: number; lon: number; accuracy: number; at: string }
 }
-export interface Media { id: string; incidentId: string; kind: 'photo' | 'video'; section: 'scene' | 'home'; step: string; at: string; type: string; blob: Blob; sound?: boolean }
+export interface Media { id: string; incidentId: string; kind: 'photo' | 'video' | 'audio'; section: 'scene' | 'home' | 'talk'; step: string; at: string; type: string; blob: Blob; sound?: boolean }
 export interface Contact { name: string; phone: string }
 
 let opening: Promise<IDBDatabase> | undefined

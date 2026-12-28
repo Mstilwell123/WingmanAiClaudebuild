@@ -9,6 +9,7 @@ import { go, Link } from '../lib/router'
 import { looksSensitive, SENSITIVE_MSG } from '../lib/sensitive'
 import { CallButton, Page, Sourced } from '../ui'
 import { Camera } from './Camera'
+import { ListenCard } from './Listen'
 import { ContactButton } from './Contact'
 
 const parts = [['scene', 'Scene'], ['details', 'Details'], ['talk', 'What to say'], ['home', 'At home'], ['packet', 'Packet']] as const
@@ -245,12 +246,13 @@ function Entries({ items, remove }: { items: LogEntry[]; remove: (id: string) =>
 function Talk({ i, update }: PartProps) {
   return (
     <>
+      <ListenCard title="Car accident" />
       <p>Take a slow breath. You don't have to settle anything here.</p>
       <h2>If they pressure you</h2>
       {pressure.map((p) => <section className="card" key={p.when}><h3>{p.when}</h3><p>{p.example}</p><p style={{ marginBottom: 4 }}>You can say:</p><p className="say">"{p.reply}"</p></section>)}
       <h2>What to say</h2><Sourced items={sayThis} />
       <h2>What to avoid</h2><Sourced items={avoidThis} />
-      <h2>Write down what was said</h2><p>Sound is only recorded in a walkaround video you start. Notes made right away help too.</p>
+      <h2>Write down what was said</h2><p>Notes made right away help, even if you recorded.</p>
       <NoteBox label="Your note" button="Save note" add={(text) => update((x) => { x.notes.push({ id: db.uid(), at: db.now(), kind: 'note', text }) })} />
       <Entries items={i.notes} remove={(id) => update((x) => { x.notes = x.notes.filter((n) => n.id !== id) })} />
     </>

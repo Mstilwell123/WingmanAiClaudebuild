@@ -1,6 +1,8 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { categories, homeCards, searchCategories } from '../src/data/categories'
+import { categoryById } from '../src/data/categories'
+import { listenKind, listenWords } from '../src/data/listen'
 import { topics, sources } from '../src/data/medical'
 import { accidentSources, avoidThis, claimSteps, fieldLabels, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../src/data/accident'
 import { scamSources, scamTopics } from '../src/data/scams'
@@ -118,8 +120,12 @@ describe('helpers', () => {
     for (const s of Object.values(accidentSources)) expect(quotes).toContain(s.url + ' | ')
     for (const k of insurersAsk) expect(fieldLabels[k]).toBeTruthy()
   })
-  it('sound is only asked for by the camera, with a notice and an off switch', () => {
-    expect(src().filter((f) => readFileSync(f, 'utf8').includes('getUserMedia'))).toEqual(['src/pages/Camera.tsx'])
+  it('sound is only asked for by the camera and the listener, each with a notice', () => {
+    expect(src().filter((f) => readFileSync(f, 'utf8').includes('getUserMedia')).sort()).toEqual(['src/lib/listen.ts', 'src/pages/Camera.tsx'])
+    expect(listenWords.ask.button).toMatch(/said yes/)
+    expect(listenWords.tell.rule).toMatch(/Never reach for your phone/)
+    const kind = (id: string) => listenKind(categoryById(id)!)
+    expect([kind('cat-71'), kind('cat-19'), kind('cat-26'), kind('cat-08'), kind('cat-37')]).toEqual(['tell', 'note', 'note', 'note', 'ask'])
     const cam = readFileSync('src/pages/Camera.tsx', 'utf8')
     for (const s of ['recordingNotice', 'recordingRule', 'Turn sound off', 'Start video without sound']) expect(cam).toContain(s)
   })

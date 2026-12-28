@@ -2,6 +2,7 @@ import { topics } from '../data/medical'
 import { MEDICAL_LINE } from '../data/copy'
 import { Link } from '../lib/router'
 import { CallButton, Page, RouteCard, Sourced } from '../ui'
+import { ListenCard } from './Listen'
 
 export function Medical({ slug }: { slug?: string }) {
   if (slug === 'emergency') return (
@@ -21,6 +22,7 @@ export function Medical({ slug }: { slug?: string }) {
   return (
     <Page title={t.title} back={{ to: '/medical', label: 'Medical' }} line={MEDICAL_LINE}>
       <Link className="btn second" to="/medical/emergency">Is this an emergency?</Link>
+      <ListenCard title={t.title} />
       <p style={{ marginTop: 12 }}>{t.intro}</p>
       {t.variesByState && <p><strong>Rules vary by state.</strong> Ask what applies where you live.</p>}
       <h2>Questions to ask</h2><Sourced items={t.ask} />

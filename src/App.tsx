@@ -6,6 +6,7 @@ import { CategoryPage, Home } from './pages/Home'
 import { Check } from './pages/Check'
 import { Emergency } from './pages/Emergency'
 import { Medical } from './pages/Medical'
+import { ListenPage, ListenStrip } from './pages/Listen'
 import { Accident } from './pages/Accident'
 
 function resolve(path: string): { topic: string; page: ReactNode; bar: 'scam' | 'accident' | 'none' } {
@@ -15,6 +16,7 @@ function resolve(path: string): { topic: string; page: ReactNode; bar: 'scam' | 
   if (a === 'check') return { topic: 'Quick Check', page: <Check />, bar: 'scam' }
   if (a === 'medical') return { topic: 'Medical', page: <Medical slug={b} />, bar: 'scam' }
   if (a === 'accident') return { topic: 'Car Accident', page: <Accident id={b} part={c} />, bar: b === 'unsafe' ? 'none' : 'accident' }
+  if (a === 'listen') return { topic: 'Listen', page: <ListenPage who={b} />, bar: 'scam' }
   const cat = a === 'category' && b ? categoryById(b) : undefined
   if (cat) return { topic: cat.name, page: <CategoryPage c={cat} />, bar: 'scam' }
   return { topic: 'WingmanAI', page: <Page title="We can't find that page"><p>The link may be old. Nothing is wrong with your phone.</p><Link className="btn" to="/">Go to the home page</Link></Page>, bar: 'scam' }
@@ -40,6 +42,7 @@ export function App() {
   return (
     <>
       <header><div><span className="topic">{topic}</span>{path !== '/' && <Link to="/">Home</Link>}</div></header>
+      <ListenStrip />
       <p className="preview">Preview for testing. Content is awaiting legal review.</p>
       <Guard key={path}>{page}</Guard>
       {bar !== 'none' && (

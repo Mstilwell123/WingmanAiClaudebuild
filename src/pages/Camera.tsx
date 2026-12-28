@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { recordingNotice, recordingRule, sceneSteps } from '../data/accident'
 import * as db from '../lib/db'
+import { stopListening } from '../lib/listen'
 import { onFlush } from '../lib/flush'
 import type { PartProps } from './Accident'
 
@@ -37,6 +38,7 @@ export function Camera({ i, update, reload }: Pick<PartProps, 'i' | 'update' | '
   const start = async (wantSound: boolean) => {
     if (finish.current) return
     setMsg('')
+    await stopListening('Listening stopped so the video could start. It is saved.')
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return setMsg('Video is not available in this browser. Take photos below instead.')
     let stream: MediaStream
     const open = (audio: boolean) => navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio })

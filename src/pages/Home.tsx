@@ -5,6 +5,8 @@ import { Link } from '../lib/router'
 import { GuideList, Page, RouteCard, Sourced } from '../ui'
 import { guides, GUIDES_CHECKED } from '../data/guides'
 import { scamTopics } from '../data/scams'
+import { listenKind } from '../data/listen'
+import { ListenCard } from './Listen'
 import { isCrisis } from '../lib/guide'
 
 const clusters = [...new Set(categories.map((c) => c.cluster))]
@@ -19,7 +21,8 @@ export function Home() {
   const crisis = isCrisis(q)
   return (
     <Page title="Check it before you sign, pay or decide" line={GENERAL_LINE}>
-      <Link className="btn big" to="/check">Help me figure this out</Link>
+      <div className="stack"><Link className="btn big" to="/listen">Listen with me</Link>
+        <Link className="btn second big" to="/check">Help me figure this out</Link></div>
       <label htmlFor="q">Or search for a topic</label>
       <input id="q" type="search" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
       <p className="saved" role="status">{q.trim() ? `${found.length} ${found.length === 1 ? 'topic' : 'topics'} found` : 'Try "medical", "accident" or "IRS called".'}</p>
@@ -53,6 +56,7 @@ export function CategoryPage({ c }: { c: Category }) {
   const paid = <Link className="btn second" to="/emergency/paid">I already sent money or shared details</Link>
   return (
     <Page title={c.name} back={{ to: '/', label: 'All topics' }} line={GENERAL_LINE}>
+      <ListenCard title={c.name} kind={listenKind(c)} />
       {scam ? <>
         <p>{scam.intro}</p>
         {paid}

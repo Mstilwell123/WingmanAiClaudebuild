@@ -25,7 +25,7 @@ npm run e2e
 ## Rules the code follows
 
 - No AI, accounts, analytics or server storage. What people enter stays in their browser (IndexedDB) until they share it.
-- The microphone is used only for a walkaround video the person starts with sound. The app shows a recording notice, asks them to say it out loud, and lets them turn sound off.
+- The microphone starts only when the person taps a button. Every topic opens with a listening card (`src/pages/Listen.tsx`, words in `src/data/listen.ts`): ask first, tell an officer, or record a note after a scam call. Listening continues across pages, always shows a stop button, and stops and saves when the app is left. The walkaround video shows a recording notice, asks the person to say it out loud, and lets them turn sound off.
 - Safety questions come before capture. A danger answer shows 911 and no coaching.
 - Every coaching item in `src/data` names its source. Tests fail if one doesn't.
 - Category IDs look like `cat-85` and case IDs like `case-085`, so they can't be mixed up.

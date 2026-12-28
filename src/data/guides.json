@@ -2635,8 +2635,11 @@
    "say": "Put that change in writing with the price, and we'll both sign it before the work goes on.",
    "do": [
     {
-     "text": "Get written estimates from two or three contractors.",
+     "text": "Get three written estimates for the same work.",
      "source": "cf1517"
+    },
+    {
+     "text": "Compare them line by line. If one price is much lower or higher, ask what's included and what's left out."
     },
     {
      "text": "Look up the license number with your state.",

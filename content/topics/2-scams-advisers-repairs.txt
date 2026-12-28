@@ -216,7 +216,8 @@ r: local legal
 @cat-37
 i: Get it in writing, pay as the work gets done, and hold back the last payment until everything is finished.
 s: Put that change in writing with the price, and we'll both sign it before the work goes on.
-d: cf1517 | Get written estimates from two or three contractors. | Get written estimates from at least two to three contractors to compare offers
+d: cf1517 | Get three written estimates for the same work. | Get written estimates from at least two to three contractors to compare offers
+d: Compare them line by line. If one price is much lower or higher, ask what's included and what's left out.
 d: cf1517 | Look up the license number with your state. | look it up on your state contracting board or agency’s website
 d: Ask for the insurance certificate, sent straight from their insurer.
 d: Tie each payment to a finished step. Keep the final payment until the punch list is done and any inspection has passed.

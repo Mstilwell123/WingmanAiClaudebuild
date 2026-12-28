@@ -261,6 +261,18 @@ test('listen: a dark screen, a phone call or a video saves it first', async ({ p
   await page.goto('/listen')
   await expect(page.locator('audio')).toHaveCount(3)
 })
+test('contractor: three estimates, and how you feel during and after', async ({ page }) => {
+  await page.goto('/category/cat-37')
+  await expect(page.getByText('Get three written estimates for the same work.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'What a good visit looks like' })).toBeVisible()
+  const now = page.getByRole('group', { name: "While they're with you" }), later = page.getByRole('group', { name: 'After they leave' })
+  await now.getByRole('button', { name: 'Rushed' }).click()
+  await expect(now.getByRole('status')).toContainText("I don't sign the same day")
+  await later.getByRole('button', { name: 'Relieved they left' }).click()
+  await expect(later.getByRole('status')).toContainText('Pay attention to that')
+  await expect(now.getByRole('button', { name: 'Rushed' })).toHaveAttribute('aria-pressed', 'true')
+  await scan(page)
+})
 test('opening the dialer saves the running video first', async ({ page }) => {
   await page.goto('/accident')
   await page.getByRole('button', { name: /someone you trust/ }).click()

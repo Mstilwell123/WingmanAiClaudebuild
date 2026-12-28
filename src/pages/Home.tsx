@@ -5,6 +5,8 @@ import { Link } from '../lib/router'
 import { GuideList, Page, RouteCard, Sourced } from '../ui'
 import { guides, GUIDES_CHECKED } from '../data/guides'
 import { scamTopics } from '../data/scams'
+import { feelChecks, goodVisit } from '../data/feelings'
+import { Feelings } from './Feelings'
 import { listenKind } from '../data/listen'
 import { ListenCard, MicLink, People } from './Listen'
 import { isCrisis } from '../lib/guide'
@@ -68,6 +70,8 @@ export function CategoryPage({ c }: { c: Category }) {
         <p>{g.intro}</p>
         {c.tag === 'scam' && c.id !== 'cat-08' && paid}
         <section className="card" style={{ marginTop: 16 }}><h2 style={{ marginTop: 0 }}>What you can say</h2><p className="say">"{g.say}"</p></section>
+        {goodVisit[c.id] && <><h2>What a good visit looks like</h2><ul className="list">{goodVisit[c.id]!.map((x) => <li key={x}>{x}</li>)}</ul></>}
+        {feelChecks[c.id] && <Feelings checks={feelChecks[c.id]!} />}
         <h2>What to do</h2><GuideList items={g.do} />
         <h2>Questions to ask</h2><GuideList items={g.ask} />
         {g.facts.length > 0 && <><h2>Good to know</h2><GuideList items={g.facts} /></>}

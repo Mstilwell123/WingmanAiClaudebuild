@@ -1,3 +1,4 @@
+import { policeRules } from './statePolice'
 import { medicalRules } from './stateMedical'
 
 /** State rules, by state and then by topic. Every rule has its exact quote in content/states.txt.
@@ -26,6 +27,7 @@ const CSLB = 'https://www.cslb.ca.gov/'
 export const stateRules: Record<string, Record<string, StateRules>> = {
   OR: {
     ...medicalRules.OR,
+    'cat-71': policeRules.OR,
     'cat-85': {
       title: 'what the law asks you to do',
       intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',
@@ -83,6 +85,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
   },
   CA: {
     ...medicalRules.CA,
+    'cat-71': policeRules.CA,
     'cat-85': {
       title: 'what the law asks you to do',
       intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',

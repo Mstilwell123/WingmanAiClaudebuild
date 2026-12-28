@@ -43,7 +43,7 @@ const synonyms: Record<string, string> = {
   'cat-62': 'sued served summons',
   'cat-68': 'paycheck wages fired laid off overtime',
   'cat-70': 'food stamps snap ebt medicaid unemployment denied',
-  'cat-71': 'ticket warrant pulled over',
+  'cat-71': 'ticket warrant pulled over police stop traffic stop cop search my car',
   'cat-72': 'visa green card notario',
   'cat-73': 'cancel free trial gym',
   'cat-77': 'flight airline hotel refund',

@@ -12,11 +12,11 @@ function StatePicker({ label, button, onDone }: { label: string; button: string;
   return (
     <form onSubmit={(e) => { e.preventDefault(); if (!v) return setMissing(true); setState(v); onDone?.() }}>
       <label htmlFor="state">{label}</label>
-      <select id="state" value={v} aria-describedby={`$"state"-help`} onChange={(e) => { setV(e.target.value); setMissing(false) }}>
+      <select id="state" value={v} aria-describedby="state-help" onChange={(e) => { setV(e.target.value); setMissing(false) }}>
         <option value="">Choose a state</option>
         {Object.entries(states).map(([k, n]) => <option key={k} value={k}>{n}</option>)}
       </select>
-      <p id={`$"state"-help`} className="saved" role="status">{missing ? 'Choose a state first.' : 'Pick the state where this is happening.'}</p>
+      <p id="state-help" className="saved" role="status">{missing ? 'Choose a state first.' : 'Pick the state where this is happening.'}</p>
       <button className="btn">{button}</button>
     </form>
   )

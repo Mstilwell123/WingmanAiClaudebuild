@@ -138,3 +138,53 @@ https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Ri
 https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA restraints | necessary to treat a resident's medical symptoms and with proper consent
 https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA money | it must keep them in a separate account and provide an accurate accounting
 https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA visitors | Residents can have visitors they choose at a time they choose
+https://www.oregon.gov/odot/forms/dmv/37.pdf | OR pull over | Drive as close as you safely can to the right side of the road
+https://www.oregon.gov/odot/forms/dmv/37.pdf | OR hands | Keep your hands on the steering wheel. Passengers should keep their hands in plain view.
+https://www.oregon.gov/odot/forms/dmv/37.pdf | OR stay in the car | Stay in your vehicle. Do not get out unless requested.
+https://www.oregon.gov/odot/forms/dmv/37.pdf | OR light | If it is dark, turn on the vehicle’s interior light after stopping
+https://www.oregon.gov/odot/forms/dmv/37.pdf | OR papers when asked | only when requested
+https://www.oregon.gov/odot/forms/dmv/37.pdf | OR do not argue | Do not argue with the officer at the scene.
+https://www.oregonlegislature.gov/bills_laws/ors/ors807.html | OR must show license | Upon being lawfully stopped or detained when driving a vehicle.
+https://www.oregonlegislature.gov/bills_laws/ors/ors807.html | OR not showing license is a crime | failure to carry a license or to present a license to a police officer, is a Class C misdemeanor
+https://www.oregonlegislature.gov/bills_laws/ors/ors807.html | OR false name | knowingly uses or gives a false or fictitious name, address or date of birth to any police officer who is enforcing motor vehicle laws
+https://www.oregonlegislature.gov/bills_laws/ors/ors806.html | OR proof of insurance | does not have in the vehicle current proof of compliance with financial responsibility requirements
+https://www.oregonlegislature.gov/bills_laws/ors/ors810.html | OR search needs a warning first | only if the officer first informs the person that the person has the right to refuse the request
+https://www.oregonlegislature.gov/bills_laws/ors/ors810.html | OR record of the yes | written, video or audio record that the person gave informed and voluntary consent to search
+https://www.oregonlegislature.gov/bills_laws/ors/ors810.html | OR no arrest for a violation | May not arrest a person for a traffic violation.
+https://www.oregonlegislature.gov/bills_laws/ors/ors131.html | OR same rule on foot | only if the officer first informs the person that the person has the right to refuse the request
+https://www.oregonlegislature.gov/bills_laws/ors/ors131.html | OR frisk | may frisk a stopped person for dangerous or deadly weapons if the officer reasonably suspects that the person is armed and dangerous
+https://www.oregonlegislature.gov/bills_laws/ors/ors131.html | OR profiling complaint time | made to the agency within 180 days of the alleged profiling incident
+https://www.oregonlegislature.gov/bills_laws/ors/ors131.html | OR profiling complaint ways | By telephone, anonymously or through a third party
+https://www.oregonlegislature.gov/bills_laws/ors/ors165.html | OR record officer, in the open | The recording is made openly and in plain view of the participants in the conversation
+https://www.oregonlegislature.gov/bills_laws/ors/ors165.html | OR record officer, on duty | The recording is made while the officer is performing official duties
+https://www.oregonlegislature.gov/bills_laws/ors/ors165.html | OR record officer, place | The person is in a place where the person lawfully may be
+https://www.oregonlegislature.gov/bills_laws/ors/ors813.html | OR breath test | shall be deemed to have given consent, subject to the implied consent law, to a chemical test
+https://www.oregonlegislature.gov/bills_laws/ors/ors813.html | OR hearing in 10 days | If within 10 days from the date of arrest
+https://www.oregonlegislature.gov/bills_laws/ors/ors153.html | OR ticket, ask for trial | The defendant may submit to the court a written or oral request for a trial.
+https://www.oregonlegislature.gov/bills_laws/ors/ors153.html | OR ticket, no answer | the court may enter a default judgment
+https://www.oregon.gov/osp/pages/contact.aspx | OR state police phone | 503-378-3720
+https://www.law.cornell.edu/constitution/fifth_amendment | staying silent | nor shall be compelled in any criminal case to be a witness against himself
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA pull over | Move completely onto the right shoulder, even if in the carpool/HOV lane.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA stay in the car | Remain inside your vehicle unless directed to get out by the officer.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA hands | The driver and all passengers should place their hands in clear view
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA reason for the stop | Law enforcement officers must state the reason for a traffic or pedestrian stop before they begin any questioning
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA reason exception | necessary to protect life or property from imminent threat
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA say no to a search | you should clearly say that you do not give your permission
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA do not resist a search | you do not have a right to resist or obstruct the officer if they search your vehicle
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA papers | The driver of a stopped vehicle must produce a driver’s license, proof of insurance, and vehicle registration
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA limited search for papers | officers may conduct a limited search for them
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA passengers | Passengers can decline that request, but under some circumstances the passengers may be required to identify themselves.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA get out or stay in | an officer can legally require the driver and all passengers to exit or stay inside the vehicle
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA immigration | California law prohibits state and local officers from asking drivers or passengers about their immigration status.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA recording | If you are recording, you should immediately make that clear.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA recording, no reaching | you should not reach into concealed areas to retrieve your recording device
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA phone stays yours | an officer cannot confiscate your recording device, delete the recording, or destroy the device just because you are using it to record
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA unlock phone | deny a request to unlock a cellular phone or provide a password to it
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA complaint | the agency that employs the officer must investigate the complaint
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/ | CA no retaliation | it is against the law for any government employee to retaliate against you for doing so
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/ | CA test refusal | If you refuse, DMV will suspend or revoke your driving privilege.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/ | CA hearing in 10 days | You may request a DMV administrative hearing within 10 days from the date of your arrest.
+https://selfhelp.courts.ca.gov/traffic | CA ticket, trial | If you don’t agree with the ticket, you can ask the court for a trial.
+https://selfhelp.courts.ca.gov/traffic | CA ticket, cannot pay | You can ask the court for help.
+https://selfhelp.courts.ca.gov/traffic | CA ticket, ignored | Add up to $100 as a late fee
+https://oag.ca.gov/contact | CA attorney general phone | (800) 952-5225

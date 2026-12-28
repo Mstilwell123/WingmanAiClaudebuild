@@ -126,7 +126,7 @@ describe('helpers', () => {
     for (const [code, topics] of Object.entries(stateRules)) for (const [topic, r] of Object.entries(topics)) {
       expect(states[code]).toBeTruthy()
       for (const s of r.sources) expect(quotes).toContain(s.url + ' | ')
-      const lines = [...guides[topic]!.facts, ...guides[topic]!.watch].map((x) => x.text)
+      const lines = [...(guides[topic]?.facts ?? []), ...(guides[topic]?.watch ?? [])].map((x) => x.text)
       for (const l of replacedByState[topic] ?? []) expect(lines).toContain(l)
     }
     expect(Object.keys(states)).toHaveLength(51)

@@ -9,7 +9,12 @@ export interface StateRules {
   notices: { name: string; text: string }[]
   read: { label: string; url: string }
   rights: string[]
-  board: { name: string; tel: string }
+  /** Heading over the rights list. Default: Your rights in (state). */
+  moreTitle?: string
+  board: { ask: string; tel: string }
+  /** Car accidents only: what a driver must share, and the DMV report deadline. */
+  share?: string[]
+  report?: { hours: number; name: string }
   sources: { name: string; url: string }[]
   checked: string
 }
@@ -18,6 +23,33 @@ const CSLB = 'https://www.cslb.ca.gov/'
 
 export const stateRules: Record<string, Record<string, StateRules>> = {
   OR: {
+    'cat-85': {
+      title: 'what the law asks you to do',
+      intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',
+      notices: [
+        { name: 'Stop and stay', text: "Stop at the scene without blocking traffic. Help anyone who is hurt get care. If someone has died or is unconscious, stay until police arrive. If you aren't hurt, move your car to the shoulder when it's safe." },
+        { name: 'Tell the police right away', text: "Do this if anyone was hurt or killed, your car has over $2,500 in damage, other property has over $2,500 in damage, or any car was towed and one has over $2,500 in damage. If it isn't an emergency, use the police non-emergency number." },
+        { name: 'Report it to the DMV within 72 hours', text: "The same rules decide this one. You must file even if the police made a report. If you're late, file as soon as you can. If you don't file, the DMV must send a suspension notice." },
+      ],
+      read: { label: 'File the Oregon DMV report', url: 'https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx' },
+      moreTitle: 'Good to know in Oregon',
+      rights: [
+        "If you hit a parked car and can't find the owner, leave a note with your name, address and what happened.",
+        'Oregon car insurance includes personal injury protection. It covers up to $15,000 of reasonable medical costs from the first two years. Ask your own insurer about it.',
+        "You can still claim if you were partly at fault, as long as your share isn't more than everyone else's combined. Your payment goes down by your share.",
+        'You usually have two years to sue for an injury and six years for damage to your car.',
+        'If a city, county or state vehicle was involved, you usually must give written notice within 180 days.',
+        'Deadlines have exceptions. If you were hurt, talk to a lawyer early.',
+      ],
+      board: { ask: 'Not sure if you need to report? Ask the Oregon DMV Crash Reporting Unit.', tel: '503-945-5098' },
+      share: ['Your name and address, and the car owner\'s', 'Names and addresses of everyone in your car', 'Your license plate number', "Your insurance company's name and phone, and your policy number", 'Your driver license number, if they ask'],
+      report: { hours: 72, name: 'Oregon DMV report' },
+      sources: [
+        { name: 'Oregon DMV: collision reporting', url: 'https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx' },
+        ...[['811', 'drivers\' duties'], ['742', 'injury protection'], ['031', 'shared fault'], ['012', 'time limits'], ['030', 'claims against government']].map(([n, t]) => ({ name: `Oregon law, chapter ${Number(n)}: ${t}`, url: `https://www.oregonlegislature.gov/bills_laws/ors/ors${n}.html` })),
+      ],
+      checked: 'December 27, 2026',
+    },
     'cat-37': {
       title: 'get these three notices',
       intro: 'For home work over $2,000, the contractor you hire must give you these by the time you sign. Ask for any that are missing before you sign.',
@@ -36,7 +68,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
         'A warranty offer is only required on a new home. For repairs and remodels, ask for the warranty in writing.',
         'Before each payment, ask for lien releases from subcontractors and suppliers.',
       ],
-      board: { name: 'Construction Contractors Board', tel: '503-378-4621' },
+      board: { ask: 'Check a license or ask a question: Construction Contractors Board.', tel: '503-378-4621' },
       sources: [
         { name: 'Oregon Construction Contractors Board: the three notices', url: `${CCB}combined%20notices.pdf` },
         { name: 'Notices chart', url: `${CCB}Notices-Chart.pdf` },
@@ -47,6 +79,36 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
     },
   },
   CA: {
+    'cat-85': {
+      title: 'what the law asks you to do',
+      intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',
+      notices: [
+        { name: 'Stop', text: 'You must stop. Leaving is a hit-and-run. If no one is hurt, move your car out of traffic.' },
+        { name: 'Tell the police within 24 hours', text: 'Do this if anyone was hurt or killed. Your insurance agent or lawyer can file it for you.' },
+        { name: 'Report it to the DMV within 10 days', text: "Do this if anyone was hurt, even a little, or if there was more than $1,000 in damage. It's called an SR-1. You must file even if you didn't cause the crash. The police won't file it for you. If you don't file, your license will be suspended." },
+      ],
+      read: { label: 'File the California DMV report (SR-1)', url: 'https://www.dmv.ca.gov/portal/dmv-virtual-office/accident-reporting/' },
+      moreTitle: 'Good to know in California',
+      rights: [
+        "If you hit a parked car and can't find the owner, leave a note with your name, phone number and address. Then tell the police.",
+        'Drivers must carry at least $30,000 for one person hurt, $60,000 for more than one, and $15,000 for property damage. The other driver may have no more than that.',
+        'If you had no insurance, your license can be suspended for up to four years, no matter who caused the crash.',
+        'You usually have two years to sue for an injury and three years for damage to your car.',
+        'If a city, county or state vehicle was involved, the deadline to file a claim is much earlier. Ask right away.',
+        'Claims of $12,500 or less can go to small claims court.',
+        'Deadlines have exceptions. If you were hurt, talk to a lawyer early.',
+      ],
+      board: { ask: 'Questions about an insurance company? Call the California Department of Insurance.', tel: '800-927-4357' },
+      share: ['Your driver license', 'Your vehicle registration card', 'Your insurance information', 'Your current address'],
+      report: { hours: 240, name: 'California DMV report (SR-1)' },
+      sources: [
+        { name: 'California DMV: driver handbook, collisions', url: 'https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/' },
+        { name: 'Insurance minimums', url: 'https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/' },
+        { name: 'California Courts: deadlines to sue', url: 'https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations' },
+        { name: 'Before you sue', url: 'https://selfhelp.courts.ca.gov/civil-lawsuit/before-sue' },
+      ],
+      checked: 'December 27, 2026',
+    },
     'cat-37': {
       title: 'look for these six notices',
       intro: 'For home improvement work over $500, these should be in your contract or attached to it. Ask for any that are missing before you sign.',
@@ -71,7 +133,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
         'A job of $1,000 or more needs a licensed contractor. Smaller jobs can need one too.',
         'You usually have four years to file a complaint about a licensed contractor.',
       ],
-      board: { name: 'Contractors State License Board', tel: '800-321-2752' },
+      board: { ask: 'Check a license or ask a question: Contractors State License Board.', tel: '800-321-2752' },
       sources: [
         { name: 'California Contractors State License Board: 2026 law book', url: `${CSLB}Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf` },
         { name: 'Contract guide', url: `${CSLB}Resources/GuidesAndPublications/HomeImprovementContractsConsumerGuide.pdf` },

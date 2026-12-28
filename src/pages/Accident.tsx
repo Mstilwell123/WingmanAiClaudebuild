@@ -1,4 +1,6 @@
-import { StateLine } from './State'
+import { StateLine, StateSection } from './State'
+import { stateRules, states } from '../data/states'
+import { useStateCode } from '../lib/state'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { avoidThis, claimGroup, claimSteps, detailGroups, fieldLabels, homeChecks, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../data/accident'
 import { ACCIDENT_LINE } from '../data/copy'
@@ -61,6 +63,7 @@ function Start() {
       <ul className="list"><li>Scene video and safety first</li><li>Insurance, driver and witness data</li><li>Conversation and what to say</li><li>After you get home</li></ul>
       <p>Everything stays on this device until you choose to share it. It works without a signal after your first visit.</p>
       <StateLine topic="cat-85" />
+      <StateSection topic="cat-85" />
     </Page>
   )
 }
@@ -195,12 +198,15 @@ function Field({ k, label, i, update }: { k: string; label: string } & PartProps
 }
 
 function Details(p: PartProps) {
+  const code = useStateCode()
+  const share = code && stateRules[code]?.['cat-85']?.share
   const [loc, setLoc] = useState('')
   const { i, update } = p
   return (
     <>
       <details className="card"><summary><strong>What insurers ask for</strong></summary><Sourced items={insurerList} />
         <p>Every policy and state is different. Your insurer has the final list.</p></details>
+      {share && <details className="card"><summary><strong>What to share with them in {states[code]}</strong></summary><ul className="list">{share.map((x) => <li key={x}>{x}</li>)}</ul></details>}
       <p>Get what you can. You can add the rest later.</p>
       <p>Tip: a photo of their insurance card and license is quicker than typing.</p>
       <PhotoButton i={i} section="scene" step="cards" reload={p.reload} label="Photo of their cards" />
@@ -261,10 +267,22 @@ function Talk({ i, update }: PartProps) {
   )
 }
 
+/** The DMV deadline for this crash, counted from when the record was started. */
+function ReportDue({ i }: { i: Incident }) {
+  const code = useStateCode()
+  const r = code ? stateRules[code]?.['cat-85'] : undefined
+  if (!r?.report) return null
+  const due = new Date(new Date(i.createdAt).getTime() + r.report.hours * 3600_000).toISOString()
+  return <section className="card" aria-label="DMV deadline"><h2 style={{ marginTop: 0 }}>{r.report.name}</h2>
+    <p>If this crash must be reported, file by <strong>{when(due)}</strong>. We count {r.report.hours > 72 ? `${r.report.hours / 24} days` : `${r.report.hours} hours`} from when you started this record. If the crash was earlier, so is the deadline.</p>
+    <a className="btn" href={r.read.url} target="_blank" rel="noreferrer">{r.read.label}</a></section>
+}
+
 function AtHome({ i, update, media, reload }: PartProps) {
   const [kind, setKind] = useState<'call' | 'message'>('call')
   return (
     <>
+      <ReportDue i={i} />
       <p>Some damage only shows up later. Check in daylight, and add to this any day.</p>
       <h2>Check the car</h2>
       {homeChecks.map(([k, label]) => {
@@ -284,6 +302,8 @@ function AtHome({ i, update, media, reload }: PartProps) {
       <div className="row" role="group" aria-label="Type of contact">{(['call', 'message'] as const).map((k) => <button key={k} className={kind === k ? 'btn' : 'btn second'} aria-pressed={kind === k} onClick={() => setKind(k)}>{names[k]}</button>)}</div>
       <NoteBox label="Who, when and what was said" button="Save to log" add={(text) => update((x) => { x.log.push({ id: db.uid(), at: db.now(), kind, text }) })} />
       <Entries items={i.log} remove={(id) => update((x) => { x.log = x.log.filter((n) => n.id !== id) })} />
+      <StateLine topic="cat-85" />
+      <StateSection topic="cat-85" />
     </>
   )
 }

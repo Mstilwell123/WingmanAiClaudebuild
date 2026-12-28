@@ -34,3 +34,45 @@ https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.
 https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/Warnings_And_Exceptions.aspx | CA five days at 65 | seniors (those 65 and older) will have five days to cancel
 https://www.cslb.ca.gov/Resources/MediaRoom/DisasterHelp/ContractPaymentRules.English.pdf | CA fixed price after disaster | Contractors must use a fixed price contract.
 https://www.cslb.ca.gov/Resources/GuidesAndPublications/HomeImprovementContractsConsumerGuide.pdf | CA price change | it MUST be done with a written change order
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR DMV report in 72 hours | Within 72 hours of a motor vehicle collision, drivers involved in a collision are required to submit
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR report even with police report | You still need to file a report with the DMV even if a report is filed by law enforcement
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR suspension | If you do not file a report, Oregon law requires DMV to issue a suspension notice.
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR when: your vehicle | Damage to your vehicle is over $2,500.
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR when: towed | Damage to any vehicle is over $2,500 and any vehicle is towed from the scene.
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR when: other property | other than a vehicle involved in this collision is over $2,500
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR police right away | You must immediately notify police if you are a driver involved in a collision that meets the reporting requirements
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR non-emergency number | Use a non-emergency police phone number.
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR stay if killed or unconscious | If someone is killed or unconscious, the driver must remain at the scene until a police officer arrives.
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR parked car | you must write your name and address on the note, and a brief description of what happened
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR move the car | you should move your vehicle over to the shoulder if it's safe to do so
+https://www.oregon.gov/odot/DMV/Pages/DriverID/accidentreport.aspx | OR crash unit phone | Contact the DMV Crash Reporting Unit at 503-945-5098
+https://www.oregonlegislature.gov/bills_laws/ors/ors811.html | OR share passengers and owner | the name and address of any other occupants
+https://www.oregonlegislature.gov/bills_laws/ors/ors811.html | OR share insurer | the insurance policy number of the insurance policy insuring the motor vehicle and the phone number of the insurance carrier
+https://www.oregonlegislature.gov/bills_laws/ors/ors742.html | OR medical coverage | incurred within two years after the date of the person
+https://www.oregonlegislature.gov/bills_laws/ors/ors742.html | OR medical amount | but not more than $15,000 in the aggregate for all such expenses of the person
+https://www.oregonlegislature.gov/bills_laws/ors/ors031.html | OR shared fault | was not greater than the combined fault of all persons specified
+https://www.oregonlegislature.gov/bills_laws/ors/ors031.html | OR shared fault, less money | shall be diminished in the proportion to the percentage of fault attributable to the claimant
+https://www.oregonlegislature.gov/bills_laws/ors/ors012.html | OR injury deadline | not especially enumerated in this chapter, shall be commenced within two years
+https://www.oregonlegislature.gov/bills_laws/ors/ors012.html | OR property deadline | excepting an action mentioned in ORS 12.137; shall be commenced within six years
+https://www.oregonlegislature.gov/bills_laws/ors/ors030.html | OR government notice | For all other claims, within 180 days after the alleged loss or injury
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA stop | You must stop. Someone could be injured and need your help.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA move | Move your vehicle out of traffic if no one is hurt.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA what to show | driver's license, vehicle registration card, insurance information, and current address to the other driver
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA police in 24 hours | You must make a report to law enforcement within 24 hours of the collision if anyone is injured or killed.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA DMV in 10 days | you must report it to DMV within 10 days if
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA $1,000 | The collision caused more than $1,000 in damage to property.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA any injury | This applies even if the injuries were minor.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA not your fault | must file a report whether or not you caused the collision
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA suspension | Your driving privilege will be suspended if you fail to file a report.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA police don't file it | Law enforcement will not make a report for you.
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA parked car | leave a note with your name, phone number, and address
+https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/ | CA no insurance | Your driving privilege will be suspended for up to four years if you are in a collision and do not have proper insurance coverage.
+https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/ | CA minimum, one person | $30,000 for injury/death to one person.
+https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/ | CA minimum, more people | $60,000 for injury/death to more than one person.
+https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/ | CA minimum, property | $15,000 for damage to property.
+https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/ | CA Department of Insurance phone | 1-800-927-4357
+https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations | CA injury deadline | Personal injury: 2 years from the injury.
+https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations | CA property deadline | Property damage: 3 years from the date the damage occurred.
+https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations | CA government | submit a claim to the government agency by a much earlier deadline
+https://selfhelp.courts.ca.gov/civil-lawsuit/before-sue | CA small claims | Cases for $12,500 or less can be filed in small claims court
+https://www.oregonlegislature.gov/bills_laws/ors/ors742.html | OR injury protection required | covers any private passenger motor vehicle shall provide personal injury protection benefits

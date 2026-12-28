@@ -375,4 +375,26 @@ test.describe('choosing a state', () => {
     await expect(page.getByRole('heading', { name: 'Rules in Texas' })).toBeVisible()
     await expect(page.getByRole('heading', { name: 'If they find extra work: get a change order' })).toBeVisible()
   })
+  for (const [name, report, title, share, hours] of [
+    ['California', 'California DMV report (SR-1)', '3. Report it to the DMV within 10 days', 'Your vehicle registration card', 240],
+    ['Oregon', 'Oregon DMV report', '3. Report it to the DMV within 72 hours', 'Names and addresses of everyone in your car', 72],
+  ] as const) test(`car accident follows ${name} law and shows the DMV deadline`, async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-12-28T18:00:00Z'))
+    await page.goto('/accident')
+    await page.getByLabel('What state is this happening in?').selectOption(name)
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText(`According to ${name} law`)).toBeVisible()
+    await expect(page.getByRole('heading', { name: title })).toBeVisible()
+    await scan(page)
+    await toScene(page)
+    await tab(page, 'Details')
+    await page.getByText(`What to share with them in ${name}`).click()
+    await expect(page.getByText(share)).toBeVisible()
+    await page.goto(page.url().replace('/details', '/home'))
+    const due = page.getByRole('region', { name: 'DMV deadline' })
+    await expect(due.getByRole('heading', { name: report })).toBeVisible()
+    const day = await page.evaluate((h) => new Date(Date.now() + h * 3600_000).getDate(), hours)
+    await expect(due.locator('strong')).toContainText(String(day))
+    await scan(page)
+  })
 })

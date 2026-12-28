@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { categoryById } from '../data/categories'
 import { stateRules, states } from '../data/states'
 import { go, Link } from '../lib/router'
 import { setState, useStateCode } from '../lib/state'
@@ -41,7 +42,9 @@ export function Settings() {
       <p>{code ? `The app is set to ${states[code]}.` : 'No state is set yet.'} This stays on this phone.</p>
       <StatePicker label="Change your state" button="Save" onDone={() => go('/')} />
       <h2>Where we have state rules</h2>
-      <p>Home contractors: {Object.keys(stateRules).map((k) => states[k]).sort().join(' and ')}. Every other topic is general information for now, and says so at the top.</p>
+      <ul className="list">{[...new Set(Object.values(stateRules).flatMap(Object.keys))].map((t) => (
+        <li key={t}>{categoryById(t)?.name}: {Object.keys(stateRules).filter((k) => stateRules[k]![t]).map((k) => states[k]).sort().join(' and ')}</li>))}</ul>
+      <p>Every other topic is general information for now, and says so at the top.</p>
       <h2>Terms</h2><Link className="btn second" to="/terms">Terms and disclaimer</Link>
     </Page>
   )
@@ -78,9 +81,9 @@ export function StateSection({ topic, varies }: { topic: string; varies?: string
       <p>{r.intro}</p>
       {r.notices.map((n, k) => <div className="card" key={n.name}><h3>{k + 1}. {n.name}</h3><p style={{ margin: 0 }}>{n.text}</p></div>)}
       <a className="btn second" href={r.read.url} target="_blank" rel="noreferrer">{r.read.label}</a>
-      <h3 style={{ marginTop: 20 }}>Your rights in {states[code!]}</h3>
+      <h3 style={{ marginTop: 20 }}>{r.moreTitle ?? `Your rights in ${states[code!]}`}</h3>
       <ul className="list">{r.rights.map((x) => <li key={x}>{x}</li>)}</ul>
-      <p>Check a license or ask a question: {r.board.name}.</p>
+      <p>{r.board.ask}</p>
       <CallButton tel={r.board.tel}>Call {r.board.tel}</CallButton>
       <p className="source" style={{ marginTop: 12 }}>Checked {r.checked}. Source: {r.sources.map((s, n) => <span key={s.url}>{n > 0 && ' '}<a href={s.url} target="_blank" rel="noreferrer">{s.name}</a></span>)}</p>
     </section>

@@ -12,6 +12,7 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { helpFor, nationalHelp, stateHelp } from '../src/data/help'
 import { partnerLink, partnersFor } from '../src/data/partners'
+import { stats } from '../src/data/learn'
 import { Help } from '../src/pages/Help'
 import { build } from '../scripts/content.mjs'
 import { aarpIsOpen, routes } from '../src/data/routes'
@@ -23,9 +24,9 @@ const src = (d = 'src'): string[] => readdirSync(d, { withFileTypes: true }).fla
 const code = src().map((f) => readFileSync(f, 'utf8')).join('\n')
 
 describe('categories', () => {
-  it('TF-8: 86 categories, and every one has finished content', () => {
-    expect(categories).toHaveLength(86)
-    expect(new Set(categories.map((c) => c.id)).size).toBe(86)
+  it('TF-8: 87 categories, and every one has finished content', () => {
+    expect(categories).toHaveLength(87)
+    expect(new Set(categories.map((c) => c.id)).size).toBe(87)
     const built = ['cat-01', 'cat-85', ...Object.keys(scamTopics), ...Object.keys(guides)]
     expect(built.sort()).toEqual(categories.map((c) => c.id).sort())
   })
@@ -40,7 +41,7 @@ describe('categories', () => {
     expect(homeCards).toHaveLength(6)
     expect(homeCards.every((c) => c.rows.length <= 3)).toBe(true)
   })
-  it.each([['medical', 'cat-01'], ['accident', 'cat-85'], ['IRS called', 'cat-19'], ['free living trust seminar', 'cat-15'], ['start a home-based business', 'cat-86'], ['how to start a business from home', 'cat-86']])('search "%s" finds %s first', (q, id) => {
+  it.each([['medical', 'cat-01'], ['accident', 'cat-85'], ['IRS called', 'cat-19'], ['free living trust seminar', 'cat-15'], ['malware', 'cat-87'], ['free app virus', 'cat-87'], ['start a home-based business', 'cat-86'], ['how to start a business from home', 'cat-86']])('search "%s" finds %s first', (q, id) => {
     expect(searchCategories(q)[0]?.id).toBe(id)
   })
   it('TF-4 / CA-1: subtopics in order', () => {
@@ -57,9 +58,9 @@ describe('content rules', () => {
     }
     expect(Object.keys(scamTopics).sort()).toEqual(['cat-19', 'cat-20', 'cat-21', 'cat-22', 'cat-23', 'cat-24'])
   })
-  it('78 guides are complete, sourced where they state a fact, and match content/', () => {
+  it('79 guides are complete, sourced where they state a fact, and match content/', () => {
     expect(readFileSync('src/data/guides.json', 'utf8'), 'run npm run content').toBe(build())
-    expect(Object.keys(guides)).toHaveLength(78)
+    expect(Object.keys(guides)).toHaveLength(79)
     for (const [id, g] of Object.entries(guides)) {
       expect(g.intro && g.say, id).toBeTruthy()
       expect(g.do.length >= 3 && g.ask.length >= 2 && g.watch.length >= 2, id).toBe(true)
@@ -74,7 +75,13 @@ describe('content rules', () => {
     for (const id of ['cat-25', 'cat-26', 'cat-27', 'cat-28', 'cat-29', 'cat-30', 'cat-31']) expect(guides[id]!.routes).toContain('aarp')
     expect(guides['cat-06']!.routes[0]).toBe('crisis')
     expect(guides['cat-08']!.routes[0]).toBe('eldercare')
-    expect(guides['cat-50']!.routes[0]).toBe('legal')
+    // Teach first. Legal aid is listed only where there are court papers, a hearing or immigration.
+    expect(Object.keys(guides).filter((k) => guides[k]!.routes.includes('legal')).sort()).toEqual(['cat-50', 'cat-51', 'cat-62', 'cat-70', 'cat-71', 'cat-72'])
+    for (const t of Object.values(scamTopics)) expect(t.routes).not.toContain('legal')
+    expect(readFileSync('src/pages/Emergency.tsx', 'utf8')).not.toContain('id="legal"')
+    expect(stats.length).toBeGreaterThan(2)
+    const quotes = readFileSync('content/states.txt', 'utf8')
+    for (const x of stats) expect(quotes, x.url).toContain(`${x.url} | stat`)
   })
   it('every coaching item has a source', () => {
     for (const t of topics) {

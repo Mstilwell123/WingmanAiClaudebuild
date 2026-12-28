@@ -265,10 +265,20 @@
    "org": "CFPB",
    "title": "Consumer Financial Protection Circular 2022-05: Debt collection and consumer reporting practices involving invalid nursing home debts"
   },
+  "cisa_app": {
+   "url": "https://www.cisa.gov/news-events/news/privacy-and-mobile-device-apps",
+   "org": "CISA",
+   "title": "Privacy and Mobile Device Apps"
+  },
   "cisa_home": {
    "url": "https://www.cisa.gov/news-events/news/home-network-security",
    "org": "CISA",
    "title": "Home Network Security"
+  },
+  "cisa_mal": {
+   "url": "https://www.cisa.gov/news-events/news/protecting-against-malicious-code",
+   "org": "CISA",
+   "title": "Protecting Against Malicious Code"
   },
   "cisa_mfa": {
    "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
@@ -284,6 +294,16 @@
    "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
    "org": "CISA",
    "title": "Use strong passwords"
+  },
+  "cisa_rec": {
+   "url": "https://www.cisa.gov/news-events/news/recovering-viruses-worms-and-trojan-horses",
+   "org": "CISA",
+   "title": "Recovering from Viruses, Worms, and Trojan Horses"
+  },
+  "cisa_spy": {
+   "url": "https://www.cisa.gov/news-events/news/recognizing-and-avoiding-spyware",
+   "org": "CISA",
+   "title": "Recognizing and Avoiding Spyware"
   },
   "cisa_upd": {
    "url": "https://www.cisa.gov/secure-our-world/update-software",
@@ -569,6 +589,11 @@
    "url": "https://www.nimh.nih.gov/health/find-help",
    "org": "NIMH",
    "title": "Help for Mental Illnesses"
+  },
+  "oag_pc": {
+   "url": "https://oag.ca.gov/privacy/facts/online-privacy/protect-your-computer",
+   "org": "California Attorney General",
+   "title": "Protect Your Computer From Viruses, Hackers, and Spies"
   },
   "odo": {
    "url": "https://www.law.cornell.edu/cfr/text/49/580.5",
@@ -912,7 +937,7 @@
    ],
    "routes": [
     "local",
-    "legal"
+    "cfpb"
    ],
    "varies": "Ground ambulance bills and extra billing protections depend on your state."
   },
@@ -979,8 +1004,7 @@
    ],
    "routes": [
     "medicare",
-    "eldercare",
-    "legal"
+    "eldercare"
    ],
    "varies": "Medicaid limits, home care programs and nursing home rules are set by each state."
   },
@@ -1174,7 +1198,6 @@
    ],
    "routes": [
     "eldercare",
-    "legal",
     "medicare"
    ],
    "varies": "Medicaid rules and the appeal process are run by your state. Your long-term care ombudsman is free and works for residents. The Eldercare Locator can connect you."
@@ -1245,8 +1268,7 @@
    ],
    "routes": [
     "eldercare",
-    "elderFraud",
-    "legal"
+    "elderFraud"
    ],
    "varies": "Who must report, and what happens next, depends on your state."
   },
@@ -1310,8 +1332,7 @@
    ],
    "routes": [
     "eldercare",
-    "local",
-    "legal"
+    "local"
    ],
    "varies": "Licensing, eviction rules and Medicaid help for assisted living are different in every state."
   },
@@ -1434,7 +1455,6 @@
     }
    ],
    "routes": [
-    "legal",
     "eldercare"
    ],
    "varies": "To cancel, put it in writing while you are able to decide, tell your agent, and tell every bank or office that has a copy. The exact steps and forms depend on your state."
@@ -1562,8 +1582,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "local",
+    "eldercare"
    ],
    "varies": "Signing rules, probate costs, and whether transfer-on-death deeds are allowed depend on your state."
   },
@@ -1636,7 +1656,6 @@
     }
    ],
    "routes": [
-    "legal",
     "local"
    ],
    "varies": "Time, cost, small-estate limits and deadlines are all set by state law."
@@ -1699,9 +1718,9 @@
     }
    ],
    "routes": [
-    "legal",
     "aarp",
-    "ftc"
+    "ftc",
+    "consumer"
    ]
   },
   "cat-16": {
@@ -1762,8 +1781,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "eldercare"
+    "eldercare",
+    "local"
    ],
    "varies": "Your right to see the trust, and your time limits, depend on state law and on the trust itself."
   },
@@ -1834,8 +1853,7 @@
    ],
    "routes": [
     "ftc",
-    "local",
-    "legal"
+    "local"
    ],
    "varies": "Rules for prepaid funeral money, and for refunds, are set by each state."
   },
@@ -1900,7 +1918,6 @@
     }
    ],
    "routes": [
-    "legal",
     "local"
    ],
    "varies": "Rights of spouses and children, and rules after divorce, depend on your state and the type of account."
@@ -2403,7 +2420,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "consumer",
     "local"
    ]
   },
@@ -2469,8 +2486,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "consumer",
+    "aarp"
    ],
    "varies": "Your state insurance department regulates annuities, licenses the agent, and takes complaints."
   },
@@ -2529,8 +2546,7 @@
    ],
    "routes": [
     "aarp",
-    "ftc",
-    "legal"
+    "ftc"
    ]
   },
   "cat-35": {
@@ -2596,8 +2612,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "local",
+    "housing",
+    "cfpb",
     "eldercare"
    ]
   },
@@ -2656,8 +2672,8 @@
     }
    ],
    "routes": [
-    "local",
-    "legal"
+    "cfpb",
+    "local"
    ]
   },
   "cat-37": {
@@ -2742,8 +2758,7 @@
     }
    ],
    "routes": [
-    "legal",
-    "local",
+    "consumer",
     "ftc"
    ],
    "varies": "License rules, deposit limits, and lien deadlines depend on your state."
@@ -2808,8 +2823,8 @@
    ],
    "routes": [
     "ftc",
-    "local",
-    "legal"
+    "consumer",
+    "local"
    ],
    "varies": "Licensing, emergency price rules and public adjuster rules depend on your state."
   },
@@ -2941,8 +2956,7 @@
     }
    ],
    "routes": [
-    "legal",
-    "local",
+    "consumer",
     "ftc"
    ],
    "varies": "Rules on deductibles, cancellation after an insurance denial, and roofer licenses depend on your state."
@@ -3076,8 +3090,7 @@
    ],
    "routes": [
     "ftc",
-    "local",
-    "legal"
+    "consumer"
    ],
    "varies": "State and utility rebates and the price paid for extra power change often. Check with your utility and your state energy office."
   },
@@ -3142,8 +3155,7 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "housing"
    ],
    "varies": "What a seller must tell you, and whether a lawyer must be at the closing, depend on your state."
   },
@@ -3200,7 +3212,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "consumer",
     "local"
    ],
    "varies": "Seller disclosure forms and closing steps depend on your state."
@@ -3267,8 +3279,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "housing",
+    "cfpb"
    ]
   },
   "cat-46": {
@@ -3321,7 +3333,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "consumer",
     "local"
    ],
    "varies": "HOA powers, notice, hearings, fines and liens are set by state law and by your HOA's own papers."
@@ -3375,8 +3387,7 @@
     }
    ],
    "routes": [
-    "local",
-    "legal"
+    "local"
    ],
    "varies": "Values, deadlines, exemptions and tax sales are run by your county and state."
   },
@@ -3439,7 +3450,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "consumer",
     "local"
    ],
    "varies": "Your state insurance department takes complaints and sets time limits for insurers."
@@ -3504,8 +3515,8 @@
     }
    ],
    "routes": [
-    "legal",
     "local",
+    "consumer",
     "ftc"
    ],
    "varies": "Limits on deposits, fees and rent increases depend on your state and city."
@@ -3570,8 +3581,9 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "local",
+    "housing",
+    "legal"
    ],
    "varies": "How many days you have, and what defenses count, depend on your state and city."
   },
@@ -3628,9 +3640,9 @@
     }
    ],
    "routes": [
-    "legal",
+    "emergency",
     "local",
-    "emergency"
+    "legal"
    ],
    "varies": "Lockout law, and who counts as a tenant, depend on your state and city. A hotel guest or roommate may have different rights."
   },
@@ -3687,8 +3699,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "local",
+    "housing"
    ],
    "varies": "The deadline, deposit limits, and extra money for wrongful withholding are all set by your state."
   },
@@ -3735,15 +3747,15 @@
      "text": "Stopping rent on your own. It can lead to an eviction case, even when the landlord is wrong."
     },
     {
-     "text": "A rent increase, threat or notice soon after you complain. Many states ban that. Save it and call legal aid."
+     "text": "A rent increase, threat or notice soon after you complain. Many states ban that. Save it, and write down the dates."
     },
     {
      "text": "Mold or lead paint, with children, older people or anyone with breathing problems at home. Ask the health department for help."
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "local",
+    "housing"
    ],
    "varies": "Repair deadlines, rent withholding and repair-and-deduct are different in every state."
   },
@@ -3806,7 +3818,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "fair",
     "local"
    ],
    "varies": "Many states and cities protect more groups, such as people who use housing vouchers."
@@ -3998,8 +4010,7 @@
     }
    ],
    "routes": [
-    "local",
-    "legal",
+    "consumer",
     "ftc"
    ],
    "varies": "Lemon laws and used car protections depend on your state."
@@ -4056,8 +4067,8 @@
     }
    ],
    "routes": [
-    "local",
-    "legal"
+    "consumer",
+    "local"
    ],
    "varies": "Forms, fees, deadlines and plate rules are set by your state."
   },
@@ -4078,7 +4089,7 @@
      "text": "Make a list of what was inside, with values."
     },
     {
-     "text": "Keep every notice, and call legal aid."
+     "text": "Keep every notice. Ask the lender in writing what you must pay to get the car back, and by when."
     }
    ],
    "ask": [
@@ -4125,7 +4136,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "cfpb",
     "local"
    ],
    "varies": "Warning notices and the right to catch up depend on your state."
@@ -4185,8 +4196,7 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "consumer"
    ],
    "varies": "Your state insurance department takes complaints. Time limits and lost-value rules depend on your state."
   },
@@ -4251,9 +4261,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "ftc",
-    "local"
+    "cfpb",
+    "ftc"
    ],
    "varies": "How long someone can sue over a debt is set by your state. It is often three to six years."
   },
@@ -4319,6 +4328,7 @@
    ],
    "routes": [
     "legal",
+    "cfpb",
     "local"
    ],
    "varies": "You may have only a few weeks to answer. The time, forms and fees depend on your court."
@@ -4376,7 +4386,6 @@
     }
    ],
    "routes": [
-    "legal",
     "local"
    ],
    "varies": "Limits, fees, time limits, and whether lawyers are allowed depend on your state."
@@ -4437,8 +4446,8 @@
     }
    ],
    "routes": [
-    "local",
-    "legal"
+    "cfpb",
+    "local"
    ],
    "varies": "Some states ban these loans or limit the cost."
   },
@@ -4496,8 +4505,8 @@
     }
    ],
    "routes": [
-    "ftc",
-    "legal"
+    "cfpb",
+    "ftc"
    ],
    "varies": "Repayment and forgiveness rules have been changing. Check studentaid.gov for today's rules before you decide."
   },
@@ -4555,7 +4564,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "cfpb",
     "local"
    ]
   },
@@ -4609,7 +4618,6 @@
     }
    ],
    "routes": [
-    "legal",
     "local"
    ],
    "varies": "Non-compete, final pay and repayment rules depend on your state."
@@ -4676,7 +4684,6 @@
     }
    ],
    "routes": [
-    "legal",
     "local"
    ],
    "varies": "Last paycheck, vacation pay and unemployment rules depend on your state."
@@ -4739,7 +4746,6 @@
     }
    ],
    "routes": [
-    "legal",
     "eldercare",
     "local"
    ]
@@ -4801,8 +4807,8 @@
     }
    ],
    "routes": [
-    "legal",
-    "local"
+    "local",
+    "legal"
    ],
    "varies": "Medicaid, cash help and unemployment each have their own deadline, and some are very short. Go by the date on your notice."
   },
@@ -5048,7 +5054,7 @@
     }
    ],
    "routes": [
-    "legal",
+    "consumer",
     "ftc",
     "aarp"
    ],
@@ -5111,9 +5117,9 @@
     }
    ],
    "routes": [
-    "local",
-    "legal",
-    "ftc"
+    "consumer",
+    "ftc",
+    "local"
    ],
    "varies": "Moves inside one state follow that state's rules, not the federal ones."
   },
@@ -5299,9 +5305,8 @@
     }
    ],
    "routes": [
-    "local",
-    "ftc",
-    "legal"
+    "consumer",
+    "ftc"
    ],
    "varies": "Some states give you more warranty and refund rights."
   },
@@ -5750,6 +5755,94 @@
     "ftc"
    ],
    "varies": "Business names, licenses, sales tax and food rules are different in every state and city."
+  },
+  "cat-87": {
+   "intro": "A free app, game, video player or \"cleaner\" can hide software that spies on you or steals from you. That's called malware.",
+   "say": "I don't install anything because a caller, a pop-up or a message told me to. I'll look it up myself.",
+   "do": [
+    {
+     "text": "Get apps only from your phone's or computer's official app store.",
+     "source": "cisa_app"
+    },
+    {
+     "text": "Read the reviews and look up who made it, even in the official store.",
+     "source": "cisa_app"
+    },
+    {
+     "text": "See what it asks for. A flashlight doesn't need your contacts. Say no if it doesn't fit the job.",
+     "source": "cisa_app"
+    },
+    {
+     "text": "A pop-up appears? Don't tap any button inside it. Close it with the X at the top.",
+     "source": "cisa_spy"
+    },
+    {
+     "text": "Install updates when they come out. Delete apps you don't use.",
+     "source": "cisa_app"
+    },
+    {
+     "text": "Think you have malware? First, turn off Wi-Fi and disconnect from the internet.",
+     "source": "cisa_rec"
+    },
+    {
+     "text": "Next, run a full scan with antivirus software you already trust.",
+     "source": "cisa_rec"
+    },
+    {
+     "text": "Then change your passwords and check your bank accounts. Use a different, clean device.",
+     "source": "cisa_mal"
+    }
+   ],
+   "ask": [
+    {
+     "text": "Did I go looking for this, or did it come looking for me?"
+    },
+    {
+     "text": "Who made it, and can I find them without using the link they gave me?"
+    },
+    {
+     "text": "Why does it need my contacts, camera, location or messages?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "Free software can hide malware. You think you're getting one thing, and it does something else.",
+     "source": "cisa_mal"
+    },
+    {
+     "text": "Some spyware records everything you type, including passwords and bank details.",
+     "source": "oag_pc"
+    },
+    {
+     "text": "Bad apps sometimes get into real app stores too.",
+     "source": "cisa_app"
+    },
+    {
+     "text": "If a scan can't fix it, you may need to reset the computer. That usually erases your files, so keep a backup.",
+     "source": "cisa_rec"
+    }
+   ],
+   "watch": [
+    {
+     "text": "A sudden flood of ads, or being sent to websites you didn't choose.",
+     "source": "oag_pc"
+    },
+    {
+     "text": "A new toolbar, a new home page, or a computer that's suddenly very slow.",
+     "source": "cisa_spy"
+    },
+    {
+     "text": "A pop-up says you have a virus and gives you a number to call."
+    },
+    {
+     "text": "Someone on the phone wants you to install an app so they can \"see your screen\"."
+    }
+   ],
+   "routes": [
+    "aarp",
+    "ftc",
+    "ic3"
+   ]
   }
  }
 }

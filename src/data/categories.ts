@@ -50,6 +50,7 @@ const synonyms: Record<string, string> = {
   'cat-79': 'dog cat puppy kitten sick',
   'cat-82': 'hacked login locked account',
   'cat-84': 'camera doorbell alexa thermostat',
+  'cat-87': 'malware virus spyware free app download infected phone slow popup cleaner',
   'cat-86': 'start small business home business work from home side hustle self employed llc license etsy bake sell',
   'cat-85': 'crash collision wreck fender bender hit my car',
 }

@@ -85,6 +85,7 @@ export const nationalHelp: Record<string, HelpPage> = {
   "cat-82": { name: "Make strong passwords", what: "How to do it and keep track of them", url: "https://www.cisa.gov/secure-our-world/use-strong-passwords" },
   "cat-83": { name: "Freeze your credit", what: "How to do it for free", url: "https://www.usa.gov/credit-freeze" },
   "cat-84": { name: "Make your home network safer", what: "Steps for your router and devices", url: "https://www.cisa.gov/news-events/news/home-network-security" },
+  "cat-87": { name: "Get rid of malware", what: "What to do if your computer is infected", url: "https://www.cisa.gov/news-events/news/recovering-viruses-worms-and-trojan-horses" },
   "cat-86": { name: "How to start your own business", what: "Steps, money and free advice", url: "https://www.usa.gov/start-business" },
   "doctor-visit": { name: "The 10 questions you should know", what: "A short list to bring with you", url: "https://www.ahrq.gov/patients-consumers/patient-involvement/ask-your-doctor/10questions.html" },
   "health-insurance": { name: "Appeal a denied claim", what: "How to appeal to your insurer", url: "https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" },

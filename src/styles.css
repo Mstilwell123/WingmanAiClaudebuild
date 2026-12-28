@@ -81,3 +81,4 @@ fieldset{border:0;padding:0;margin:0}
 .next{background:var(--header);color:var(--card);border-radius:18px;padding:16px;margin:0 0 12px}.next .btn{border-color:var(--card)}.next .btn:focus-visible{outline-color:var(--card)}
 .people .btn{background:var(--soft);border-color:var(--soft);color:var(--text)}.people{margin:0 0 20px}
 .feel{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:8px;margin:8px 0 14px}
+.stat{font-size:2rem;font-weight:800;line-height:1.15;margin:0 0 4px;color:var(--accent,#1f55d6)}summary{min-height:44px;cursor:pointer;font-weight:700}

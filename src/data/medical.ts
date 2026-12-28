@@ -60,7 +60,7 @@ export const topics: Topic[] = [
       i('hcInternal', 'The deadline is close. Many plans allow 180 days from the denial notice for a first appeal. Your letter has the date that counts.'),
       i('hcExternal', 'You got a final "no". The time to ask for an outside review is shorter, so check your letter today.'),
     ],
-    routes: ['medicare', 'legal'],
+    routes: ['medicare', 'local'],
   },
   {
     slug: 'senior-care', title: 'Senior care', variesByState: true,
@@ -80,6 +80,6 @@ export const topics: Topic[] = [
       i('niaChoose', 'You are asked to sign something you do not understand. Take it home, and ask about anything unclear before you sign.'),
       i('niaChoose', 'The place looks different on your unannounced visit.'),
     ],
-    routes: ['eldercare', 'legal'],
+    routes: ['eldercare', 'local'],
   },
 ]

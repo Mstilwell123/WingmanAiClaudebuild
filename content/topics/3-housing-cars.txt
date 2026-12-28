@@ -17,7 +17,7 @@ w: An email with new wire instructions. Treat it as a scam until you have called
 w: You're told to skip the inspection to win the house.
 w: Your agent also works for the seller. Ask in writing who they represent.
 v: What a seller must tell you, and whether a lawyer must be at the closing, depend on your state.
-r: legal local
+r: housing
 @cat-44
 i: Look at what you take home after costs, not just the offer price.
 s: Show me what I'd walk away with under each offer, in writing.
@@ -35,7 +35,7 @@ w: An investor letter with a fast cash offer. Get the home's value checked befor
 w: A buyer who sends too much money and asks for some back.
 w: A contract that lasts for years, or gives a company rights to list your home later for a small payment today.
 v: Seller disclosure forms and closing steps depend on your state.
-r: legal local
+r: consumer local
 @cat-45
 i: Compare at least three loans on the same day, and compare the total cost, not only the monthly payment.
 s: Please send me a Loan Estimate. I'm comparing it with two other lenders.
@@ -54,7 +54,7 @@ w: Your new costs at closing don't match the Loan Estimate. Stop and ask why bef
 w: A company wants a fee first to save your home, or tells you to stop talking to your lender.
 w: You're asked to sign over your deed.
 w: Calls or letters that push you to refinance "today". Work out the full cost first, and call lenders you picked.
-r: legal local
+r: housing cfpb
 @cat-46
 i: Before you buy, read the rules and the money reports. If you already live there, keep paying the dues while you argue about a fine.
 s: Please send me the exact rule, the date and the proof, and tell me how to ask for a hearing.
@@ -71,7 +71,7 @@ w: Not paying your dues to make a point. In many states the HOA can put a lien o
 w: A big special assessment, or low reserves, that the seller did not mention.
 w: Rules used only against you. Collect examples with dates and photos.
 v: HOA powers, notice, hearings, fines and liens are set by state law and by your HOA's own papers.
-r: legal local
+r: consumer local
 @cat-47
 i: Property tax bills can be wrong, and you can appeal. The deadline is often short, so find it today.
 s: Please send me my property record card. How do I appeal, and what is the last day?
@@ -88,7 +88,7 @@ w: A company charges you to apply for an exemption that is free from the county.
 w: A letter that looks official but asks for payment to a private company.
 w: Ignoring a late tax bill. You could lose the home over unpaid tax. Call the tax office and legal aid early.
 v: Values, deadlines, exemptions and tax sales are run by your county and state.
-r: local legal
+r: local
 @cat-48
 i: Take photos first, then call your insurer. Don't accept a final payment until you know what the repair really costs.
 s: Please give me your decision in writing, with the exact policy words you relied on.
@@ -108,7 +108,7 @@ w: You're asked to sign a release with a small check.
 w: Regular home policies usually leave out floods. Flood insurance is a separate policy.
 w: A public adjuster or contractor wants a share of your claim. Read the percentage, and check the license first.
 v: Your state insurance department takes complaints and sets time limits for insurers.
-r: legal local
+r: consumer local
 @cat-49
 i: See the place and read the whole lease before you pay anything.
 s: I'd like to see the inside and read the full lease before I pay.
@@ -128,7 +128,7 @@ w: They want a deposit by wire, gift card, crypto or payment app before you've b
 w: A lease that says you accept the place "as is" or give up your rights.
 w: Problem with your deposit, or locked out with no court order? Open Security Deposits or Lockouts and Shutoffs.
 v: Limits on deposits, fees and rent increases depend on your state and city.
-r: legal local ftc
+r: local consumer ftc
 @cat-50
 i: A notice is not the same as a court order. Get free legal help today, and never miss a court date.
 s: I got your notice. Please send everything in writing. I am getting legal advice.
@@ -148,7 +148,7 @@ w: Your landlord changes the locks, shuts off power or removes your things witho
 w: Leaving because of a scary notice, before you've had advice.
 w: You're asked to sign an agreement at the courthouse that you don't understand.
 v: How many days you have, and what defenses count, depend on your state and city.
-r: legal local
+r: local housing legal
 @cat-51
 i: In most places a landlord can't lock you out or cut off utilities on their own. They need a court order.
 s: I live here. Please let me back in now. You need a court order to remove me.
@@ -166,7 +166,7 @@ w: Your medicine or medical equipment is inside. Tell the police and the landlor
 w: Police say, "It's a civil matter". Ask politely for a supervisor and a written report, then call legal aid.
 w: A real court eviction has already happened. Then only the court can help, so call legal aid at once.
 v: Lockout law, and who counts as a tenant, depend on your state and city. A hotel guest or roommate may have different rights.
-r: legal local emergency
+r: emergency local legal
 @cat-52
 i: Most states give the landlord a set number of days to return your deposit or list the reasons. Ask in writing.
 s: Please return my deposit, or send an itemized list with receipts, by [date].
@@ -184,7 +184,7 @@ w: Charges for normal wear, such as faded paint, small nail holes or worn carpet
 w: Using your deposit as the last month's rent without the landlord's written OK.
 w: A new owner says they never got your deposit. Send your request to both.
 v: The deadline, deposit limits, and extra money for wrongful withholding are all set by your state.
-r: legal local
+r: local housing
 @cat-53
 i: Put every repair request in writing. Don't stop paying rent until you've had local legal advice.
 s: The heat has been out since [date]. Please fix it by [date]. I'm sending photos.
@@ -198,10 +198,10 @@ a: To legal aid: Can I hold back rent, or fix it and take off the cost here? Wha
 f: wexhab | In most places a landlord must keep the home fit to live in, even if the lease doesn't say so. | requires landlords to maintain residential rental property in a condition that is safe and fit for human habitation, even if the lease does not expressly obligate them to make repairs
 f: usa_tenant | If HUD insures or manages your building, you can report the landlord to HUD’s housing complaint line. | you can report the landlord’s negligence or fraud to HUD’s Multifamily Housing Complaint Line
 w: Stopping rent on your own. It can lead to an eviction case, even when the landlord is wrong.
-w: A rent increase, threat or notice soon after you complain. Many states ban that. Save it and call legal aid.
+w: A rent increase, threat or notice soon after you complain. Many states ban that. Save it, and write down the dates.
 w: Mold or lead paint, with children, older people or anyone with breathing problems at home. Ask the health department for help.
 v: Repair deadlines, rent withholding and repair-and-deduct are different in every state.
-r: legal local
+r: local housing
 @cat-54
 i: Write down what happened today, while it's fresh. You can file a complaint for free.
 s: Please tell me in writing why I was turned down.
@@ -220,7 +220,7 @@ w: Different rent, deposit or rules than other people get.
 f: fha10 | You have one year from what happened to file with HUD, so start now. | not later than one year after an alleged discriminatory housing practice has occurred or terminated, file a complaint
 f: vawa | In many federally assisted homes, survivors of domestic violence, sexual assault or stalking can't be turned down or evicted for being a victim. | may not be denied admission to, denied assistance under, terminated from participation in, or evicted from the housing on the basis that
 v: Many states and cities protect more groups, such as people who use housing vouchers.
-r: legal local
+r: fair local
 @cat-55
 i: You can say no to any repair. Ask for the written price first, and ask to see the worn part.
 s: Please don't do any work until I approve a written estimate.
@@ -278,7 +278,7 @@ w: The dealer calls days later and says the loan "fell through". Don't sign a ne
 w: A private seller wants payment before you've seen the car and the title.
 f: wexlemon | State lemon laws may help with a bad car that can't be fixed. They mostly cover new cars. | These laws typically apply to new vehicles, though some jurisdictions extend protection to used vehicles.
 v: Lemon laws and used car protections depend on your state.
-r: local legal ftc
+r: consumer ftc
 @cat-58
 i: No title, no money. Make sure the name on the title matches the seller's ID before you pay.
 s: I'll pay when I can see the title and your ID together. We can meet at the DMV or my bank.
@@ -296,7 +296,7 @@ w: The title is already signed by someone other than the seller, with the buyer'
 w: Correction fluid, erased spots or a mileage number that doesn't fit the car's wear.
 w: A dealer hasn't given you the title or plates after a few weeks. Complain to the state motor vehicle office.
 v: Forms, fees, deadlines and plate rules are set by your state.
-r: local legal
+r: consumer local
 @cat-59
 i: Call your lender before you miss a payment. If the car is already gone, act fast, because it may be sold soon.
 s: I want to keep my car. What are my options, and will you put them in writing?
@@ -304,7 +304,7 @@ d: Ask about moving a payment, a new payment plan, or refinancing.
 d: Take your personal things out of the car if you're behind.
 d: Already taken? Ask where the car is, how to get your things, and the exact amount and date to get it back.
 d: Make a list of what was inside, with values.
-d: Keep every notice, and call legal aid.
+d: Keep every notice. Ask the lender in writing what you must pay to get the car back, and by when.
 a: Can I catch up on the loan, or must I pay it all off? By what date?
 a: When and how will the car be sold?
 a: After the sale: How did you work out what I still owe?
@@ -317,7 +317,7 @@ w: They want money to give back your own belongings. Ask a lawyer.
 w: Giving the car back on your own doesn't erase the debt.
 w: Bankruptcy might stop a repossession. Talk with a lawyer before the sale, not after.
 v: Warning notices and the right to catch up depend on your state.
-r: legal local
+r: cfpb local
 @cat-60
 i: You don't have to take the first offer. Ask how they got the number, and send your own proof.
 s: Please send me the full valuation report. I don't agree with this amount, and here is why.
@@ -336,4 +336,4 @@ w: The other driver's insurer wants a recorded statement. You can say you'd like
 w: Storage fees grow every day. Ask who is paying and when it stops.
 w: You keep paying the car loan during the claim. Stopping can hurt your credit.
 v: Your state insurance department takes complaints. Time limits and lost-value rules depend on your state.
-r: legal local
+r: consumer

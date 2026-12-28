@@ -34,7 +34,7 @@ f: cms_bill | The federal No Surprises help line is 1-800-985-3059. | 1-800-985-
 w: cf2123 | A form that asks you to give up your protections and pay more for out-of-network care. You do not have to sign if you had no choice of provider. | gives you the option to give up those protections and pay more for out-of-network care
 w: Someone at the desk signs you up for a credit card when you asked for a payment plan.
 v: Ground ambulance bills and extra billing protections depend on your state.
-r: local legal
+r: local cfpb
 @cat-04
 i: Medicare has sign-up windows. Missing yours can cost you more every month, so check your dates first.
 s: What is my enrollment deadline, and will I owe a penalty? Please tell me where that is written.
@@ -53,7 +53,7 @@ f: med_snf | Medicare may cover short skilled nursing stays. After the deductibl
 w: med_snf | A hospital stay "under observation". It does not count toward the 3 inpatient days Medicare usually requires before it covers skilled nursing. Ask: "Am I admitted as an inpatient?" | Time you spend at the hospital under observation or in the emergency room before you're admitted doesn't count
 w: Anyone who says you must give away money or your home to get Medicaid. Talk to an elder law attorney first. Gifts can delay coverage.
 v: Medicaid limits, home care programs and nursing home rules are set by each state.
-r: medicare eldercare legal
+r: medicare eldercare
 @cat-05
 i: Most dental work is not an emergency. Take the treatment plan home, compare prices, and read any financing before you sign.
 s: Please print the treatment plan with a price for each item. I'll decide after I read it.
@@ -109,7 +109,7 @@ w: cf_nh | A bill or collection letter sent to you, not the resident, for their 
 w: "You have to take them home today." Ask for the notice in writing, and call the ombudsman.
 w: A hospital or home that says you must sign right now or lose the bed.
 v: Medicaid rules and the appeal process are run by your state. Your long-term care ombudsman is free and works for residents. The Eldercare Locator can connect you.
-r: eldercare legal medicare
+r: eldercare medicare
 @cat-08
 i: You do not need proof to ask for help. If someone is in danger now, call 911.
 s: I am worried about an older adult. I want to report possible abuse. What happens after I report?
@@ -130,7 +130,7 @@ w: A new friend or caregiver speaks for the person, or will not leave you alone 
 w: Sudden changes to a will, deed, bank account or power of attorney.
 w: Bruises, weight loss, poor hygiene or fear around one person.
 v: Who must report, and what happens next, depends on your state.
-r: eldercare elderFraud legal
+r: eldercare elderFraud
 @cat-09
 i: Read the full contract and the fee list before you pay a deposit. The advertised price is rarely the whole price.
 s: Please give me the contract and the full fee schedule to take home. I won't pay a deposit today.
@@ -150,7 +150,7 @@ w: Care levels or points that raise the price without a new signature from you.
 w: A clause that lets them move someone out with little notice.
 w: A free placement service that shows you only a few places. Ask who pays them.
 v: Licensing, eviction rules and Medicaid help for assisted living are different in every state.
-r: eldercare local legal
+r: eldercare local
 @cat-10
 i: Being worn out does not mean you are failing. Ask for one specific kind of help this week.
 s: I need help with one thing: can you stay with Mom on Thursday from 1 to 4?
@@ -185,7 +185,7 @@ w: Someone brings you a form and a notary and wants it signed today.
 w: The person who wants the power is the one who picked the lawyer.
 w: cf1149 | Your agent spends your money on themself, or makes gifts you did not approve. | Your agent may spend your money on themself rather than for your benefit.
 v: To cancel, put it in writing while you are able to decide, tell your agent, and tell every bank or office that has a copy. The exact steps and forms depend on your state.
-r: legal eldercare
+r: eldercare
 @cat-12
 i: Start with the falls and fire risks in the home, then decide who does what, and who steps in when they can't.
 s: Before you start, I need your license or ID, two references I can call, and the price in writing.
@@ -223,7 +223,7 @@ w: A trust only controls what is moved into it. If the house or accounts were ne
 w: Anyone who says a basic living trust will cut your taxes, or protect your money from nursing home costs. Ask a lawyer who is not selling it.
 w: A one-size package sold at a seminar, by phone, or at your door.
 v: Signing rules, probate costs, and whether transfer-on-death deeds are allowed depend on your state.
-r: legal local
+r: local eldercare
 @cat-14
 i: Probate is the court process that settles an estate. Many small estates can use a shorter process, so ask the court first.
 s: Does this estate qualify for the small-estate process? What forms and deadlines apply?
@@ -245,7 +245,7 @@ w: Relatives take things from the house "before probate". Make a list, take phot
 f: cf1469 | Relatives usually do not have to pay a dead person's debts from their own money. There are exceptions, such as a loan you cosigned. | You do not need to pay their debt, unless one of the situations below describes you
 w: Someone offers quick cash for the house or for your share of the inheritance.
 v: Time, cost, small-estate limits and deadlines are all set by state law.
-r: legal local
+r: local
 @cat-15
 i: Take the free meal, not the contract. Never sign estate papers or move savings at a seminar or on a follow-up visit.
 s: I don't sign anything at a presentation. Give me the papers and I'll have my own lawyer read them.
@@ -263,7 +263,7 @@ w: They scare you about probate, taxes or nursing homes, then offer one product 
 w: The trust is a way to see your accounts. Next comes a push to buy an annuity.
 w: You paid for a trust, but nobody moved anything into it. It may be close to useless until that is done.
 w: "This price is only good tonight."
-r: legal aarp ftc
+r: aarp ftc consumer
 @cat-16
 i: Start with paper, not an argument. Ask the trustee in writing for a copy of the trust and an accounting.
 s: Please send me a copy of the trust and a full accounting of what came in and what was paid out. I'd like it in writing by [date].
@@ -282,7 +282,7 @@ w: The trustee won't answer, says "trust me", or won't show statements.
 w: Trust property is sold to the trustee, or to a friend, at a low price.
 w: You are asked to sign a release before you see the numbers. Don't sign until a lawyer has read it.
 v: Your right to see the trust, and your time limits, depend on state law and on the trust itself.
-r: legal eldercare
+r: eldercare local
 @cat-17
 i: You can choose only what you want. The funeral home must give you a price list that is yours to keep.
 s: Please give me your General Price List. I want to choose items one at a time, not a package.
@@ -303,7 +303,7 @@ w: Being shown only the costly caskets. Ask to see the whole list.
 w: "The law requires it." Ask which law, and get that in writing.
 w: Pressure to decide in the first hour. You can take time to compare.
 v: Rules for prepaid funeral money, and for refunds, are set by each state.
-r: ftc local legal
+r: ftc local
 @cat-18
 i: The name on a beneficiary form usually decides who gets that account, even if the will says something else.
 s: Please confirm in writing who is listed as beneficiary on this account.
@@ -323,4 +323,4 @@ w: Someone wants you to sign away your share quickly.
 w: A letter or call says you inherited money from a stranger and must pay a fee. That is a scam.
 w: Taking money from an inherited retirement account before you know the tax cost.
 v: Rights of spouses and children, and rules after divorce, depend on your state and the type of account.
-r: legal local
+r: local

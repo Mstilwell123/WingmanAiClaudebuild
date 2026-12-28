@@ -259,3 +259,7 @@ https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html 
 https://calosba.ca.gov/wp-content/uploads/BQSG_COTTAGE-FOOD-OPERATIONS.pdf | CA home food | CFOs must annually register with their local environmental health agency
 https://calosba.ca.gov/wp-content/uploads/BQSG_COTTAGE-FOOD-OPERATIONS.pdf | CA home food permit | obtain an annual permit from their local environmental health
 https://calosba.ca.gov/wp-content/uploads/BQSG_COTTAGE-FOOD-OPERATIONS.pdf | CA approved foods | produce and sell approved non-hazardous foods
+https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat reports, 60 and older | 60+: 201,266 complaints, $7.7 billion in losses
+https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat average and over $100K | $38,500 average loss; 12,444 complainants lost more than $100K
+https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat rise in losses | $7,748 billion losses (59% increase from 2024)
+https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat tech support losses, 60 and older | Tech/Customer Support $1,040,730,043

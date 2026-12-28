@@ -139,7 +139,7 @@ f: usa_legal | Free or low-cost legal help is available for people with lower in
 w: Titles such as "senior specialist". Ask what training it took to get the title.
 w: They ask you to sign blank forms, or make the check out to them personally.
 w: They tell you not to talk with your family or your current adviser.
-r: legal local
+r: consumer local
 @cat-33
 i: An annuity ties up money for years. Know the surrender charge and the seller's commission before you sign.
 s: Show me the page with the surrender charges and the free look period. I'll read it at home.
@@ -159,7 +159,7 @@ w: You are told to move money from an annuity you already have. A new surrender 
 w: "Market gains with no risk." Ask about caps, limits and fees that reduce your gain.
 w: Most of your savings would go into one contract.
 v: Your state insurance department regulates annuities, licenses the agent, and takes complaints.
-r: legal local
+r: consumer aarp
 @cat-34
 i: Go for the food if you like, but leave your checkbook and account statements at home.
 s: Thanks for the meal. I don't book home visits or sign anything at events.
@@ -176,7 +176,7 @@ f: cool0 | The federal three-day cancel rule covers many sales at hotels, meetin
 w: The speaker leans on shared faith, language or background in place of facts.
 w: They want to visit your home to "review your documents".
 w: Fear first, then a trust or an annuity as the answer.
-r: aarp ftc legal
+r: aarp ftc
 @cat-35
 i: A reverse mortgage is a loan on your home. You can still lose the home if you fall behind on taxes, insurance or repairs.
 s: I won't decide until I've met alone with a HUD-approved counselor.
@@ -195,7 +195,7 @@ f: resc | For most loans against a home you already own, you have until midnight
 w: A contractor or salesperson says the loan makes repairs "free".
 w: cf235 | One spouse is left off the loan. That person may have to leave later. | Anyone living with you will have to move out
 w: You are told to use the money to buy an annuity or another investment.
-r: legal local eldercare
+r: housing cfpb eldercare
 @cat-36
 i: You can say no to every extra. A bank account or card does not depend on buying add-ons.
 s: No add-ons, please. Send me the terms in writing and I'll read them at home.
@@ -212,7 +212,7 @@ f: usa_freeze | You can freeze your credit for free. You don't need a paid plan 
 w: cf1541 | A "free trial" that turns into a monthly charge. | It is also a good idea to avoid “trial periods”
 w: An annuity or investment sold at the bank desk as if it were a savings account.
 w: You are asked to sign on a screen without seeing the pages. Ask for paper.
-r: local legal
+r: cfpb local
 @cat-37
 i: Get it in writing, pay as the work gets done, and hold back the last payment until everything is finished.
 s: Put that change in writing with the price, and we'll both sign it before the work goes on.
@@ -238,7 +238,7 @@ w: "We found something else" with no price in writing.
 w: They ask you to get the permit yourself. That can make you responsible for the work.
 w: They want the final payment today, with work left to do.
 v: License rules, deposit limits, and lien deadlines depend on your state.
-r: legal local ftc
+r: consumer ftc
 @cat-38
 i: After a storm, slow down. Call your insurer first, and don't sign or pay anyone who just showed up.
 s: I only hire people I've called myself. Please leave your card and go.
@@ -257,7 +257,7 @@ w: They offer to pay or hide your insurance deductible. In many states that is i
 w: You are asked to sign an "assignment of benefits" or a blank contract.
 w: Someone wants a fee to apply for FEMA help. Applying is free.
 v: Licensing, emergency price rules and public adjuster rules depend on your state.
-r: ftc local legal
+r: ftc consumer local
 @cat-39
 i: You don't have to open the door. If you signed at home, you may have three business days to cancel.
 s: I don't buy at the door. Please leave.
@@ -297,7 +297,7 @@ w: They climb up alone and come down with damage.
 w: You sign a "permission to inspect" that turns out to be a contract.
 w: They want the whole insurance check up front.
 v: Rules on deductibles, cancellation after an insurance denial, and roofer licenses depend on your state.
-r: legal local ftc
+r: consumer ftc
 @cat-41
 i: If the system is off but no one is in danger, you have time for a second opinion before you replace it.
 s: Please write down what failed, the part number, and the price to repair it. I'm getting a second quote.
@@ -337,4 +337,4 @@ w: "Free solar", "no more electric bill", or "the government pays for it".
 w: They say they are from your utility company.
 w: They run your credit or sign for you on a tablet before you agree.
 v: State and utility rebates and the price paid for extra power change often. Check with your utility and your state energy office.
-r: ftc local legal
+r: ftc consumer

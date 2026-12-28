@@ -1,6 +1,6 @@
 # Topic content
 
-`topics/*.txt` holds the wording for 78 topics. Each line starts with a letter:
+`topics/*.txt` holds the wording for 79 topics. Each line starts with a letter:
 
 | Letter | Section |
 | --- | --- |

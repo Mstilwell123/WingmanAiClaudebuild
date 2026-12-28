@@ -83,6 +83,7 @@
   {"id": "cat-80", "name": "Pet Insurance", "cluster": "Pets and Digital Safety", "subtopics": ["Exclusions", "Denied claims", "Payout caps"], "tag": "standard", "cases": ["case-017", "case-054"]},
   {"id": "cat-81", "name": "Pet Medicine Costs", "cluster": "Pets and Digital Safety", "subtopics": ["Unverified websites", "Medicine prices", "Safe pharmacies"], "tag": "standard", "cases": ["case-018", "case-055"]},
   {"id": "cat-82", "name": "Passwords and Accounts", "cluster": "Pets and Digital Safety", "subtopics": ["Strong passwords", "Account takeover", "Two-step checks"], "tag": "scam", "cases": []},
+  {"id": "cat-87", "name": "Free Downloads and Malware", "cluster": "Pets and Digital Safety", "subtopics": ["Safe downloads", "Signs of malware", "What to do first"], "tag": "scam", "cases": []},
   {"id": "cat-83", "name": "Online Privacy", "cluster": "Pets and Digital Safety", "subtopics": ["Data sharing", "Scam messages", "Privacy settings"], "tag": "standard", "cases": []},
   {"id": "cat-84", "name": "Smart Home Devices", "cluster": "Pets and Digital Safety", "subtopics": ["Device accounts", "Camera privacy", "Shared access"], "tag": "standard", "cases": []}
 ]

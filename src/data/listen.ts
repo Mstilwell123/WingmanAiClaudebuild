@@ -26,7 +26,7 @@ export const listenWords: Record<ListenKind, { lead: string; first: string; butt
     rule: "This is a note to yourself. Don't record someone else on a call here.",
   },
 }
-const notes = new Set(['cat-08', 'cat-31', 'cat-82', 'cat-83'])
+const notes = new Set(['cat-08', 'cat-31', 'cat-82', 'cat-83', 'cat-87'])
 export const listenKind = (c: Category): ListenKind =>
   c.id === 'cat-71' ? 'tell' : notes.has(c.id) || c.cluster === 'Phone and Impersonation Scams' || c.cluster === 'Online, Romance and Money Scams' ? 'note' : 'ask'
 

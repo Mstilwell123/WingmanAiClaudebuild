@@ -4,7 +4,7 @@ import type { StateRules } from './states'
 const ors = (n: string, t: string) => ({ name: `Oregon law, chapter ${Number(n)}: ${t}`, url: `https://www.oregonlegislature.gov/bills_laws/ors/ors${n}.html` })
 const COURT = 'https://selfhelp.courts.ca.gov/'
 const checked = 'December 28, 2026'
-export const lawyerLine = {
+const lawyerLine = {
   OR: { ask: 'Find a lawyer for wills, trusts or probate: Oregon State Bar referral line. Ask about any fee.', tel: '800-452-7636' },
   CA: { ask: 'Find a certified lawyer referral service: State Bar of California. The call is free in California.', tel: '866-442-2529' },
 }
@@ -15,7 +15,7 @@ const caPlan = { name: 'California Courts: wills, estates and care planning', ur
 export const willRules: Record<'OR' | 'CA', Record<string, StateRules>> = {
   OR: {
     'cat-13': {
-      title: 'wills, trusts and passing on a home', intro: 'You may need only one of these. Ask a lawyer which one fits.',
+      title: 'wills, trusts and passing on a home', intro: 'Compare these first. Many people need only one.',
       notices: [
         { name: 'Will', text: "Says who gets what. You must be 18 or older, or have been married, and be of sound mind. Sign it on paper with at least two witnesses. If you don't, a judge has to be convinced it's really your will." },
         { name: 'Transfer-on-death deed', text: "Passes your home to the person you name without probate. It must be recorded with the county clerk before you die. You can cancel it any time, and you still own the home while you're alive." },
@@ -53,7 +53,7 @@ export const willRules: Record<'OR' | 'CA', Record<string, StateRules>> = {
   },
   CA: {
     'cat-13': {
-      title: 'wills, trusts and passing on a home', intro: 'You may need only one of these. Ask a lawyer which one fits.',
+      title: 'wills, trusts and passing on a home', intro: 'Compare these first. Many people need only one.',
       notices: [
         { name: 'Will', text: "Says who gets what. California has a simple fill-in form. Sign it in front of two witnesses who aren't in your will. If you write the whole will by hand, then sign and date it, you don't need witnesses." },
         { name: 'Transfer-on-death deed', text: "Passes your home to the people you name without probate. You fill out a form, have it notarized and record it with the county. You can cancel it. Follow the form's signing and recording rules exactly." },

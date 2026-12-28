@@ -1,16 +1,13 @@
 import { helpFor } from '../data/help'
 import { funnel, partnerLink, partners, partnersFor } from '../data/partners'
 import type { RouteId } from '../data/routes'
-import { lawyerLine } from '../data/stateWills'
-import { states } from '../data/states'
 import { useStateCode } from '../lib/state'
-import { CallButton, RouteCard } from '../ui'
+import { RouteCard } from '../ui'
 
 /** Where to go next: a chosen partner, the exact page for this topic, then people to call. */
 export function Help({ topic, routes, list = partners, f = funnel }: { topic: string; routes: readonly RouteId[]; list?: typeof partners; f?: typeof funnel }) {
   const code = useStateCode()
   const pages = helpFor(topic, code)
-  const lawyer = code === 'OR' || code === 'CA' ? lawyerLine[code] : undefined
   return (
     <>
       {partnersFor(topic, code, list, f).map((p) => (
@@ -21,9 +18,7 @@ export function Help({ topic, routes, list = partners, f = funnel }: { topic: st
         <section className="card" key={h.url}><h3>{h.name}</h3><p>{h.what}</p>
           <a className="btn second" href={h.url} target="_blank" rel="noreferrer">Open this page<span className="sr"> about {h.name}</span></a></section>))}</>}
       <h2>Talk to a person</h2>
-      {routes.map((id) => id === 'legal' && lawyer
-        ? <section className="card" key={id}><h3>Find a lawyer in {states[code!]}</h3><p>The State Bar can refer you to a lawyer. Say what your problem is about, and ask about any fee.</p><CallButton tel={lawyer.tel}>Call {lawyer.tel}</CallButton></section>
-        : <RouteCard key={id} id={id} />)}
+      {routes.map((id) => <RouteCard key={id} id={id} />)}
     </>
   )
 }

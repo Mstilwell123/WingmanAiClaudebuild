@@ -34,7 +34,7 @@ w: Someone tells you to stop paying your fees. That can hurt your credit.
 w: "It's an investment." Most timeshares lose value.
 w: They open a new credit card for you during the sale.
 v: The number of days to cancel, and how to do it, are set by state law.
-r: legal ftc aarp
+r: consumer ftc aarp
 @cat-75
 i: Get a written estimate after they look at your things. Never pay a large deposit, and never sign blank papers.
 s: Please give me a binding estimate in writing, after you've looked at everything I'm moving.
@@ -53,7 +53,7 @@ w: The price jumps once your things are on the truck. If they won't unload, call
 w: No company name on the truck, no address, and cash only.
 w: The basic coverage is free, but pays only a small amount for each pound. Ask about full value protection.
 v: Moves inside one state follow that state's rules, not the federal ones.
-r: local legal ftc
+r: consumer ftc local
 @cat-76
 i: No course can promise you income. Take a week, and check the refund rules before you pay.
 s: Please email me the full price, the refund policy and the contract. I'll decide next week.
@@ -109,7 +109,7 @@ w: No federal law makes a store take back something just because you changed you
 w: An extended warranty that repeats what the maker already gives you.
 w: You're told to call a "support" number that wants to get into your computer.
 v: Some states give you more warranty and refund rights.
-r: local ftc legal
+r: consumer ftc
 @cat-79
 i: Ask for the price before the treatment, and ask what is most important today. Good vets are used to this question.
 s: I love my pet, and my budget is $[amount]. What would you do first?
@@ -221,3 +221,26 @@ w: Buying things by voice is turned on. Add a PIN or turn it off.
 w: Don't count on a smart speaker to reach 911. Many can't. Keep a phone close.
 v: Rules about recording sound and video of other people depend on your state.
 r: ftc local
+@cat-87
+i: A free app, game, video player or "cleaner" can hide software that spies on you or steals from you. That's called malware.
+s: I don't install anything because a caller, a pop-up or a message told me to. I'll look it up myself.
+d: cisa_app | Get apps only from your phone's or computer's official app store. | limiting your download sources to official app stores
+d: cisa_app | Read the reviews and look up who made it, even in the official store. | always read the reviews and research the developer
+d: cisa_app | See what it asks for. A flashlight doesn't need your contacts. Say no if it doesn't fit the job. | determine whether the data it is asking to access is related to the purpose of the app
+d: cisa_spy | A pop-up appears? Don't tap any button inside it. Close it with the X at the top. | click on the "X" icon in the titlebar instead of a "close" link within the window
+d: cisa_app | Install updates when they come out. Delete apps you don't use. | installing app updates as they are released
+d: cisa_rec | Think you have malware? First, turn off Wi-Fi and disconnect from the internet. | disconnect your computer from the internet
+d: cisa_rec | Next, run a full scan with antivirus software you already trust. | perform a manual scan of your entire system
+d: cisa_mal | Then change your passwords and check your bank accounts. Use a different, clean device. | Look for any unauthorized use of, or unusual activity on, your accounts
+a: Did I go looking for this, or did it come looking for me?
+a: Who made it, and can I find them without using the link they gave me?
+a: Why does it need my contacts, camera, location or messages?
+f: cisa_mal | Free software can hide malware. You think you're getting one thing, and it does something else. | It is not uncommon that free software contains a Trojan horse
+f: oag_pc | Some spyware records everything you type, including passwords and bank details. | record everything you key in
+f: cisa_app | Bad apps sometimes get into real app stores too. | malicious apps have been known to slip through the security of even reputable app stores
+f: cisa_rec | If a scan can't fix it, you may need to reset the computer. That usually erases your files, so keep a backup. | typically erases all of your files
+w: oag_pc | A sudden flood of ads, or being sent to websites you didn't choose. | a sudden flurry of ads, being taken to websites you don't want to go to
+w: cisa_spy | A new toolbar, a new home page, or a computer that's suddenly very slow. | your browser's home page suddenly changed
+w: A pop-up says you have a virus and gives you a number to call.
+w: Someone on the phone wants you to install an app so they can "see your screen".
+r: aarp ftc ic3

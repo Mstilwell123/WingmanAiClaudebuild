@@ -17,7 +17,7 @@ w: They want gift cards, a wire or crypto today.
 w: A small "good faith" payment on an old debt. In some states it can restart the clock for a lawsuit.
 w: They call your family or your work to shame you.
 v: How long someone can sue over a debt is set by your state. It is often three to six years.
-r: legal ftc local
+r: cfpb ftc
 @cat-62
 i: Don't ignore court papers. If you don't answer by the date on them, you can lose automatically.
 s: To the court clerk: How do I file an answer, what does it cost, and is there a fee waiver?
@@ -37,7 +37,7 @@ w: You're asked to sign a "consent judgment". That means you lose the case. Get 
 w: Thinking a payment plan by phone stops the case. It doesn't. You still have to answer.
 w: Money has already been taken. You may be able to claim it back, but the time is short. Call legal aid today.
 v: You may have only a few weeks to answer. The time, forms and fees depend on your court.
-r: legal local
+r: legal cfpb local
 @cat-63
 i: Small claims court is made for people without a lawyer. Your proof matters more than your speech.
 s: You owe me $[amount] for [reason]. If I'm not paid by [date], I will file in small claims court.
@@ -55,7 +55,7 @@ w: Winning is not the same as being paid. Think about whether they have a job, a
 w: You are the one being sued and don't show up. You will most likely lose.
 w: Suing the wrong name. Check the business name with your state first.
 v: Limits, fees, time limits, and whether lawyers are allowed depend on your state.
-r: legal local
+r: local
 @cat-64
 i: These loans are built to be paid back all at once, and that's how people get stuck. Try other choices first.
 s: I'm taking back my permission for you to take money from my account.
@@ -73,7 +73,7 @@ w: A title loan uses your car. Miss a payment and you could lose it.
 w: They want your bank login, or a fee before you get the loan.
 f: cf1631b | You can't be arrested for not paying back a payday loan. But don't ignore a court order. | No, you cannot be arrested for defaulting on a payday loan.
 v: Some states ban these loans or limit the cost.
-r: local legal
+r: cfpb local
 @cat-65
 i: Help with federal student loans is free. Never pay a company to change your plan or promise forgiveness.
 s: I don't pay for student loan help. I'll call my loan servicer myself.
@@ -91,7 +91,7 @@ w: "Immediate forgiveness", or "act today, before the law changes".
 w: They tell you to stop paying or talking to your servicer.
 w: Turning federal loans into a private loan. You lose the federal protections.
 v: Repayment and forgiveness rules have been changing. Check studentaid.gov for today's rules before you decide.
-r: ftc legal
+r: cfpb ftc
 @cat-66
 i: Only cosign if you can pay the whole loan yourself. That's what you are promising.
 s: I care about you, but I don't cosign loans. Can we find another way to help?
@@ -108,7 +108,7 @@ f: cf813 | Missed payments can show up on your credit report too. | Any missed p
 w: "It's only a signature." or "You'll never have to pay."
 w: You're pushed to decide at the dealer's desk.
 w: Your name is on the loan, but not on the car's title or the lease.
-r: legal local
+r: cfpb local
 @cat-67
 i: Ask for time to read it. A fair employer will let you take a contract home.
 s: Thank you. I'd like two days to read this before I sign.
@@ -125,7 +125,7 @@ w: "Everyone signs it, don't worry." Ask them to put that answer in an email.
 w: You must pay for training, gear or a background check before you start. Fake jobs often do this.
 w: They send you a check to deposit and ask you to send part of it on. That's a scam.
 v: Non-compete, final pay and repayment rules depend on your state.
-r: legal local
+r: local
 @cat-68
 i: Don't sign a severance paper on the spot. If pay is missing, write down your hours now and act soon.
 s: I'd like to read this at home and get advice. What is the deadline to answer?
@@ -145,7 +145,7 @@ w: "This offer ends today."
 w: You're paid as a contractor but told when, where and how to work. You may really be an employee.
 w: You're told to work before clocking in or after clocking out.
 v: Last paycheck, vacation pay and unemployment rules depend on your state.
-r: legal local
+r: local
 @cat-69
 i: Read the date on the letter first. You usually have 60 days to appeal, and faster action can keep money coming.
 s: I got a letter dated [date]. I want to appeal. Please tell me the form and the last day.
@@ -163,7 +163,7 @@ f: ss506 | Ask for a waiver within 30 days of the notice, and they won't start t
 w: Someone calls and says your Social Security number is suspended. Hang up. It's a scam.
 w: Working while on benefits and not reporting it. It can cause a big overpayment.
 w: You missed the 60 days. Appeal anyway, and explain the good reason you were late.
-r: legal eldercare local
+r: eldercare local
 @cat-70
 i: You can appeal a cut or a denial. If you act before the date on the notice, your benefits may continue while you wait.
 s: I want a fair hearing. Please keep my benefits going until there's a decision.
@@ -182,7 +182,7 @@ w: If you lose, you may have to pay back benefits you got while you waited. Ask 
 w: You missed a renewal letter. Call and ask how to fix it. You may not need to start over.
 w: A text says your EBT card is locked. Don't tap it. Call the number on the back of the card.
 v: Medicaid, cash help and unemployment each have their own deadline, and some are very short. Go by the date on your notice.
-r: legal local
+r: local legal
 @cat-71
 i: Stay calm and polite. You can say you want to stay silent and want a lawyer. Never miss a court date.
 s: I want to stay silent. I want a lawyer. Am I free to go?

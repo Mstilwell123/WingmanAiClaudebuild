@@ -6,7 +6,10 @@ import { GuideList, Page, RouteCard, Sourced } from '../ui'
 import { guides, GUIDES_CHECKED } from '../data/guides'
 import { scamTopics } from '../data/scams'
 import { feelChecks, goodVisit } from '../data/feelings'
-import { Oregon } from './Oregon'
+import { StateLine, StateSection } from './State'
+import { changeOrder } from '../data/changeorder'
+import { replacedByState, stateRules } from '../data/states'
+import { useStateCode } from '../lib/state'
 import { Feelings } from './Feelings'
 import { listenKind } from '../data/listen'
 import { ListenCard, MicLink, People } from './Listen'
@@ -58,10 +61,14 @@ export function CategoryPage({ c }: { c: Category }) {
   const ids = routesFor(c)
   const scam = scamTopics[c.id]
   const g = guides[c.id]
+  const code = useStateCode()
+  const gone = code && stateRules[code]?.[c.id] ? replacedByState[c.id] ?? [] : []
+  const keep = (x: { text: string }) => !gone.includes(x.text)
   const paid = <Link className="btn second" to="/emergency/paid">I already sent money or shared details</Link>
   return (
     <Page title={c.name} back={{ to: '/', label: 'All topics' }} line={GENERAL_LINE}>
       <ListenCard title={c.name} kind={listenKind(c)} lines={!g || listenKind(c) === 'note' ? [] : listenKind(c) === 'tell' ? [g.say] : g.ask.map((x) => x.text)} />
+      <StateLine topic={c.id} />
       {scam ? <>
         <p>{scam.intro}</p>
         {paid}
@@ -75,10 +82,14 @@ export function CategoryPage({ c }: { c: Category }) {
         {feelChecks[c.id] && <Feelings checks={feelChecks[c.id]!} />}
         <h2>What to do</h2><GuideList items={g.do} />
         <h2>Questions to ask</h2><GuideList items={g.ask} />
-        {g.facts.length > 0 && <><h2>Good to know</h2><GuideList items={g.facts} /></>}
-        {c.id === 'cat-37' && <Oregon />}
-        <h2>Watch for these</h2><GuideList items={g.watch} />
-        {g.varies && <><h2>Rules vary by state</h2><p>{g.varies}</p></>}
+        {c.id === 'cat-37' && <section aria-label="Change orders"><h2>If they find extra work: get a change order</h2>
+          <p>{changeOrder.intro}</p>
+          <div className="card"><h3>It should show</h3><ul className="list">{changeOrder.must.map((x) => <li key={x}>{x}</li>)}</ul><p style={{ margin: 0 }}>{changeOrder.example}</p></div>
+          <p className="say">"{changeOrder.say}"</p>
+          <p>{changeOrder.contract}</p></section>}
+        {g.facts.length > 0 && <><h2>Good to know</h2><GuideList items={g.facts.filter(keep)} /></>}
+        <StateSection topic={c.id} varies={g.varies} />
+        <h2>Watch for these</h2><GuideList items={g.watch.filter(keep)} />
         <p className="source">Lines with a source link were matched to that page on {GUIDES_CHECKED}. Other lines are general tips that an expert has not reviewed yet.</p>
       </>}
       <h2>Talk to a person</h2>{ids.map((id) => <RouteCard key={id} id={id} />)}

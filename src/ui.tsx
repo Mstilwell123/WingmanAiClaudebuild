@@ -13,7 +13,7 @@ export function Page({ title, children, back, line }: { title: string; children:
       {back && <Link className="back" to={back.to}>‹ {back.label}</Link>}
       <h1 tabIndex={-1}>{title}</h1>
       {children}
-      {line && <p className="line">{line}</p>}
+      {line && <><p className="line">{line}</p><p>Laws and facts can change. <Link to="/terms">Terms and disclaimer</Link></p></>}
     </main>
   )
 }

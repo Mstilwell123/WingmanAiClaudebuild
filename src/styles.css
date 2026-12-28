@@ -8,6 +8,7 @@ h1:focus,h1:focus-visible{outline:none}
 header{background:var(--card);color:var(--header);border-bottom:1px solid var(--lines);height:64px;position:sticky;top:0;z-index:5}
 header>div{max-width:1080px;margin:0 auto;height:100%;padding:0 16px;display:flex;align-items:center;gap:12px;justify-content:space-between}
 header .topic{font-size:24px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .topic{min-width:0}header .tools{display:flex;gap:14px;flex:none;white-space:nowrap}.card.state{margin-top:16px}.card.state p:first-child{margin-top:0}
 header a{color:var(--header);min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
 .preview{margin:0;max-width:none;padding:6px 16px;text-align:center;font-size:.875rem;border-bottom:1px solid var(--lines);background:var(--soft)}
 main{max-width:1080px;margin:0 auto;padding:16px 16px 120px}
@@ -37,7 +38,7 @@ a.card h2,a.card h3{margin:0 0 8px;font-size:1.25rem;text-decoration:underline;t
 .line{border-top:1px solid var(--lines);padding-top:16px;margin-top:28px}
 .say{font-size:1.25rem;font-weight:700;margin:0 0 8px}
 label,legend{display:block;font-weight:600;margin:12px 0 4px}
-input,textarea{width:100%;min-height:48px;padding:10px 12px;font:inherit;color:var(--text);background:var(--card);border:2px solid var(--header);border-radius:10px}
+input,textarea,select{width:100%;min-height:48px;padding:10px 12px;font:inherit;color:var(--text);background:var(--card);border:2px solid var(--header);border-radius:10px}
 textarea{min-height:110px;resize:vertical}
 fieldset{border:0;padding:0;margin:0}
 .saved{font-size:.875rem;margin:4px 0 0;min-height:1.4em}

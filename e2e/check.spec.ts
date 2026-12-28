@@ -45,7 +45,7 @@ test('helper gets steps, a recap and a topic; nothing is saved or sent', async (
   await page.getByRole('link', { name: 'Open Medicare Phone Scams' }).click()
   await expect(page.getByRole('heading', { name: 'Signs it is a scam' })).toBeVisible()
   expect(sent).toEqual([])
-  expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0)
+  expect(await page.evaluate(() => [...Object.keys(localStorage), ...Object.keys(sessionStorage)])).toEqual(['wingman-state'])
 })
 test('card numbers are cleared; unknown topics do not guess', async ({ page }) => {
   await toWhat(page); await say(page, 'my card is 4111 1111 1111 1111')

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Downloads every page in content/sources.txt and confirms that each quote in
-content/topics and content/accident.txt and content/oregon.txt is still on its page. Run it before each release, then update
+content/topics and content/accident.txt and content/states.txt is still on its page. Run it before each release, then update
 GUIDES_CHECKED in src/data/guides.ts. Needs curl and pdftotext.
 
   python3 scripts/check_quotes.py
@@ -19,7 +19,9 @@ def text(url):
             r = subprocess.run(['curl', '-sSLf', '-m', '60', '-A', 'Mozilla/5.0 (compatible; content-check)', '-o', f, url], capture_output=True, text=True)
             if r.returncode == 0: break
         else: return None
-        if url.endswith('.pdf'): return norm(subprocess.run(['pdftotext', '-layout', f, '-'], capture_output=True, text=True).stdout)
+        if url.endswith('.pdf'):
+            t = subprocess.run(['pdftotext', '-layout', f, '-'], capture_output=True, text=True).stdout
+            return norm(t) + ' ' + norm(re.sub(r'(?<=[a-z])-\n\s*(?=[a-z])', '', t))  # also with words split across lines joined
         s = open(f, errors='ignore').read()
     s = re.sub(r'<(script|style|noscript)\b.*?</\1>', ' ', s, flags=re.S)
     return norm(html.unescape(re.sub(r'<[^>]+>', ' ', s)))
@@ -31,7 +33,7 @@ for f in sorted(glob.glob('content/topics/*.txt')):
         if l[0] == '@': topic = l[1:].strip()
         p = l.rstrip('\n').split(' | ')
         if len(p) == 3: items.append((topic, p[0][3:].strip(), p[1], p[2]))
-for f in ('accident', 'oregon'):
+for f in ('accident', 'states'):
     for l in open(f'content/{f}.txt'):
         url, claim, q = l.rstrip('\n').split(' | ')
         src[url] = url

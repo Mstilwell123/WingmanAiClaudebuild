@@ -1,3 +1,4 @@
+import { StateLine } from './State'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { avoidThis, claimGroup, claimSteps, detailGroups, fieldLabels, homeChecks, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../data/accident'
 import { ACCIDENT_LINE } from '../data/copy'
@@ -59,6 +60,7 @@ function Start() {
       <h2>What this helps with</h2>
       <ul className="list"><li>Scene video and safety first</li><li>Insurance, driver and witness data</li><li>Conversation and what to say</li><li>After you get home</li></ul>
       <p>Everything stays on this device until you choose to share it. It works without a signal after your first visit.</p>
+      <StateLine topic="cat-85" />
     </Page>
   )
 }

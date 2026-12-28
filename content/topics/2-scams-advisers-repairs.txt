@@ -226,6 +226,8 @@ d: Take photos before, during and after.
 a: cf1517 | Who gets the permits? | Who will obtain necessary permits or licenses
 a: What is the start date, the finish date, and what happens if you're late?
 a: Who will be in my home, and are they your employees?
+a: Is this time and materials, or a fixed contract price?
+a: What is your hourly rate for extra work, and is it in the contract?
 a: What does your warranty cover, and for how long?
 f: wexli | An unpaid contractor, worker or supplier may be able to put a claim, called a lien, on your home. | extends to contractors , subcontractors , laborers, material suppliers
 f: cf1517 | Don't pay anything up front without a signed contract, and don't pay in cash. | Make any upfront payments without a signed contract

@@ -8,14 +8,20 @@ import { Emergency } from './pages/Emergency'
 import { Medical } from './pages/Medical'
 import { ListenPage, ListenStrip } from './pages/Listen'
 import { Accident } from './pages/Accident'
+import { Terms } from './pages/Terms'
+import { FirstState, Settings } from './pages/State'
+import { states } from './data/states'
+import { useAsked, useStateCode } from './lib/state'
 
-function resolve(path: string): { topic: string; page: ReactNode; bar: 'scam' | 'accident' | 'none' } {
+function resolve(path: string, asked: boolean): { topic: string; page: ReactNode; bar: 'scam' | 'accident' | 'none' } {
   const [a, b, c] = path.split('/').filter(Boolean)
-  if (!a) return { topic: 'WingmanAI', page: <Home />, bar: 'scam' }
+  if (!a) return { topic: 'WingmanAI', page: asked ? <Home /> : <FirstState />, bar: 'scam' }
   if (a === 'emergency') return { topic: 'Scam Help', page: <Emergency branch={b} />, bar: 'none' }
   if (a === 'check') return { topic: 'Quick Check', page: <Check />, bar: 'scam' }
   if (a === 'medical') return { topic: 'Medical', page: <Medical slug={b} />, bar: 'scam' }
   if (a === 'accident') return { topic: 'Car Accident', page: <Accident id={b} part={c} />, bar: b === 'unsafe' ? 'none' : 'accident' }
+  if (a === 'settings') return { topic: 'Settings', page: <Settings />, bar: 'scam' }
+  if (a === 'terms') return { topic: 'Terms', page: <Terms />, bar: 'scam' }
   if (a === 'listen') return { topic: 'Listen', page: <ListenPage who={b} />, bar: 'scam' }
   const cat = a === 'category' && b ? categoryById(b) : undefined
   if (cat) return { topic: cat.name, page: <CategoryPage c={cat} />, bar: 'scam' }
@@ -37,11 +43,12 @@ class Guard extends Component<{ children: ReactNode }, { failed: boolean }> {
 
 export function App() {
   const path = usePath()
-  const { topic, page, bar } = resolve(path)
+  const asked = useAsked(), code = useStateCode()
+  const { topic, page, bar } = resolve(path, asked)
   usePageChange(path)
   return (
     <>
-      <header><div><span className="topic">{topic}</span>{path !== '/' && <Link to="/">Home</Link>}</div></header>
+      <header><div><span className="topic">{topic}</span><div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{path !== '/' && <Link to="/">Home</Link>}</div></div></header>
       <ListenStrip />
       <p className="preview">Preview for testing. Content is awaiting legal review.</p>
       <Guard key={path}>{page}</Guard>

@@ -3,9 +3,12 @@ import { MEDICAL_LINE } from '../data/copy'
 import { Link } from '../lib/router'
 import { CallButton, Page, RouteCard, Sourced } from '../ui'
 import { ListenCard } from './Listen'
-import { StateLine } from './State'
+import { StateLine, StateSection } from './State'
+import { stateRules } from '../data/states'
+import { useStateCode } from '../lib/state'
 
 export function Medical({ slug }: { slug?: string }) {
+  const code = useStateCode()
   if (slug === 'emergency') return (
     <Page title="Is this an emergency?" back={{ to: '/medical', label: 'Medical' }} line={MEDICAL_LINE}>
       <section className="card"><h2>A medical emergency</h2><p>If you think it might be one, treat it as one. You do not need to be sure.</p><CallButton tel="911" className="btn big">Call 911</CallButton></section>
@@ -24,11 +27,12 @@ export function Medical({ slug }: { slug?: string }) {
     <Page title={t.title} back={{ to: '/medical', label: 'Medical' }} line={MEDICAL_LINE}>
       <Link className="btn second" to="/medical/emergency">Is this an emergency?</Link>
       <ListenCard title={t.title} lines={t.ask.map((x) => x.text)} />
-      <StateLine topic="cat-01" />
+      <StateLine topic={t.slug} />
       <p style={{ marginTop: 12 }}>{t.intro}</p>
-      {t.variesByState && <p><strong>Rules vary by state.</strong> Ask what applies where you live.</p>}
+      {t.variesByState && !(code && stateRules[code]?.[t.slug]) && <p><strong>Rules vary by state.</strong> Ask what applies where you live.</p>}
       <h2>Questions to ask</h2><Sourced items={t.ask} />
       <h2>What to have ready</h2><Sourced items={t.bring} />
+      <StateSection topic={t.slug} />
       <h2>Watch for these</h2><Sourced items={t.flags} />
       <h2>Talk to a person</h2>{t.routes.map((r) => <RouteCard key={r} id={r} />)}
     </Page>

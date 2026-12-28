@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { categoryById } from '../data/categories'
+import { topics } from '../data/medical'
 import { stateRules, states } from '../data/states'
 import { go, Link } from '../lib/router'
 import { setState, useStateCode } from '../lib/state'
@@ -43,7 +44,7 @@ export function Settings() {
       <StatePicker label="Change your state" button="Save" onDone={() => go('/')} />
       <h2>Where we have state rules</h2>
       <ul className="list">{[...new Set(Object.values(stateRules).flatMap(Object.keys))].map((t) => (
-        <li key={t}>{categoryById(t)?.name}: {Object.keys(stateRules).filter((k) => stateRules[k]![t]).map((k) => states[k]).sort().join(' and ')}</li>))}</ul>
+        <li key={t}>{categoryById(t)?.name ?? topics.find((x) => x.slug === t)?.title}: {Object.keys(stateRules).filter((k) => stateRules[k]![t]).map((k) => states[k]).sort().join(' and ')}</li>))}</ul>
       <p>Every other topic is general information for now, and says so at the top.</p>
       <h2>Terms</h2><Link className="btn second" to="/terms">Terms and disclaimer</Link>
     </Page>

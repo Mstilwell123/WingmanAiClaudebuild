@@ -397,4 +397,26 @@ test.describe('choosing a state', () => {
     await expect(due.locator('strong')).toContainText(String(day))
     await scan(page)
   })
+  test('medical pages follow the state and switch with it', async ({ page }) => {
+    await page.goto('/medical/doctor-visit')
+    await page.getByLabel('What state is this happening in?').selectOption('California')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText('They must give you copies within 15 days.')).toBeVisible()
+    for (const [u, ca] of [['/medical/health-insurance', '2. Ask for an Independent Medical Review'], ['/medical/senior-care', '3. Ask about restraints'], ['/category/cat-03', '2. Apply even if it is late'], ['/category/cat-07', '3. Ask about restraints']] as const) {
+      await page.goto(u)
+      await expect(page.getByText('According to California law'), u).toBeVisible()
+      await expect(page.getByRole('heading', { name: ca }), u).toBeVisible()
+      await scan(page)
+    }
+    await page.getByRole('button', { name: 'Change state' }).click()
+    await page.getByLabel('What state is this happening in?').selectOption('Oregon')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    for (const [u, or] of [['/medical/doctor-visit', '2. Choose who speaks for you'], ['/medical/health-insurance', '2. Ask for an outside review'], ['/medical/senior-care', '3. Ask why'], ['/category/cat-03', '2. Ask if they checked you'], ['/category/cat-07', '3. Ask why']] as const) {
+      await page.goto(u)
+      await expect(page.getByRole('heading', { name: or }), u).toBeVisible()
+      await scan(page)
+    }
+    await page.goto('/settings')
+    await expect(page.getByText('Doctor visit: California and Oregon')).toBeVisible()
+  })
 })

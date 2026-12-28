@@ -1,3 +1,5 @@
+import { medicalRules } from './stateMedical'
+
 /** State rules, by state and then by topic. Every rule has its exact quote in content/states.txt.
  *  To add a state or a topic: add it here, add its quotes there, and run scripts/check_quotes.py. */
 export const states: Record<string, string> = {
@@ -23,6 +25,7 @@ const CSLB = 'https://www.cslb.ca.gov/'
 
 export const stateRules: Record<string, Record<string, StateRules>> = {
   OR: {
+    ...medicalRules.OR,
     'cat-85': {
       title: 'what the law asks you to do',
       intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',
@@ -79,6 +82,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
     },
   },
   CA: {
+    ...medicalRules.CA,
     'cat-85': {
       title: 'what the law asks you to do',
       intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',

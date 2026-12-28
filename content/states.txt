@@ -76,3 +76,65 @@ https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations | CA property d
 https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations | CA government | submit a claim to the government agency by a much earlier deadline
 https://selfhelp.courts.ca.gov/civil-lawsuit/before-sue | CA small claims | Cases for $12,500 or less can be filed in small claims court
 https://www.oregonlegislature.gov/bills_laws/ors/ors742.html | OR injury protection required | covers any private passenger motor vehicle shall provide personal injury protection benefits
+https://www.law.cornell.edu/cfr/text/45/164.524 | OR records in 30 days (federal) | must act on a request for access no later than 30 days after receipt of the request
+https://www.oregonlegislature.gov/bills_laws/ors/ors127.html | OR directive signing | Witnessed and signed by at least two adults
+https://www.oregonlegislature.gov/bills_laws/ors/ors127.html | OR directive notary | Notarized by a notary public
+https://www.oregonlegislature.gov/bills_laws/ors/ors127.html | OR directive in a care facility | one of the witnesses must be an individual who is designated by the facility
+https://www.oregonlegislature.gov/bills_laws/ors/ors012.html | OR malpractice, two years | shall be commenced within two years from the date when the injury is first discovered
+https://www.oregonlegislature.gov/bills_laws/ors/ors012.html | OR malpractice, five years | shall be commenced within five years from the date of the treatment, omission or operation
+https://www.oregon.gov/omb/Pages/index.aspx | OR medical board phone | Phone: 971-673-2700
+https://www.oregonlegislature.gov/bills_laws/ors/ors442.html | OR hospital bill, full help | not more than 200 percent of the federal poverty guidelines, by 100 percent
+https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf | OR hospital bill, some help | If your income is up to 400% of the federal poverty level (FPL), you qualify for some financial assistance.
+https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf | OR hospital must check | All hospitals must prescreen certain patients
+https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf | OR who is checked | Owe the hospital $500 or more on your bill after insurance.
+https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf | OR insured people too | whether or not they have insurance
+https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf | OR appeal a denial | Starting on January 1, 2025, you may appeal decisions on financial assistance applications.
+https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html | OR surprise bills | may not bill an enrollee in the health benefit plan or health care service contract for emergency services or other inpatient or outpatient services provided at an in-network health care facility
+https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html | OR surprise bills, chosen provider | provided to enrollees who choose to receive services from an out-of-network provider
+https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html | OR outside review is free | may not establish or charge a fee payable by enrollees for conducting external
+https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx | OR insurer answers | Your insurance company must make a decision within 30 days.
+https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx | OR insurer acknowledges | must acknowledge nonemergency complaints and appeals within seven days
+https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx | OR outside review deadline | You have 180 calendar days after receiving your final adverse benefit determination letter
+https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx | OR standard review | A standard review will be completed within 30 calendar days.
+https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx | OR fast review | An expedited review will be completed within 3 calendar days.
+https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx | OR doctor letter for fast review | A letter from your provider that states the ordinary time period for an external review would jeopardize your life or health
+https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx | OR insurance help phone | 888-877-4894
+https://www.oregon.gov/odhs/rules-policy/apdrules/411-088.pdf | OR nursing home notice | minimum of 30 days prior written notice unless otherwise provided
+https://www.oregon.gov/odhs/rules-policy/apdrules/411-088.pdf | OR emergency move | must give as much prior written notice as the emergency permits
+https://www.oregon.gov/odhs/rules-policy/apdrules/411-088.pdf | OR hearing does not delay | hearing does not delay the involuntary transfer
+https://www.oregon.gov/odhs/licensing/community-based-care/consumersummarystatements/cascade-valley-alf.pdf | OR ombudsman phone | 800-522-2602
+https://www.oregonlegislature.gov/bills_laws/ors/ors441.html | OR reasons to move someone | Transferred or discharged only for medical reasons, or for the welfare of the resident or of other residents of the facility, or for nonpayment
+https://www.oregonlegislature.gov/bills_laws/ors/ors441.html | OR speak up safely | without fear of restraint, interference, coercion, discrimination or reprisal
+https://www.oregonlegislature.gov/bills_laws/ors/ors441.html | OR restraints | no chemical or physical restraints will be used except on order of a physician
+https://www.oregonlegislature.gov/bills_laws/ors/ors441.html | OR extra charges | any additional charges not covered by the daily rates or by Medicare or Medicaid
+https://www.mbc.ca.gov/Resources/Medical-Resources/Access-Records.aspx | CA see records | within five working days after receipt of the written request
+https://www.mbc.ca.gov/Resources/Medical-Resources/Access-Records.aspx | CA copies | Physicians must provide patients with copies within 15 days of receipt of the request.
+https://www.mbc.ca.gov/Resources/Medical-Resources/Access-Records.aspx | CA copy fee | not to exceed 25 cents per page
+https://www.mbc.ca.gov/Resources/Medical-Resources/Access-Records.aspx | CA bring someone | may be accompanied by one other person of their choosing
+https://www.mbc.ca.gov/Resources/Medical-Resources/Access-Records.aspx | CA free copy for benefits | regarding eligibility for a public benefit program
+https://www.mbc.ca.gov/Resources/Medical-Resources/Access-Records.aspx | CA medical board phone | (800) 633-2322
+https://oag.ca.gov/consumers/general/adv_hc_dir | CA directive, no set form | there is no required form to document your wishes
+https://oag.ca.gov/consumers/general/adv_hc_dir | CA directive, name someone | You can name a spouse, relative or other trusted person.
+https://selfhelp.courts.ca.gov/civil-lawsuit/before-sue | CA suing a provider | special rules you need to follow if you are suing a healthcare provider
+https://hcai.ca.gov/affordability/hospital-fair-billing-program/hospital-bill-complaint-program/ | CA who can get hospital help | Your family income is not more than 400 percent of the federal poverty level.
+https://hcai.ca.gov/affordability/hospital-fair-billing-program/hospital-bill-complaint-program/ | CA uninsured or high costs | You are uninsured (self-pay) OR have high medical costs
+https://hcai.ca.gov/affordability/hospital-fair-billing-program/hospital-bill-complaint-program/ | CA complain about a denial | If you believe you were wrongly denied financial assistance, you may file a complaint
+https://hcai.ca.gov/affordability/hospital-fair-billing-program/hospital-bill-complaint-program/frequently-asked-questions/ | CA apply any time | applications for discount payments and charity care can be submitted at any time
+https://hcai.ca.gov/affordability/hospital-fair-billing-program/hospital-bill-complaint-program/frequently-asked-questions/ | CA refund | the hospital must refund you within 30 calendar days from such determination
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/NoSupriseBills.cfm | CA surprise bills | Consumers can only be billed for their in-network cost-sharing
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/NoSupriseBills.cfm | CA surprise bills, consent | you have to give your permission in writing by signing a form provided by the out-of-network provider at least 24 hours before you receive care
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/NoSupriseBills.cfm | CA plans not covered | It does not apply to Medi-Cal plans, Medicare plans or self-insured plans.
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/NoSupriseBills.cfm | CA help line for plan type | If you do not know what kind of plan you have, you can call the Department of Insurance Help Center at 1-800-927-4357.
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/01-imr/index.cfm | CA when to ask for review | has not provided a ruling within 30 days of filing the appeal/grievance, then you can file an IMR request
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/01-imr/index.cfm | CA review deadline | must be made within 6 months of the insurance company upholding its decision
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/01-imr/index.cfm | CA review time | The IMR organization is required to complete its review in writing within 30 days.
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/01-imr/index.cfm | CA review is binding | the recommendation is binding on the insurance company
+https://www.insurance.ca.gov/01-consumers/110-health/60-resources/01-imr/index.cfm | CA what review covers | the IMR process cannot be used for an insurance company decision that is based on a coverage issue
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/ | CA ombudsman phone | 1-800-231-4024
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/ | CA ombudsman hours | available 24 hours a day, 7 days a week
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/ | CA ombudsman free | All Ombudsman services are provided for free and all complaints are confidential.
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA moving someone out | Residents can only be transferred or discharged under specific conditions
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA notice and safe plan | The facility must provide notice and ensure safe transfer or discharge plans.
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA restraints | necessary to treat a resident's medical symptoms and with proper consent
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA money | it must keep them in a separate account and provide an accurate accounting
+https://aging.ca.gov/Programs_and_Services/Long-Term_Care_Ombudsman/Residents_Rights/ | CA visitors | Residents can have visitors they choose at a time they choose

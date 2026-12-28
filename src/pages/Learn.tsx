@@ -1,6 +1,7 @@
 import { GENERAL_LINE } from '../data/copy'
 import { practice, stats, tricks } from '../data/learn'
 import { Link } from '../lib/router'
+import { Drills } from './Practice'
 import { Page } from '../ui'
 
 /** The scam lesson: the numbers, how the trick works, then practice. */
@@ -14,8 +15,7 @@ export const Learn = () => (
     <h2>The four moves in almost every scam</h2>
     {tricks.map((t, n) => <section className="card" key={t.name}><h3>{n + 1}. {t.name}</h3><p>{t.text}</p></section>)}
     <h2>Practice: what would you do?</h2>
-    <p>Decide first. Then tap to check.</p>
-    {practice.map((p) => <details className="card" key={p.q}><summary>{p.q}</summary><p>{p.a}</p></details>)}
+    <Drills items={practice} />
     <h2>Keep learning</h2>
     <div className="stack">
       <Link className="btn second" to="/category/cat-87">Free downloads and malware</Link>

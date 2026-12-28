@@ -12,6 +12,8 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { helpFor, nationalHelp, stateHelp } from '../src/data/help'
 import { partnerLink, partnersFor } from '../src/data/partners'
+import { drills } from '../src/data/practice'
+import { people } from '../src/data/listen'
 import { stats } from '../src/data/learn'
 import { Help } from '../src/pages/Help'
 import { build } from '../scripts/content.mjs'
@@ -103,6 +105,20 @@ describe('content rules', () => {
   it('CG-A8 / CA-6: the app has no upload and no AI', () => {
     expect(code).not.toMatch(/XMLHttpRequest|sendBeacon|WebSocket|\bexa\b|openai|anthropic/i)
     expect(src().filter((f) => f !== 'src/sw.template.js').map((f) => readFileSync(f, 'utf8')).join('')).not.toMatch(/\bfetch\(/)
+  })
+})
+describe('practice', () => {
+  it('two situations each, on real topics, short, and never "call a lawyer"', () => {
+    expect(Object.keys(drills).length).toBeGreaterThan(45)
+    for (const [k, d] of Object.entries(drills)) {
+      expect(categoryById(k) ?? topics.find((t) => t.slug === k), k).toBeTruthy()
+      expect(d, k).toHaveLength(2)
+      for (const x of d) { expect(x.a.length, x.q).toBeLessThan(230); expect(x.a, x.q).not.toMatch(/legal aid|(call|see|hire|get) (a|your) (lawyer|attorney)/i) }
+    }
+    for (const c of categories.filter((c) => /Scams$/.test(c.cluster))) expect(drills[c.id], c.name).toBeTruthy()
+    for (const p of people) if (p.to.startsWith('/category/')) expect(drills[p.to.slice(10)], p.name).toBeTruthy()
+    const all = Object.values(drills).flat().map((x) => x.q)
+    expect(new Set(all).size).toBe(all.length)
   })
 })
 describe('links', () => {

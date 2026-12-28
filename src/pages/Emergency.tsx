@@ -3,6 +3,7 @@ import { EXIT_LINE, GENERAL_LINE } from '../data/copy'
 import { aarpIsOpen, routes } from '../data/routes'
 import { Link } from '../lib/router'
 import { CallButton, Page, RouteCard } from '../ui'
+import { stats } from '../data/learn'
 import { Learn } from './Learn'
 import { ContactButton } from './Contact'
 
@@ -46,6 +47,8 @@ export function Emergency({ branch }: { branch?: string }) {
   const open = aarpIsOpen(new Date())
   return (
     <Page title="Stop. Don't send anything more.">
+      <section className="nums" aria-label="Scam numbers"><h2>People 60 and older, 2025</h2>
+        <ul>{stats.map((s) => <li key={s.big}><strong>{s.big}</strong> {s.short}</li>)}</ul></section>
       <p style={{ marginBottom: 4 }}>Say this, then hang up:</p>
       <p className="say">"{EXIT_LINE}"</p>
       <div className="stack">
@@ -55,6 +58,7 @@ export function Emergency({ branch }: { branch?: string }) {
         <ContactButton />
       </div>
       <Link className="btn second big" to="/emergency/learn">Learn how scams work</Link>
+      <p className="source">You're not alone. The numbers above are from the <a href={stats[0]!.url} target="_blank" rel="noreferrer">{stats[0]!.name}</a>.</p>
       <h2>What else is happening?</h2>
       <div className="stack">
         <Link className="btn second" to="/emergency/danger">Someone is in danger</Link>

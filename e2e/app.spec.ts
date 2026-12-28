@@ -491,6 +491,12 @@ test.describe('choosing a state', () => {
 })
 test('scam help teaches: lesson, practice, malware topic, and no legal aid', async ({ page }) => {
   await page.goto('/emergency')
+  // The numbers come right under the headline, before anything else.
+  const nums = page.getByRole('region', { name: 'Scam numbers' })
+  await expect(nums).toContainText('$7.7 billion')
+  await expect(nums).toBeInViewport({ ratio: 1 })
+  expect(await page.locator('h1').evaluate((h) => h.nextElementSibling?.getAttribute('aria-label'))).toBe('Scam numbers')
+  await scan(page)
   await page.getByRole('link', { name: 'Learn how scams work' }).click()
   await H(page, 'Learn how scams work')
   await expect(page.locator('.stat').first()).toBeVisible()
@@ -506,5 +512,16 @@ test('scam help teaches: lesson, practice, malware topic, and no legal aid', asy
     await page.goto('/emergency' + p)
     await expect(page.locator('h1')).toBeVisible()
     await expect(page.getByText(/legal aid|lawyer in/i)).toHaveCount(0)
+  }
+})
+test('practice: decide first, then tap to see the answer', async ({ page }) => {
+  for (const [path, q, a] of [['/category/cat-61', /debt you don't remember/, /Send me the details in writing/], ['/category/cat-19', /gift card in one hour/, /Hang up\. The IRS/], ['/medical/doctor-visit', /talks fast/, /say it back to you/]] as const) {
+    await page.goto(path)
+    const d = page.getByRole('region', { name: 'Practice' }).locator('details').filter({ hasText: q })
+    await expect(d.getByText(a)).toBeHidden()
+    await d.locator('summary').focus()
+    await page.keyboard.press('Enter')
+    await expect(d.getByText(a)).toBeVisible()
+    await scan(page)
   }
 })

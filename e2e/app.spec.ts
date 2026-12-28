@@ -81,6 +81,20 @@ test('search: crisis words show 988; a topic has words to say, sourced facts and
   await expect(page.getByRole('link', { name: /^Source: CFPB/ }).first()).toHaveAttribute('href', /^https:\/\//)
   await expect(page.getByRole('link', { name: 'See how to find legal aid: Find free legal aid' })).toBeVisible()
 })
+test('home: 20 people to talk to, and each one opens a page that is ready to listen', async ({ page }) => {
+  await page.goto('/')
+  const links = page.locator('.people a')
+  await expect(links).toHaveCount(20)
+  const hrefs = await links.evaluateAll((a) => a.map((x) => x.getAttribute('href')!))
+  expect(new Set(hrefs).size).toBe(20)
+  await scan(page)
+  for (const h of hrefs) {
+    await page.goto(h)
+    // After a crash, safety and 911 come before recording.
+    if (h === '/accident') { await expect(page.getByRole('button', { name: 'I was just in an accident' })).toBeVisible(); continue }
+    await expect(page.getByText(/^(Before I listen|Tap the button before they reach you)/).or(page.getByRole('button', { name: /listening/i })).or(page.getByRole('link', { name: /listen/i })).first(), h).toBeVisible()
+  }
+})
 test('accident: 911 before capture, and no walkaround when unsafe', async ({ page }) => {
   await page.goto('/accident')
   await page.getByRole('button', { name: 'I was just in an accident' }).click()

@@ -39,6 +39,18 @@ export const people: { name: string; to: string }[] = [
   { name: 'Landlord', to: '/category/cat-49' },
   { name: 'Car dealer', to: '/category/cat-57' },
   { name: 'Insurance adjuster', to: '/category/cat-48' },
+  { name: 'Mechanic', to: '/category/cat-55' },
+  { name: 'Employer', to: '/category/cat-67' },
+  { name: 'Dentist', to: '/category/cat-05' },
+  { name: 'Pharmacist', to: '/category/cat-02' },
+  { name: 'Nursing home', to: '/category/cat-07' },
+  { name: 'Vet', to: '/category/cat-79' },
+  { name: 'Real estate agent', to: '/category/cat-43' },
+  { name: 'Mortgage lender', to: '/category/cat-45' },
+  { name: 'Banker', to: '/category/cat-36' },
+  { name: 'Debt collector', to: '/category/cat-61' },
+  { name: 'Door-to-door seller', to: '/category/cat-39' },
+  { name: 'Funeral home', to: '/category/cat-17' },
 ]
 /** General tips. No outside source, and the page says so. */
 export const attorney: { intro: string; ask: string[]; watch: string[]; routes: RouteId[] } = {

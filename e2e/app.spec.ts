@@ -31,8 +31,8 @@ const tab = (p: Page, name: string) => p.getByRole('navigation', { name: 'Accide
 test('scam help is one tap from every page, and essentials fit the first screen', async ({ page }) => {
   for (const path of ['/', '/medical', '/medical/doctor-visit', '/accident', '/category/cat-13', '/nope']) {
     await page.goto(path)
-    const scam = page.getByRole('navigation', { name: 'Urgent help' }).getByRole('link', { name: 'Scam help' })
-    expect((await scam.boundingBox())!.width).toBeLessThan(120)
+    const scam = page.getByRole('navigation', { name: /^(Main|Urgent help)$/ }).getByRole('link', { name: 'Scam help' })
+    expect((await scam.boundingBox())!.width).toBeLessThan(140)
     await scam.click()
     await H(page, /Stop/)
   }
@@ -552,7 +552,7 @@ test('after stopping, the recording plays right there and has sound', async ({ p
   // Stopped on a page with no Listen card: a bar says where it went.
   await page.getByRole('button', { name: /They said yes/ }).click()
   await page.getByRole('link', { name: 'Home', exact: true }).click()
-  await page.getByRole('navigation', { name: 'Urgent help' }).getByRole('link', { name: 'Scam help' }).click()
+  await page.getByRole('navigation', { name: /^(Main|Urgent help)$/ }).getByRole('link', { name: 'Scam help' }).click()
   await page.getByRole('button', { name: 'Stop and save' }).click()
   await scan(page)
   await page.getByRole('link', { name: 'Play it back' }).click()

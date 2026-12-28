@@ -1,6 +1,7 @@
 import { Component, type ReactNode } from 'react'
 import { categoryById } from './data/categories'
 import { Link, usePageChange, usePath } from './lib/router'
+import { Icon } from './icons'
 import { CallButton, Page } from './ui'
 import { CategoryPage, Home } from './pages/Home'
 import { Check } from './pages/Check'
@@ -48,13 +49,20 @@ export function App() {
   usePageChange(path)
   return (
     <>
-      <header><div><span className="topic">{topic}</span><div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{path !== '/' && <Link to="/">Home</Link>}</div></div></header>
+      <header><div><span className="topic">{topic}</span><div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{bar !== 'scam' && <Link to="/">Home</Link>}</div></div></header>
       <ListenStrip />
       <p className="preview">Preview for testing. Content is awaiting legal review.</p>
       <Guard key={path}>{page}</Guard>
-      {bar !== 'none' && (
-        <nav className={bar === 'accident' ? 'bar' : 'bar float'} aria-label="Urgent help"><div>
-          {bar === 'accident' && <Link className="btn" to="/accident/unsafe">I feel unsafe</Link>}
+      {bar === 'scam' && (
+        <nav className="bar tabbar" aria-label="Main"><div>
+          <Link to="/" aria-current={path === '/' ? 'page' : undefined}><span><Icon name="home" /></span>Home</Link>
+          <Link to="/listen" aria-current={path === '/listen' ? 'page' : undefined}><span><Icon name="list" /></span>Recordings</Link>
+          <Link className="alarm" to="/emergency"><span><Icon name="alert" /></span>Scam help</Link>
+        </div></nav>
+      )}
+      {bar === 'accident' && (
+        <nav className="bar" aria-label="Urgent help"><div>
+          <Link className="btn" to="/accident/unsafe">I feel unsafe</Link>
           <Link className="btn second mini" to="/emergency">Scam help</Link>
         </div></nav>
       )}

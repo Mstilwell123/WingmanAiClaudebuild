@@ -13,6 +13,7 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { helpFor, nationalHelp, stateHelp } from '../src/data/help'
 import { partnerLink, partnersFor } from '../src/data/partners'
 import { drills } from '../src/data/practice'
+import { hasIcon } from '../src/icons'
 import { people } from '../src/data/listen'
 import { stats } from '../src/data/learn'
 import { Help } from '../src/pages/Help'
@@ -149,9 +150,10 @@ describe('links', () => {
   })
 })
 describe('design', () => {
+  it('every person on the home screen has a picture', () => { for (const p of people) expect(hasIcon(p.name), p.name).toBe(true) })
   const css = readFileSync('src/styles.css', 'utf8')
   it('TF-2: only palette colors', () => {
-    const ok = ['#1f55d6', '#d63f1c', '#ff9c80', '#ffffff', '#eaf1ff', '#14213d', '#c9d8f7']
+    const ok = ['#0b2a5b', '#c8400f', '#ffb08c', '#fde6db', '#ffffff', '#e3ecfa', '#10203c', '#d5deeb']
     expect([...new Set(css.match(/#[0-9a-f]{6}\b/gi))].sort()).toEqual([...ok].sort())
   })
   it('TF-7: nothing under 14 px', () => {

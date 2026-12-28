@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { categories, categoryHref, homeCards, routesFor, searchCategories, type Category } from '../data/categories'
 import { GENERAL_LINE } from '../data/copy'
+import { Icon } from '../icons'
 import { Link } from '../lib/router'
 import { GuideList, Page, RouteCard, Sourced } from '../ui'
 import { guides, GUIDES_CHECKED } from '../data/guides'
@@ -28,11 +29,11 @@ export function Home() {
   const found = useMemo(() => searchCategories(q), [q])
   const crisis = isCrisis(q)
   return (
-    <Page title="Who are you talking to?" line={GENERAL_LINE}>
-      <div className="hero"><MicLink /></div>
+    <Page look="home" title="Who are you talking to?" line={GENERAL_LINE}>
+      <div className="hero"><p>I'll listen and help you know what to ask.</p><MicLink /></div>
       <People />
       <h2>Check it before you sign, pay or decide</h2>
-      <Link className="btn second big" to="/check">Help me figure this out</Link>
+      <Link className="btn second big" to="/check"><Icon name="search" />Help me figure this out</Link>
       <label htmlFor="q">Or search for a topic</label>
       <input id="q" type="search" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
       <p className="saved" role="status">{q.trim() ? `${found.length} ${found.length === 1 ? 'topic' : 'topics'} found` : 'Try "medical", "accident" or "IRS called".'}</p>

@@ -7,9 +7,9 @@ import { scamSources } from './data/scams'
 import { Link } from './lib/router'
 import { flushThenDial } from './lib/flush'
 
-export function Page({ title, children, back, line }: { title: string; children: ReactNode; back?: { to: string; label: string }; line?: string }) {
+export function Page({ title, children, back, line, look }: { look?: string; title: string; children: ReactNode; back?: { to: string; label: string }; line?: string }) {
   return (
-    <main id="main">
+    <main id="main" className={look}>
       {back && <Link className="back" to={back.to}>‹ {back.label}</Link>}
       <h1 tabIndex={-1}>{title}</h1>
       {children}

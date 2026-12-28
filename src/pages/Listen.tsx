@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { GENERAL_LINE } from '../data/copy'
 import { attorney, listenWords, people, type ListenKind } from '../data/listen'
+import { hasIcon, Icon } from '../icons'
 import * as db from '../lib/db'
 import type { Media } from '../lib/db'
 import { clearListenMsg, listenLevel, startListening, stopListening, TALKS, useListening } from '../lib/listen'
@@ -50,7 +51,7 @@ function Next({ lines, ask }: { lines: string[]; ask: boolean }) {
 export function MicLink() {
   return <Link className="mic" to="/listen"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" /><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" /></svg></span>Tap to listen</Link>
 }
-export const People = () => <ul className="people">{people.map((p) => <li key={p.name}><Link className="btn" to={p.to}>{p.name}</Link></li>)}</ul>
+export const People = () => <ul className="people">{people.map((p) => <li key={p.name}><Link to={p.to}>{hasIcon(p.name) && <span><Icon name={p.name} /></span>}{p.name}</Link></li>)}</ul>
 
 /** Sits at the top of each topic, so listening comes first and that topic's advice stays below it. */
 export function ListenCard({ title, kind = 'ask', lines = [], list }: { title: string; kind?: ListenKind; lines?: string[]; list?: boolean }) {
@@ -59,10 +60,9 @@ export function ListenCard({ title, kind = 'ask', lines = [], list }: { title: s
   const w = listenWords[kind]
   useEffect(() => clearListenMsg, [])
   return (
-    <section className="card listen" aria-label="Listen">
+    <section className={l.on ? 'card listen on' : 'card listen'} aria-label="Listen">
       {l.on ? <>
-        <h2>I'm listening</h2>
-        <p className="clock" aria-hidden="true">{clock(l.secs)}</p><Wave />
+        <div className="hear"><h2>I'm listening</h2><Wave /><p className="clock" aria-hidden="true">{clock(l.secs)}</p></div>
         {l.quiet && <p role="alert"><strong>I can't hear anything.</strong> Another app or a phone call may be using the microphone. End it, then stop and start again here.</p>}
         <p>{kind === 'note' ? 'Say:' : "Say this now, so it's on the recording:"}</p><p className="say">{kind === 'note' ? w.during : `"${w.during}"`}</p>
         {lines.length > 0 && <Next lines={lines} ask={kind === 'ask'} />}

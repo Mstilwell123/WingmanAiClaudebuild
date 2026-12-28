@@ -263,3 +263,13 @@ https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat reports, 60 a
 https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat average and over $100K | $38,500 average loss; 12,444 complainants lost more than $100K
 https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat rise in losses | $7,748 billion losses (59% increase from 2024)
 https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | stat tech support losses, 60 and older | Tech/Customer Support $1,040,730,043
+https://www.oregonlegislature.gov/bills_laws/ors/ors701.html | OR bond, high end | Obtain a surety bond under ORS 701.068 in the amount of $25,000
+https://www.oregonlegislature.gov/bills_laws/ors/ors701.html | OR bond, low end | Obtain a surety bond under ORS 701.068 in the amount of $15,000
+https://www.oregonlegislature.gov/bills_laws/ors/ors701.html | OR insurance, high end | Obtain general liability insurance under ORS 701.073 in an amount of not less than $500,000
+https://www.oregonlegislature.gov/bills_laws/ors/ors701.html | OR insurance, low end | Obtain general liability insurance under ORS 701.073 in an amount not less than $100,000
+https://www.oregon.gov/ccb/Pages/Consumer-Tools.aspx | OR license check, bond | If the contractor is actively licensed and has a surety bond
+https://www.oregon.gov/ccb/Pages/Consumer-Tools.aspx | OR license check, complaints | If the contractor had any complaints or disciplinary actions filed with the CCB in the past 10 years
+https://www.cslb.ca.gov/contractors/maintain_license/Bond_Information/Bond_Requirements.aspx | CA bond amount | The bond must be in the amount of $25,000
+https://www.cslb.ca.gov/contractors/maintain_license/Bond_Information/Bond_Requirements.aspx | CA bond is for consumers | The bond is filed for the benefit of consumers who may be damaged as a result of defective construction or other license law violations
+https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf | CA may have no liability insurance | does not carry commercial general liability insurance
+https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf | CA check with the insurer | to check the contractor’s insurance coverage

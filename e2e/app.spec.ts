@@ -525,3 +525,15 @@ test('practice: decide first, then tap to see the answer', async ({ page }) => {
     await scan(page)
   }
 })
+test('home contractors: licensed, bonded and insured is the first question, with the state rule', async ({ page }) => {
+  for (const id of ['37', '38', '40', '41', '42']) {
+    await page.goto(`/category/cat-${id}`)
+    await expect(page.getByRole('heading', { name: 'Questions to ask' }).locator('+ ul li').first()).toContainText('Are you licensed, bonded and insured?')
+  }
+  for (const [code, rule] of [['OR', /bond of \$15,000 to \$25,000/], ['CA', /must have a \$25,000 bond/]] as const) {
+    await page.evaluate((c) => localStorage.setItem('wingman-state', c), code)
+    await page.goto('/category/cat-37')
+    await expect(page.getByText(rule)).toBeVisible()
+    await scan(page)
+  }
+})

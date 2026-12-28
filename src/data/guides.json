@@ -2692,7 +2692,13 @@
      "source": "cf1517"
     },
     {
+     "text": "Licensed means the state allows them to do the work. Bonded means there may be some money to claim if they break the rules. Insured means a policy may pay if they damage your home."
+    },
+    {
      "text": "Ask for the insurance certificate, sent straight from their insurer."
+    },
+    {
+     "text": "Ask about two kinds of insurance: liability, for damage to your home, and workers' compensation, for workers who get hurt there."
     },
     {
      "text": "Tie each payment to a finished step. Keep the final payment until the punch list is done and any inspection has passed."
@@ -2705,6 +2711,9 @@
     }
    ],
    "ask": [
+    {
+     "text": "Are you licensed, bonded and insured? Can I see proof?"
+    },
     {
      "text": "Who gets the permits?",
      "source": "cf1517"
@@ -2785,6 +2794,9 @@
     }
    ],
    "ask": [
+    {
+     "text": "Are you licensed, bonded and insured? Can I see proof?"
+    },
     {
      "text": "Where is your permanent office, and how long have you worked in this area?"
     },
@@ -2911,6 +2923,9 @@
    ],
    "ask": [
     {
+     "text": "Are you licensed, bonded and insured? Can I see proof?"
+    },
+    {
      "text": "Can you show me the damage in photos with today's date?"
     },
     {
@@ -2983,6 +2998,9 @@
    ],
    "ask": [
     {
+     "text": "Are you licensed, bonded and insured? Can I see proof?"
+    },
+    {
      "text": "What does it cost to repair, and how long would that likely last?"
     },
     {
@@ -3042,6 +3060,9 @@
     }
    ],
    "ask": [
+    {
+     "text": "Are you licensed, bonded and insured? Can I see proof?"
+    },
     {
      "text": "Do I own the panels, or am I leasing them? What happens when I sell the house?"
     },

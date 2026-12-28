@@ -69,6 +69,8 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
       ],
       read: { label: 'Read all three notices', url: `${CCB}combined%20notices.pdf` },
       rights: [
+        'Licensed home contractors must carry a bond of $15,000 to $25,000, and liability insurance of $100,000 to $500,000. The amount depends on the type of license.',
+        'The state license check shows if the license is active and has a bond. It also shows any complaints or discipline in the past 10 years.',
         'Over $2,000, you must get a written contract. Without one, the contractor may not put a lien on your home.',
         'If a smaller job grows past $2,000, the written contract is due within five days.',
         'The state board says to always get change orders in writing.',
@@ -80,6 +82,8 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
       board: { ask: 'Check a license or ask a question: Construction Contractors Board.', tel: '503-378-4621' },
       sources: [
         { name: 'Oregon Construction Contractors Board: the three notices', url: `${CCB}combined%20notices.pdf` },
+        { name: 'Oregon law on contractors (ORS 701)', url: 'https://www.oregonlegislature.gov/bills_laws/ors/ors701.html' },
+        { name: 'What a license check shows', url: 'https://www.oregon.gov/ccb/Pages/Consumer-Tools.aspx' },
         { name: 'Notices chart', url: `${CCB}Notices-Chart.pdf` },
         { name: 'Guide to contracts', url: `${CCB}Guide%20to%20home%20improvement%20contracts.pdf` },
         { name: 'Oregon law, chapter 701', url: 'https://www.oregonlegislature.gov/bills_laws/ors/ors701.html' },
@@ -135,6 +139,8 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
       ],
       read: { label: "Read the state's contract guide", url: `${CSLB}Resources/GuidesAndPublications/HomeImprovementContractsConsumerGuide.pdf` },
       rights: [
+        'A licensed contractor must have a $25,000 bond. It can help people harmed by bad work or broken license rules.',
+        "Being licensed doesn't prove they have liability insurance. The contract must come with a notice that says if they carry it. If they do, call the insurance company to check.",
         "The down payment can't be more than $1,000 or 10% of the price, whichever is less. A few contractors with special bonds are exempt.",
         "After that, a contractor can't ask for more than the work done or materials delivered so far.",
         'The contract must show the full price in dollars and cents, with labor and materials included.',
@@ -150,6 +156,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
       sources: [
         { name: 'California Contractors State License Board: 2026 law book', url: `${CSLB}Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf` },
         { name: 'Contract guide', url: `${CSLB}Resources/GuidesAndPublications/HomeImprovementContractsConsumerGuide.pdf` },
+        { name: 'Bond requirements', url: `${CSLB}contractors/maintain_license/Bond_Information/Bond_Requirements.aspx` },
         { name: 'Warnings and exceptions', url: `${CSLB}Consumers/Hire_A_Contractor/Home_Improvement_Contracts/Warnings_And_Exceptions.aspx` },
         { name: 'Rebuilding after a disaster', url: `${CSLB}Resources/MediaRoom/DisasterHelp/ContractPaymentRules.English.pdf` },
       ],

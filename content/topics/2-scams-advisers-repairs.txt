@@ -219,10 +219,13 @@ s: Put that change in writing with the price, and we'll both sign it before the 
 d: cf1517 | Get three written estimates for the same work. | Get written estimates from at least two to three contractors to compare offers
 d: Compare them line by line. If one price is much lower or higher, ask what's included and what's left out.
 d: cf1517 | Look up the license number with your state. | look it up on your state contracting board or agency’s website
+d: Licensed means the state allows them to do the work. Bonded means there may be some money to claim if they break the rules. Insured means a policy may pay if they damage your home.
 d: Ask for the insurance certificate, sent straight from their insurer.
+d: Ask about two kinds of insurance: liability, for damage to your home, and workers' compensation, for workers who get hurt there.
 d: Tie each payment to a finished step. Keep the final payment until the punch list is done and any inspection has passed.
 d: Before the last payment, get signed lien releases from the contractor and the suppliers.
 d: Take photos before, during and after.
+a: Are you licensed, bonded and insured? Can I see proof?
 a: cf1517 | Who gets the permits? | Who will obtain necessary permits or licenses
 a: What is the start date, the finish date, and what happens if you're late?
 a: Who will be in my home, and are they your employees?
@@ -247,6 +250,7 @@ d: Take photos and video of all the damage before you move anything.
 d: Call your insurance company, and ask before you make anything more than a temporary fix.
 d: cf1529 | Ask to see ID and the contractor's license. | Can I see your identification and contractor’s license?
 d: Get two or three written estimates, even if you're in a hurry.
+a: Are you licensed, bonded and insured? Can I see proof?
 a: Where is your permanent office, and how long have you worked in this area?
 a: What exactly am I signing? Does this give you my insurance claim or payment?
 f: cf1529 | Government workers will not generally ask you for payment or your bank account number. | government employees will not generally ask you for payment or financial information
@@ -284,6 +288,7 @@ d: Take your own photos from the ground, and get a second inspection from a roof
 d: Call your insurer yourself. Don't let the roofer file or speak for you unless you understand what you're signing.
 d: Get two or three written estimates with the same details: materials, layers removed, flashing, cleanup and warranty.
 d: Check the license and insurance, and call two recent customers.
+a: Are you licensed, bonded and insured? Can I see proof?
 a: Can you show me the damage in photos with today's date?
 a: Can this be repaired, not replaced? For how much?
 a: Who does the work, your crew or a subcontractor?
@@ -306,6 +311,7 @@ d: A carbon monoxide alarm goes off, or people feel sick or dizzy? Get outside a
 d: Try the simple things first: thermostat, breaker, filter, and vents that are closed or blocked.
 d: Get at least two written quotes for any replacement. Ask each one to work out the right size for your home.
 d: Check whether the part or unit is still under the maker's warranty.
+a: Are you licensed, bonded and insured? Can I see proof?
 a: What does it cost to repair, and how long would that likely last?
 a: Show me the broken part. Can I take a photo?
 a: What are the model number, size and efficiency of the new unit?
@@ -324,6 +330,7 @@ d: Get three quotes, including one from a local installer who didn't come to you
 d: Have a roofer check your roof first. Taking panels off later to fix a roof costs money.
 d: Read the whole contract on paper, not on the salesperson's tablet.
 d: Ask your utility company what it will pay for the extra power you send back.
+a: Are you licensed, bonded and insured? Can I see proof?
 a: Do I own the panels, or am I leasing them? What happens when I sell the house?
 a: Does the payment go up each year, or jump if I don't pay in a tax credit?
 a: Who fixes roof leaks, and who fixes panels if your company closes?

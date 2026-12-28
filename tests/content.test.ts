@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { categories, homeCards, searchCategories } from '../src/data/categories'
 import { categoryById } from '../src/data/categories'
+import { oregonNotices, oregonSources } from '../src/data/oregon'
 import { listenKind, listenWords } from '../src/data/listen'
 import { topics, sources } from '../src/data/medical'
 import { accidentSources, avoidThis, claimSteps, fieldLabels, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../src/data/accident'
@@ -119,6 +120,11 @@ describe('helpers', () => {
     const quotes = readFileSync('content/accident.txt', 'utf8')
     for (const s of Object.values(accidentSources)) expect(quotes).toContain(s.url + ' | ')
     for (const k of insurersAsk) expect(fieldLabels[k]).toBeTruthy()
+  })
+  it('Oregon notices: all three, and every source has a checked quote', () => {
+    expect(oregonNotices).toHaveLength(3)
+    const quotes = readFileSync('content/oregon.txt', 'utf8')
+    for (const s of oregonSources) expect(quotes).toContain(s.url + ' | ')
   })
   it('sound is only asked for by the camera and the listener, each with a notice', () => {
     expect(src().filter((f) => readFileSync(f, 'utf8').includes('getUserMedia')).sort()).toEqual(['src/lib/listen.ts', 'src/pages/Camera.tsx'])

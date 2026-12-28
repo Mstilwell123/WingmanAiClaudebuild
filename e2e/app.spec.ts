@@ -265,6 +265,7 @@ test('contractor: three estimates, and how you feel during and after', async ({ 
   await page.goto('/category/cat-37')
   await expect(page.getByText('Get three written estimates for the same work.')).toBeVisible()
   await expect(page.getByRole('heading', { name: 'What a good visit looks like' })).toBeVisible()
+  for (const n of ['1. Consumer Protection Notice', '2. Notice of Procedure', '3. Information Notice to Owner About Construction Liens']) await expect(page.getByRole('heading', { name: n })).toBeVisible()
   const now = page.getByRole('group', { name: "While they're with you" }), later = page.getByRole('group', { name: 'After they leave' })
   await now.getByRole('button', { name: 'Rushed' }).click()
   await expect(now.getByRole('status')).toContainText("I don't sign the same day")

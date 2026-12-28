@@ -6,6 +6,7 @@ import { GuideList, Page, RouteCard, Sourced } from '../ui'
 import { guides, GUIDES_CHECKED } from '../data/guides'
 import { scamTopics } from '../data/scams'
 import { feelChecks, goodVisit } from '../data/feelings'
+import { Oregon } from './Oregon'
 import { Feelings } from './Feelings'
 import { listenKind } from '../data/listen'
 import { ListenCard, MicLink, People } from './Listen'
@@ -75,6 +76,7 @@ export function CategoryPage({ c }: { c: Category }) {
         <h2>What to do</h2><GuideList items={g.do} />
         <h2>Questions to ask</h2><GuideList items={g.ask} />
         {g.facts.length > 0 && <><h2>Good to know</h2><GuideList items={g.facts} /></>}
+        {c.id === 'cat-37' && <Oregon />}
         <h2>Watch for these</h2><GuideList items={g.watch} />
         {g.varies && <><h2>Rules vary by state</h2><p>{g.varies}</p></>}
         <p className="source">Lines with a source link were matched to that page on {GUIDES_CHECKED}. Other lines are general tips that an expert has not reviewed yet.</p>

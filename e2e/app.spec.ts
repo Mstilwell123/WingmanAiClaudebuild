@@ -17,7 +17,9 @@ const tab = (p: Page, name: string) => p.getByRole('navigation', { name: 'Accide
 test('scam help is one tap from every page, and essentials fit the first screen', async ({ page }) => {
   for (const path of ['/', '/medical', '/medical/doctor-visit', '/accident', '/category/cat-13', '/nope']) {
     await page.goto(path)
-    await page.getByRole('link', { name: 'I think this is a scam' }).click()
+    const scam = page.getByRole('navigation', { name: 'Urgent help' }).getByRole('link', { name: 'Scam help' })
+    expect((await scam.boundingBox())!.width).toBeLessThan(120)
+    await scam.click()
     await H(page, /Stop/)
   }
   for (const [w, h] of [[390, 844], [360, 800]] as const) {

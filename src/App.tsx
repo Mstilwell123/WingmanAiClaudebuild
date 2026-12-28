@@ -43,9 +43,9 @@ export function App() {
       <p className="preview">Preview for testing. Content is awaiting legal review.</p>
       <Guard key={path}>{page}</Guard>
       {bar !== 'none' && (
-        <nav className="bar" aria-label="Urgent help"><div>
+        <nav className={bar === 'accident' ? 'bar' : 'bar float'} aria-label="Urgent help"><div>
           {bar === 'accident' && <Link className="btn" to="/accident/unsafe">I feel unsafe</Link>}
-          <Link className={bar === 'accident' ? 'btn second' : 'btn'} to="/emergency">I think this is a scam</Link>
+          <Link className="btn second mini" to="/emergency">Scam help</Link>
         </div></nav>
       )}
     </>

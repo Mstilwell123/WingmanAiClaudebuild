@@ -26,7 +26,7 @@ export function Home() {
       {crisis && <RouteCard id="crisis" note="If there is immediate danger, call 911." />}
       {q.trim() ? (
         found.length ? <ul className="grid">{found.map((c) => <li key={c.id}><CatLink c={c} /></li>)}</ul>
-          : <section className="card"><h2>No match yet</h2><p>Try one or two simple words. If someone is pushing you to pay or decide right now, use the scam button below.</p><Link className="btn second" to="/category/cat-32">Find a trusted person to ask</Link></section>
+          : <section className="card"><h2>No match yet</h2><p>Try one or two simple words. If someone is pushing you to pay or decide right now, tap Scam help in the corner.</p><Link className="btn second" to="/category/cat-32">Find a trusted person to ask</Link></section>
       ) : (
         <>
           <ul className="grid">

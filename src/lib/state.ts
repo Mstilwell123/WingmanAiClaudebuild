@@ -11,7 +11,7 @@ export function setState(v: string) {
   try { localStorage.setItem(KEY, v) } catch { /* Private browsing: it lasts until the app closes. */ }
   subs.forEach((f) => f())
 }
-const useRaw = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f) }, () => value)
+const useRaw = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f) }, () => value, () => value)
 export const useAsked = () => useRaw() !== ''
 /** Two-letter code, or undefined when it isn't set. */
 export const useStateCode = () => { const v = useRaw(); return v && v !== 'skip' ? v : undefined }

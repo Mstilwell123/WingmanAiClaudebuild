@@ -32,7 +32,7 @@ export function RouteCard({ id, note }: { id: RouteId; note?: string }) {
       <div className="row">
         {r.tel && <CallButton tel={r.tel}>Call {r.tel}</CallButton>}
         {r.sms && <a className="btn second" href={`sms:${r.sms}`}>Text {r.sms}</a>}
-        {r.url && <a className="btn second" href={r.url} target="_blank" rel="noreferrer" aria-label={`Open website: ${r.name}`}>Open website</a>}
+        {r.url && <a className="btn second" href={r.url} target="_blank" rel="noreferrer" aria-label={`${r.open ?? 'Open website'}: ${r.name}`}>{r.open ?? 'Open website'}</a>}
       </div>
     </section>
   )

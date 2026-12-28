@@ -188,3 +188,45 @@ https://selfhelp.courts.ca.gov/traffic | CA ticket, trial | If you don’t agree
 https://selfhelp.courts.ca.gov/traffic | CA ticket, cannot pay | You can ask the court for help.
 https://selfhelp.courts.ca.gov/traffic | CA ticket, ignored | Add up to $100 as a late fee
 https://oag.ca.gov/contact | CA attorney general phone | (800) 952-5225
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR who can make a will | Any person who is 18 years of age or older
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR two witnesses | At least two witnesses shall each
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR court may accept another writing | establishes by clear and convincing evidence that the decedent intended the writing to constitute
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR marriage cancels a will | A will is revoked by the subsequent marriage of the testator if the testator is survived by a spouse, unless
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR divorce | revokes all provisions in the will in favor of the former spouse
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR no will, shared children | all of whom are descendants of the surviving spouse also, the entire net intestate estate
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR no will, other children | one or more of whom are not descendants of the surviving spouse, one-half of the net intestate estate
+https://www.oregonlegislature.gov/bills_laws/ors/ors112.html | OR hand over the will | within 30 days after the date of receiving information that the testator is dead
+https://www.oregonlegislature.gov/bills_laws/ors/ors093.html | OR transfer-on-death deed | An individual may transfer property to one or more designated beneficiaries effective at the
+https://www.oregonlegislature.gov/bills_laws/ors/ors093.html | OR deed must be recorded | in the deed records in the office of the county clerk
+https://www.oregonlegislature.gov/bills_laws/ors/ors093.html | OR deed can be cancelled | A transfer on death deed is revocable even if the deed or another instrument contains a contrary provision.
+https://www.oregonlegislature.gov/bills_laws/ors/ors130.html | OR trust can be changed | Unless the terms of a trust expressly provide that the trust is irrevocable, the settlor of the trust may revoke or amend the trust.
+https://www.oregonlegislature.gov/bills_laws/ors/ors130.html | OR copy of the trust | a trustee shall promptly furnish to the qualified beneficiary a copy of the trust instrument
+https://www.oregonlegislature.gov/bills_laws/ors/ors114.html | OR simple estate, belongings | Not more than $75,000 of the fair market value of the estate is attributable to personal property other than manufactured homes
+https://www.oregonlegislature.gov/bills_laws/ors/ors114.html | OR simple estate, home | Not more than $200,000 of the fair market value of the estate is attributable to the combined fair market value of real property and manufactured homes
+https://www.oregonlegislature.gov/bills_laws/ors/ors114.html | OR simple estate, loans not subtracted | without reduction for liens or other debts
+https://www.oregonlegislature.gov/bills_laws/ors/ors114.html | OR simple estate, wait | A simple estate affidavit may not be filed until 30 days after the death of the decedent.
+https://www.oregonlegislature.gov/bills_laws/ors/ors021.html | OR probate fee, small | If the value of the estate is less than $50,000, $278.
+https://www.oregonlegislature.gov/bills_laws/ors/ors021.html | OR probate fee, large | If the value of the estate is $10 million or more, $1,176.
+https://www.oregonlegislature.gov/bills_laws/ors/ors115.html | OR creditors | Four months after the date of publication of notice to interested persons
+https://www.oregonlegislature.gov/bills_laws/ors/ors116.html | OR pay for the person in charge | Two percent of all above $50,000.
+https://www.oregon.gov/dcbs/oow/faqs/pages/legal.aspx | OR lawyer referral phone | 503-684-3763, 800-452-7636 (toll-free)
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA simple will form | California Statutory Will form, which is a simple will for people with relatively small estates
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA handwritten will | That is called a holographic will and you don’t need a witness.
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA two witnesses | 2 witnesses who are not involved in your estate
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA trust must be funded | as long as you have put your assets into the trust, they should go to the beneficiaries without having to go to probate court
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA transfer-on-death deed | fill out a simple form, notarize it, and record it with the County Recorder’s Office
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA deed can be cancelled | if you change your mind, you can revoke the TOD deed
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA pay-on-death account | While you’re alive, your beneficiary has no rights to the money
+https://selfhelp.courts.ca.gov/wills-estates-probate/legal-documents | CA probate time | The fastest that can happen in California is typically 9 months
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA small estate | On or after April 1, 2025: $208,850
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA main home | On or after April 1, 2025 : $750,000
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA wait | 40 days have passed since the death
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA next update | The next update will be on April 1, 2028
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA loans not subtracted | You are not allowed to subtract the debts of the person who died.
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA cars not counted | Cars, boats, or mobile homes
+https://selfhelp.courts.ca.gov/probate/simple-transfer | CA spouse | This is faster and less complicated than opening probate.
+https://selfhelp.courts.ca.gov/probate | CA hand over the will | If you find an original will, you must deliver it to the court.
+https://selfhelp.courts.ca.gov/probate/formal-probate | CA probate fee | Typically, the fee is $435.00.
+https://selfhelp.courts.ca.gov/probate/formal-probate | CA fees by law | The fees for a lawyer are set by law and are based generally on a percentage of the total value of the estate.
+https://selfhelp.courts.ca.gov/hire-lawyer | CA lawyer referral phone | 1-866-442-2529 (toll free in California)
+https://oag.ca.gov/consumers/general/living_trust_scams | CA not everyone needs a trust | Not everyone needs a living trust.

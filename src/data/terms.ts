@@ -13,6 +13,7 @@ export const terms: { title: string; text: string[] }[] = [
   { title: 'Recording', text: ['Recording laws differ by state. Tell everyone and get their OK before you record. You are responsible for following the law where you are.'] },
   { title: 'What you save', text: ['Recordings, photos and notes stay on your device until you share them. If you lose the device or clear its data, they may be gone.'] },
   { title: 'Other websites and phone numbers', text: ['We link to other organizations to help you. We do not run them and are not responsible for what they say or do.'] },
+  { title: 'Partner links', text: ['Some links may go to partners. We label each one "Partner link". Pragvance, the company behind WingmanAI, may be paid if you use it. A partner link can carry our ID, your topic and your state. It never carries your name, recordings or notes.', 'You never have to use a partner. We also show official pages and other people to call.'] },
   { title: 'Changes to these terms', text: ['We may update these terms. The date at the top shows the latest version.'] },
 ]
-export const TERMS_DATE = 'December 27, 2026'
+export const TERMS_DATE = 'December 28, 2026'

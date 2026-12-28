@@ -4,6 +4,7 @@ import { Link } from '../lib/router'
 import { CallButton, Page, RouteCard, Sourced } from '../ui'
 import { ListenCard } from './Listen'
 import { StateLine, StateSection } from './State'
+import { Help } from './Help'
 import { stateRules } from '../data/states'
 import { useStateCode } from '../lib/state'
 
@@ -34,7 +35,7 @@ export function Medical({ slug }: { slug?: string }) {
       <h2>What to have ready</h2><Sourced items={t.bring} />
       <StateSection topic={t.slug} />
       <h2>Watch for these</h2><Sourced items={t.flags} />
-      <h2>Talk to a person</h2>{t.routes.map((r) => <RouteCard key={r} id={r} />)}
+      <Help topic={t.slug} routes={t.routes} />
     </Page>
   )
 }

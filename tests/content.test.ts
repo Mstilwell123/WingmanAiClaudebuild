@@ -8,6 +8,11 @@ import { topics, sources } from '../src/data/medical'
 import { accidentSources, avoidThis, claimSteps, fieldLabels, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../src/data/accident'
 import { scamSources, scamTopics } from '../src/data/scams'
 import { guides, guideSources } from '../src/data/guides'
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
+import { helpFor, nationalHelp, stateHelp } from '../src/data/help'
+import { partnerLink, partnersFor } from '../src/data/partners'
+import { Help } from '../src/pages/Help'
 import { build } from '../scripts/content.mjs'
 import { aarpIsOpen, routes } from '../src/data/routes'
 import { ACCIDENT_LINE, MEDICAL_LINE } from '../src/data/copy'
@@ -91,6 +96,33 @@ describe('content rules', () => {
   it('CG-A8 / CA-6: the app has no upload and no AI', () => {
     expect(code).not.toMatch(/XMLHttpRequest|sendBeacon|WebSocket|\bexa\b|openai|anthropic/i)
     expect(src().filter((f) => f !== 'src/sw.template.js').map((f) => readFileSync(f, 'utf8')).join('')).not.toMatch(/\bfetch\(/)
+  })
+})
+describe('links', () => {
+  const exempt = ['cat-01', 'cat-80', 'cat-85']
+  it('every topic links to an exact page, never a front page', () => {
+    for (const c of categories) if (!exempt.includes(c.id)) expect(helpFor(c.id).length, c.id).toBe(1)
+    for (const t of topics) expect(helpFor(t.slug).length, t.slug).toBe(1)
+    const all = [nationalHelp, ...Object.values(stateHelp)].flatMap((m) => Object.values(m))
+    for (const h of all) { const u = new URL(h.url); expect(u.protocol).toBe('https:'); expect(u.pathname.length, h.url).toBeGreaterThan(5) }
+    expect(helpFor('cat-13', 'CA').map((h) => h.url)[0]).toContain('/wills-estates-probate/legal-documents')
+    for (const [st, m] of Object.entries(stateHelp)) for (const k of Object.keys(m)) expect(categoryById(k) ?? topics.find((t) => t.slug === k), `${st} ${k}`).toBeTruthy()
+  })
+  const law = { id: 'law', name: 'Test Law', what: 'Wills and trusts.', topics: ['cat-13'], states: ['OR'] }
+  const web = { id: 'web', name: 'Test Forms', what: 'Online forms.', topics: ['cat-13', 'cat-11'], states: 'all' as const, url: 'https://partner.example/x?aff=ID1' }
+  const f = { url: 'https://funnel.example/go?a=1', ref: 'ID1' }
+  it('partner links: only the right topic and state, and the ID goes with the tap', () => {
+    expect(partnersFor('cat-13', 'OR', [law, web], f).map((p) => p.id)).toEqual(['law', 'web'])
+    expect(partnersFor('cat-13', 'CA', [law, web], f).map((p) => p.id)).toEqual(['web'])
+    expect(partnersFor('cat-13', undefined, [law, web], f).map((p) => p.id)).toEqual(['web'])
+    expect(partnersFor('cat-13', 'OR', [law], { url: '', ref: '' })).toEqual([])
+    expect(partnerLink(law, 'cat-13', 'OR', f)).toBe('https://funnel.example/go?a=1&ref=ID1&partner=law&topic=cat-13&state=OR&utm_source=wingmanai&utm_medium=referral')
+    expect(partnerLink(web, 'cat-13', 'OR', f)).toBe(web.url)
+  })
+  it('a partner is always labelled as one', () => {
+    const html = renderToStaticMarkup(createElement(Help, { topic: 'cat-11', routes: ['legal'], list: [web], f }))
+    expect(html).toContain('Contact Test Forms'); expect(html).toContain('Partner link.'); expect(html).toContain('may be paid'); expect(html).toContain('rel="sponsored noopener"')
+    expect(renderToStaticMarkup(createElement(Help, { topic: 'cat-11', routes: ['legal'], list: [], f }))).not.toContain('Partner link')
   })
 })
 describe('design', () => {

@@ -10,6 +10,7 @@ import { StateLine, StateSection } from './State'
 import { changeOrder } from '../data/changeorder'
 import { replacedByState, stateRules } from '../data/states'
 import { useStateCode } from '../lib/state'
+import { Help } from './Help'
 import { Feelings } from './Feelings'
 import { listenKind } from '../data/listen'
 import { ListenCard, MicLink, People } from './Listen'
@@ -92,7 +93,7 @@ export function CategoryPage({ c }: { c: Category }) {
         <h2>Watch for these</h2><GuideList items={g.watch.filter(keep)} />
         <p className="source">Lines with a source link were matched to that page on {GUIDES_CHECKED}. Other lines are general tips that an expert has not reviewed yet.</p>
       </>}
-      <h2>Talk to a person</h2>{ids.map((id) => <RouteCard key={id} id={id} />)}
+      <Help topic={c.id} routes={ids} />
     </Page>
   )
 }

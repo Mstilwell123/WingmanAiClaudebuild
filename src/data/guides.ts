@@ -15,4 +15,4 @@ export interface Guide {
 /** Made by `npm run content` from content/. Edit the text there, not in guides.json. */
 export const guides = raw.guides as Record<string, Guide>
 export const guideSources = raw.sources as Record<string, { url: string; org: string; title: string }>
-export const GUIDES_CHECKED = 'December 27, 2026'
+export const GUIDES_CHECKED = 'December 28, 2026'

@@ -47,7 +47,7 @@ export function Home() {
                 <ul className="rows">{c.rows.map((r) => <li key={r}>{r}</li>)}</ul></Link></li>
             ))}
           </ul>
-          <button className="btn second" aria-expanded={all} onClick={() => setAll(!all)}>{all ? 'Hide the full list' : 'See all 85 topics'}</button>
+          <button className="btn second" aria-expanded={all} onClick={() => setAll(!all)}>{all ? 'Hide the full list' : `See all ${categories.length} topics`}</button>
           {all && clusters.map((cl) => (
             <section key={cl}><h2>{cl}</h2><ul className="grid">{categories.filter((c) => c.cluster === cl).map((c) => <li key={c.id}><CatLink c={c} /></li>)}</ul></section>
           ))}

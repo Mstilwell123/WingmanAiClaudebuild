@@ -16,6 +16,7 @@ export const routes = {
   eldercare: { name: 'Eldercare Locator', what: 'Finds your local Adult Protective Services, ombudsman and aging services', tel: '800-677-1116', hours: 'Monday to Friday, daytime and early evening', source: 'https://acl.gov/node/67', checked: D },
   legal: { name: 'Find free legal aid', what: 'Local legal help for people who qualify', url: 'https://www.usa.gov/legal-aid', open: 'See how to find legal aid', source: 'https://www.usa.gov/legal-aid', checked: D },
   medicare: { name: '1-800-MEDICARE', what: 'Medicare questions, and your free state counseling program', tel: '800-633-4227', url: 'https://www.medicare.gov/talk-to-someone', open: 'See ways to reach Medicare', hours: '24 hours a day, except some federal holidays', source: 'https://www.medicare.gov/talk-to-someone', checked: D },
+  sba: { name: 'Small Business Administration (SBA)', what: 'Questions about starting a business', tel: '800-827-5722', source: 'https://www.usa.gov/start-business', checked: '2026-12-28' },
   local: { name: '211', what: 'Local help with housing, food, bills and care', tel: '211', source: 'https://www.211.org', checked: D },
 } satisfies Record<string, Route>
 export type RouteId = keyof typeof routes

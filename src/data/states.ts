@@ -1,3 +1,4 @@
+import { businessRules } from './stateBusiness'
 import { willRules } from './stateWills'
 import { policeRules } from './statePolice'
 import { medicalRules } from './stateMedical'
@@ -29,6 +30,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
   OR: {
     ...medicalRules.OR,
     ...willRules.OR,
+    'cat-86': businessRules.OR,
     'cat-71': policeRules.OR,
     'cat-85': {
       title: 'what the law asks you to do',
@@ -88,6 +90,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
   CA: {
     ...medicalRules.CA,
     ...willRules.CA,
+    'cat-86': businessRules.CA,
     'cat-71': policeRules.CA,
     'cat-85': {
       title: 'what the law asks you to do',

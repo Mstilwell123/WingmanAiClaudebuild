@@ -72,6 +72,7 @@
   {"id": "cat-70", "name": "Benefits Appeals", "cluster": "Work, Benefits and Government", "subtopics": ["Benefits cut off", "Hearing requests", "Appeal deadlines"], "tag": "legal", "cases": ["case-040"]},
   {"id": "cat-71", "name": "Fines and Police", "cluster": "Work, Benefits and Government", "subtopics": ["Fines and warrants", "Police search requests", "Court dates"], "tag": "legal", "cases": ["case-041", "case-042"]},
   {"id": "cat-72", "name": "Immigration Help", "cluster": "Work, Benefits and Government", "subtopics": ["Notario scams", "Licensed help", "Filing deadlines"], "tag": "scam", "cases": ["case-043"]},
+  {"id": "cat-86", "name": "Start a Home-Based Business", "cluster": "Work, Benefits and Government", "subtopics": ["Rules where you live", "Names and licenses", "Taxes and costs"], "tag": "standard", "cases": []},
   {"id": "cat-73", "name": "Subscriptions and Memberships", "cluster": "Everyday Contracts and Services", "subtopics": ["Hard-to-cancel plans", "Renewal dates", "Refund rules"], "tag": "standard", "cases": ["case-044"]},
   {"id": "cat-74", "name": "Timeshare Pitches", "cluster": "Everyday Contracts and Services", "subtopics": ["Sales presentations", "Rescission windows", "Exit offers"], "tag": "legal", "cases": ["case-045"]},
   {"id": "cat-75", "name": "Moving Companies", "cluster": "Everyday Contracts and Services", "subtopics": ["Written estimates", "Moving paperwork", "Held belongings"], "tag": "legal", "cases": ["case-046"]},

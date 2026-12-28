@@ -2,6 +2,7 @@ acl_care | https://acl.gov/programs/support-caregivers/national-family-caregiver
 air259 | https://www.law.cornell.edu/cfr/text/14/259.5 | Cornell Law School | 14 CFR § 259.5 - Customer Service Plan
 air260 | https://www.law.cornell.edu/cfr/text/14/260.6 | Cornell Law School | 14 CFR § 260.6 - Refunding fare for flights cancelled or significantly delayed or changed by carriers
 air2602 | https://www.law.cornell.edu/cfr/text/14/260.2 | Cornell Law School | 14 CFR § 260.2 - Definitions
+bizopp | https://www.law.cornell.edu/cfr/text/16/437.2 | Cornell Law School | 16 CFR § 437.2 - The obligation to furnish written documents
 cf1149 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/ | CFPB | What is a power of attorney (POA)?
 cf1151 | https://www.consumerfinance.gov/ask-cfpb/my-family-member-signed-a-power-of-attorney-poa-but-when-i-took-it-to-the-bankcredit-union-i-was-told-the-poa-has-to-be-on-the-bankcredit-unions-form-what-can-i-do-en-1151/ | CFPB | My family member signed a power of attorney (POA) but when I took it to the bank/credit union, I was told the POA has to be on the bank/credit union's form. What can I do?
 cf1159 | https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-an-attorney-who-specializes-in-elder-law-en-1159/ | CFPB | How can I find an attorney who specializes in elder law?
@@ -85,8 +86,12 @@ inv_check | https://www.investor.gov/introduction-investing/getting-started/work
 inv_crypto | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-watch-out-fraudulent-digital-asset-and-crypto-trading-websites | Investor.gov | Investor Alert: Watch Out for Fraudulent Digital Asset and “Crypto” Trading Websites
 inv_flags | https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist | Investor.gov | Red Flags of Investment Fraud Checklist
 inv_vann | https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/variable-annuities | Investor.gov | Variable Annuities
+irs_509 | https://www.irs.gov/taxtopics/tc509 | IRS | Topic no. 509, Business use of home
 irs_dec | https://www.irs.gov/individuals/deceased-person | IRS | Deceased person
+irs_ein | https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number | IRS | Get an employer identification number
+irs_est | https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes | IRS | Estimated taxes
 irs_home | https://www.irs.gov/taxtopics/tc701 | IRS | Topic no. 701, Sale of your home
+irs_se | https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes | IRS | Self-employment tax
 irs_solar | https://www.irs.gov/credits-deductions/residential-clean-energy-credit | IRS | Residential Clean Energy Credit
 mag2 | https://www.law.cornell.edu/uscode/text/15/2302 | Cornell Law School | 15 U.S. Code § 2302 - Rules governing contents of warranties
 mag4 | https://www.law.cornell.edu/uscode/text/15/2308 | Cornell Law School | 15 U.S. Code § 2308 - Implied warranties
@@ -112,6 +117,7 @@ owbpa | https://www.law.cornell.edu/uscode/text/29/626 | Cornell Law School | 29
 r501 | https://www.law.cornell.edu/cfr/text/26/1.501(r)-6 | Cornell Law School | 26 CFR § 1.501(r)-6 - Billing and collection
 resc | https://www.law.cornell.edu/cfr/text/12/1026.23 | Cornell Law School | 12 CFR § 1026.23 - Right of rescission
 rosca | https://www.law.cornell.edu/uscode/text/15/8403 | Cornell Law School | 15 U.S. Code § 8403 - Negative option marketing on the Internet
+sba_start | https://www.usa.gov/start-business | USA.gov | How to start and fund your own business
 snap15 | https://www.law.cornell.edu/cfr/text/7/273.15 | Cornell Law School | 7 CFR § 273.15 - Fair hearings
 sol1 | https://www.consumerfinance.gov/archive/newsroom/consumer-advisory-steer-clear-of-costly-and-complex-loans-for-solar-energy-installation/ | CFPB | Consumer advisory on solar loans (2024, archived)
 ss506 | https://www.law.cornell.edu/cfr/text/20/404.506 | Cornell Law School | 20 CFR § 404.506 - When waiver may be applied and how to process the request

@@ -221,3 +221,29 @@ w: They keep your original papers.
 w: You're asked to pay USCIS by gift card, wire or payment app.
 w: Leaving the country, or applying for anything, before you've had advice. It could hurt your case.
 r: legal local
+@cat-86
+i: Start small. Check the rules where you live, know your costs, and don't pay anyone who promises you'll make money.
+s: I want to run a small business from my home. What rules, licenses and permits apply to my address?
+d: Write down what you'll sell, who will buy it, and what it costs you to make or do.
+d: Find a few paying customers before you spend much.
+d: Call your city or county planning office. Ask if your business is allowed at your home.
+d: Rent, or have an HOA? Read your lease or HOA rules before you start.
+d: Call your home insurance company. Ask what isn't covered once you run a business there.
+d: Keep business money apart from your own. Save every receipt.
+a: Do I need a license or permit for this work at this address?
+a: Are there limits on customers, signs, parking, deliveries or noise?
+a: If a customer gets hurt at my home, am I covered?
+a: What taxes will I owe, and when do I pay them?
+f: sba_start | The Small Business Administration can help you plan, and offers free or low-cost advice. | The SBA provides free or low-cost counseling and training
+f: sba_start | There are no federal grants for starting a business. Watch out for anyone who says they can get you one. | There are no federal grants for starting a business
+f: irs_ein | A federal tax ID number (EIN) is free from the IRS. You never have to pay for one. | You never have to pay a fee for an EIN
+f: irs_se | You must file and pay self-employment tax if you clear $400 or more in a year. | Your net earnings from self-employment (excluding church employee income) were $400 or more
+f: irs_est | You generally have to pay tax during the year if you expect to owe $1,000 or more. | generally have to make estimated tax payments if they expect to owe tax of $1,000 or more
+f: irs_509 | You may be able to deduct part of your home costs. In most cases, that space must be used only for business, and regularly. | you can't deduct business expenses for any part of your home that you use both for personal and business purposes
+f: bizopp | If a company sells you a business opportunity covered by the federal rule, it must give you key facts in writing at least 7 days before you sign or pay. | in writing at least seven calendar days before the earlier of the time that the prospective purchaser
+w: You have to pay first for a kit, training or a list of customers.
+w: Someone promises how much you'll earn, or says it takes no work.
+w: You earn more by signing up other people than by selling anything.
+w: A letter or website charges you for something the government gives away free.
+v: Business names, licenses, sales tax and food rules are different in every state and city.
+r: sba ftc

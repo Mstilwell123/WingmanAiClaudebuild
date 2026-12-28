@@ -20,6 +20,11 @@
    "org": "Cornell Law School",
    "title": "14 CFR § 260.2 - Definitions"
   },
+  "bizopp": {
+   "url": "https://www.law.cornell.edu/cfr/text/16/437.2",
+   "org": "Cornell Law School",
+   "title": "16 CFR § 437.2 - The obligation to furnish written documents"
+  },
   "cf1149": {
    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/",
    "org": "CFPB",
@@ -435,15 +440,35 @@
    "org": "Investor.gov",
    "title": "Variable Annuities"
   },
+  "irs_509": {
+   "url": "https://www.irs.gov/taxtopics/tc509",
+   "org": "IRS",
+   "title": "Topic no. 509, Business use of home"
+  },
   "irs_dec": {
    "url": "https://www.irs.gov/individuals/deceased-person",
    "org": "IRS",
    "title": "Deceased person"
   },
+  "irs_ein": {
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "org": "IRS",
+   "title": "Get an employer identification number"
+  },
+  "irs_est": {
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes",
+   "org": "IRS",
+   "title": "Estimated taxes"
+  },
   "irs_home": {
    "url": "https://www.irs.gov/taxtopics/tc701",
    "org": "IRS",
    "title": "Topic no. 701, Sale of your home"
+  },
+  "irs_se": {
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+   "org": "IRS",
+   "title": "Self-employment tax"
   },
   "irs_solar": {
    "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
@@ -569,6 +594,11 @@
    "url": "https://www.law.cornell.edu/uscode/text/15/8403",
    "org": "Cornell Law School",
    "title": "15 U.S. Code § 8403 - Negative option marketing on the Internet"
+  },
+  "sba_start": {
+   "url": "https://www.usa.gov/start-business",
+   "org": "USA.gov",
+   "title": "How to start and fund your own business"
   },
   "snap15": {
    "url": "https://www.law.cornell.edu/cfr/text/7/273.15",
@@ -5633,6 +5663,93 @@
     "local"
    ],
    "varies": "Rules about recording sound and video of other people depend on your state."
+  },
+  "cat-86": {
+   "intro": "Start small. Check the rules where you live, know your costs, and don't pay anyone who promises you'll make money.",
+   "say": "I want to run a small business from my home. What rules, licenses and permits apply to my address?",
+   "do": [
+    {
+     "text": "Write down what you'll sell, who will buy it, and what it costs you to make or do."
+    },
+    {
+     "text": "Find a few paying customers before you spend much."
+    },
+    {
+     "text": "Call your city or county planning office. Ask if your business is allowed at your home."
+    },
+    {
+     "text": "Rent, or have an HOA? Read your lease or HOA rules before you start."
+    },
+    {
+     "text": "Call your home insurance company. Ask what isn't covered once you run a business there."
+    },
+    {
+     "text": "Keep business money apart from your own. Save every receipt."
+    }
+   ],
+   "ask": [
+    {
+     "text": "Do I need a license or permit for this work at this address?"
+    },
+    {
+     "text": "Are there limits on customers, signs, parking, deliveries or noise?"
+    },
+    {
+     "text": "If a customer gets hurt at my home, am I covered?"
+    },
+    {
+     "text": "What taxes will I owe, and when do I pay them?"
+    }
+   ],
+   "facts": [
+    {
+     "text": "The Small Business Administration can help you plan, and offers free or low-cost advice.",
+     "source": "sba_start"
+    },
+    {
+     "text": "There are no federal grants for starting a business. Watch out for anyone who says they can get you one.",
+     "source": "sba_start"
+    },
+    {
+     "text": "A federal tax ID number (EIN) is free from the IRS. You never have to pay for one.",
+     "source": "irs_ein"
+    },
+    {
+     "text": "You must file and pay self-employment tax if you clear $400 or more in a year.",
+     "source": "irs_se"
+    },
+    {
+     "text": "You generally have to pay tax during the year if you expect to owe $1,000 or more.",
+     "source": "irs_est"
+    },
+    {
+     "text": "You may be able to deduct part of your home costs. In most cases, that space must be used only for business, and regularly.",
+     "source": "irs_509"
+    },
+    {
+     "text": "If a company sells you a business opportunity covered by the federal rule, it must give you key facts in writing at least 7 days before you sign or pay.",
+     "source": "bizopp"
+    }
+   ],
+   "watch": [
+    {
+     "text": "You have to pay first for a kit, training or a list of customers."
+    },
+    {
+     "text": "Someone promises how much you'll earn, or says it takes no work."
+    },
+    {
+     "text": "You earn more by signing up other people than by selling anything."
+    },
+    {
+     "text": "A letter or website charges you for something the government gives away free."
+    }
+   ],
+   "routes": [
+    "sba",
+    "ftc"
+   ],
+   "varies": "Business names, licenses, sales tax and food rules are different in every state and city."
   }
  }
 }

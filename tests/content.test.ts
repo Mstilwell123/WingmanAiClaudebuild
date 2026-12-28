@@ -23,9 +23,9 @@ const src = (d = 'src'): string[] => readdirSync(d, { withFileTypes: true }).fla
 const code = src().map((f) => readFileSync(f, 'utf8')).join('\n')
 
 describe('categories', () => {
-  it('TF-8: 85 categories, and every one has finished content', () => {
-    expect(categories).toHaveLength(85)
-    expect(new Set(categories.map((c) => c.id)).size).toBe(85)
+  it('TF-8: 86 categories, and every one has finished content', () => {
+    expect(categories).toHaveLength(86)
+    expect(new Set(categories.map((c) => c.id)).size).toBe(86)
     const built = ['cat-01', 'cat-85', ...Object.keys(scamTopics), ...Object.keys(guides)]
     expect(built.sort()).toEqual(categories.map((c) => c.id).sort())
   })
@@ -40,7 +40,7 @@ describe('categories', () => {
     expect(homeCards).toHaveLength(6)
     expect(homeCards.every((c) => c.rows.length <= 3)).toBe(true)
   })
-  it.each([['medical', 'cat-01'], ['accident', 'cat-85'], ['IRS called', 'cat-19'], ['free living trust seminar', 'cat-15']])('search "%s" finds %s first', (q, id) => {
+  it.each([['medical', 'cat-01'], ['accident', 'cat-85'], ['IRS called', 'cat-19'], ['free living trust seminar', 'cat-15'], ['start a home-based business', 'cat-86'], ['how to start a business from home', 'cat-86']])('search "%s" finds %s first', (q, id) => {
     expect(searchCategories(q)[0]?.id).toBe(id)
   })
   it('TF-4 / CA-1: subtopics in order', () => {
@@ -57,9 +57,9 @@ describe('content rules', () => {
     }
     expect(Object.keys(scamTopics).sort()).toEqual(['cat-19', 'cat-20', 'cat-21', 'cat-22', 'cat-23', 'cat-24'])
   })
-  it('77 guides are complete, sourced where they state a fact, and match content/', () => {
+  it('78 guides are complete, sourced where they state a fact, and match content/', () => {
     expect(readFileSync('src/data/guides.json', 'utf8'), 'run npm run content').toBe(build())
-    expect(Object.keys(guides)).toHaveLength(77)
+    expect(Object.keys(guides)).toHaveLength(78)
     for (const [id, g] of Object.entries(guides)) {
       expect(g.intro && g.say, id).toBeTruthy()
       expect(g.do.length >= 3 && g.ask.length >= 2 && g.watch.length >= 2, id).toBe(true)

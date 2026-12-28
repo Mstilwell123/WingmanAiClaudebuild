@@ -230,3 +230,32 @@ https://selfhelp.courts.ca.gov/probate/formal-probate | CA probate fee | Typical
 https://selfhelp.courts.ca.gov/probate/formal-probate | CA fees by law | The fees for a lawyer are set by law and are based generally on a percentage of the total value of the estate.
 https://selfhelp.courts.ca.gov/hire-lawyer | CA lawyer referral phone | 1-866-442-2529 (toll free in California)
 https://oag.ca.gov/consumers/general/living_trust_scams | CA not everyone needs a trust | Not everyone needs a living trust.
+https://sos.oregon.gov/business/documents/business-guides/start-business-guide.pdf | OR home zoning | Your local city or county planning offices will be able to provide you with this information
+https://sos.oregon.gov/business/documents/business-guides/start-business-guide.pdf | OR license directory | It includes some city licenses, but not all
+https://sos.oregon.gov/business/documents/business-guides/start-business-guide.pdf | OR name words | if there are words that suggest additional owners, such as "company" or "associates", the business name must be registered
+https://sos.oregon.gov/business/documents/business-guides/start-business-guide.pdf | OR name fee | non-refundable processing fee of $50 to the Corporation Division
+https://www.oregonlegislature.gov/bills_laws/ors/ors648.html | OR name renewal | within 30 days before the second anniversary
+https://sos.oregon.gov/business/documents/business-guides/start-business-guide.pdf | OR LLC fee | non-refundable processing fee of $100 to the Corporation Division
+https://sos.oregon.gov/business/documents/business-guides/start-business-guide.pdf | OR sales tax | Oregon does not have a state sales tax
+https://sos.oregon.gov/business/Documents/business-registry-forms/abn-new.pdf | OR name is not ownership | someone else may hold a prior right to that name
+https://sos.oregon.gov/business/Documents/business-registry-forms/abn-new.pdf | OR phone | (503) 986-2200
+https://www.oregonlegislature.gov/bills_laws/ors/ors616.html | OR home food | The foods prepared at the food establishment for public distribution are packaged and not potentially hazardous
+https://www.oregonlegislature.gov/bills_laws/ors/ors616.html | OR home food training | has successfully completed a food handler training program
+https://www.oregonlegislature.gov/bills_laws/ors/ors616.html | OR home food limit | do not exceed $50,000, adjusted annually for inflation
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA zoning | Your operating address determines zoning, taxes, and regulations.
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA DBA surname | A sole proprietorship doing business under a name not containing the owner’s surname
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA DBA 40 days | You must file for your DBA within the first 40 days of operating your business
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA DBA fees | Fees and documentation requirements are determined by the county or city
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA sole owner filing | Business entity filing is not necessary for sole proprietors
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA personal liability | you can be held personally liable for the debts and obligations of the business
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA home insurance | you can also add coverage to your homeowner’s insurance as a rider
+https://calosba.ca.gov/for-small-businesses-and-non-profits/set-up-your-business-in-california/ | CA advisers | Getting coaching from a business advisor in our small business center network
+https://cdtfa.ca.gov/industry/home-based-businesses/getting-started.htm | CA three sales | make three or more sales in a 12-month period, you generally are required to hold a seller's permit
+https://cdtfa.ca.gov/industry/home-based-businesses/getting-started.htm | CA marketplace | you are not required to be registered with CDTFA for a seller's permit
+https://cdtfa.ca.gov/industry/home-based-businesses/getting-started.htm | CA services | if your business provides only services rather than selling tangible goods, sales and use taxes would not apply
+https://cdtfa.ca.gov/industry/home-based-businesses/getting-started.htm | CA phone | 1-800-400-7115
+https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html | CA LLC tax | must pay an annual tax of $800
+https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html | CA LLC until cancelled | even if you are not conducting business, until you cancel your LLC
+https://calosba.ca.gov/wp-content/uploads/BQSG_COTTAGE-FOOD-OPERATIONS.pdf | CA home food | CFOs must annually register with their local environmental health agency
+https://calosba.ca.gov/wp-content/uploads/BQSG_COTTAGE-FOOD-OPERATIONS.pdf | CA home food permit | obtain an annual permit from their local environmental health
+https://calosba.ca.gov/wp-content/uploads/BQSG_COTTAGE-FOOD-OPERATIONS.pdf | CA approved foods | produce and sell approved non-hazardous foods

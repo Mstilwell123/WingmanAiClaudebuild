@@ -77,16 +77,18 @@ export function Camera({ i, update, reload }: Pick<PartProps, 'i' | 'update' | '
     setStep(step + 1)
   }
   return (
-    <section ref={box} aria-label="Walkaround video">
+    <section ref={box} style={{ scrollMarginTop: 76 }} aria-label="Walkaround video">
       <div className="camera" hidden={!on}>
         <video ref={view} muted playsInline aria-label="Camera view" />
         <div className="step" aria-live="polite">{step < 0 ? <><p>Say this out loud now:</p><p className="say">"{recordingNotice}"</p></> : s ? <><p><strong>{step + 1} of {sceneSteps.length}: {s.title}</strong></p><p>{s.hint}</p></> : <p><strong>That's everything.</strong> Tap Stop and save.</p>}</div>
       </div>
       {on ? <>
         <p style={{ marginTop: 8 }}><strong>● {sound ? "I'm recording video and sound." : 'Recording video, no sound.'} {Math.floor(secs / 60)}:{String(secs % 60).padStart(2, '0')}</strong> Stops by itself at 1:30.</p>
-        {step < 0 && <button className="btn" onClick={() => setStep(0)}>I said it, next</button>}
-        {sound && <button className="btn second" onClick={soundOff}>Turn sound off</button>}
-        {s && <div className="row"><button className="btn" onClick={() => next(true)}>Got it, next</button><button className="btn second" onClick={() => next(false)}>Skip</button></div>}
+        <div className="row" style={{ marginBottom: 8 }}>
+          {step < 0 && <button className="btn" onClick={() => setStep(0)}>I said it, next</button>}
+          {s && <><button className="btn" onClick={() => next(true)}>Got it, next</button><button className="btn second" onClick={() => next(false)}>Skip</button></>}
+          {sound && <button className="btn second" onClick={soundOff}>Turn sound off</button>}
+        </div>
         <button className="btn big" onClick={stop}>Stop and save</button>
       </> : <div className="stack">
         <button className="btn big" onClick={() => start(true)}>Start video with sound</button>

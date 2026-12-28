@@ -6,6 +6,15 @@ const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR
 const H = (p: Page, name: string | RegExp) => expect(p.getByRole('heading', { level: 1, name })).toBeVisible()
 
 const scan = async (p: Page) => expect((await new AxeBuilder({ page: p }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations).toEqual([])
+/** While filming, the words on screen and every button are clear of the header and bottom bar. */
+const inView = async (p: Page, words: string) => {
+  const top = (await p.locator('header').boundingBox())!, bar = (await p.locator('.bar').boundingBox())!
+  for (const l of [p.getByText(words), p.getByRole('button', { name: 'Turn sound off' }), p.getByRole('button', { name: 'Stop and save' })]) {
+    const b = (await l.boundingBox())!
+    expect(b.y).toBeGreaterThanOrEqual(top.y + top.height)
+    expect(b.y + b.height).toBeLessThanOrEqual(bar.y)
+  }
+}
 const hasAudio = (p: Page) => p.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
   const buf = await (await fetch(v.src)).arrayBuffer()
   return new AudioContext().decodeAudioData(buf).then((b) => b.getChannelData(0).some((x) => Math.abs(x) > 0.01), () => false)
@@ -126,24 +135,18 @@ test('accident: whole flow, silent video, packet, delete, nothing uploaded', asy
   await H(page, 'Car accident')
   await expect(page.getByText('Saved on this device')).toHaveCount(0)
 })
-test('video with sound: spoken notice first, sound saved, packet says so', async ({ page }) => {
+for (const height of [844, 667]) test(`video with sound (${height} tall): spoken notice first, sound saved`, async ({ page }) => {
+  await page.setViewportSize({ width: 375, height })
   await toScene(page)
   await page.getByRole('button', { name: 'Start video with sound' }).click()
   await expect(page.getByText('Say this out loud now:')).toBeVisible()
   await expect(page.getByText(/● I'm recording video and sound/)).toBeVisible()
-  for (const size of [{ width: 390, height: 844 }, { width: 375, height: 667 }]) {
-    await page.setViewportSize(size)
-    const bar = (await page.locator('.bar').boundingBox())!.y
-    for (const name of ['Turn sound off', 'Stop and save']) {
-      const b = (await page.getByRole('button', { name }).boundingBox())!
-      expect(b.y).toBeGreaterThan(0)
-      expect(b.y + b.height).toBeLessThanOrEqual(bar)
-    }
-  }
+  await inView(page, 'Say this out loud now:')
   await scan(page)
   await page.waitForTimeout(3000)
   await page.getByRole('button', { name: 'I said it, next' }).click()
   await expect(page.getByText(/1 of 7/)).toBeVisible()
+  await inView(page, '1 of 7: Wide view of the scene')
   await page.getByRole('button', { name: 'Stop and save' }).click()
   await expect(page.getByText(/Walkaround, with sound/)).toBeVisible()
   expect(await hasAudio(page)).toBe(true)

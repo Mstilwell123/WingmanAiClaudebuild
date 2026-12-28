@@ -16,6 +16,14 @@ export const clearListenMsg = () => { if (state.msg) set({ msg: '' }) }
 
 let finish: ((why?: string) => Promise<void>) | undefined
 let starting = false
+let meter: AnalyserNode | undefined
+/** How loud the room is right now, 0 to 1. Shows people the microphone really hears them. */
+export function listenLevel(): number {
+  if (!meter) return 0
+  const d = new Uint8Array(meter.fftSize)
+  meter.getByteTimeDomainData(d)
+  return Math.min(1, Math.sqrt(d.reduce((t, x) => t + ((x - 128) / 128) ** 2, 0) / d.length) * 5)
+}
 /** Runs across pages, so people can read any advice while it listens. */
 export const stopListening = async (why?: string) => { await finish?.(why) }
 onFlush(() => stopListening())
@@ -25,6 +33,8 @@ export async function startListening(title: string) {
   if (starting || finish) return
   starting = true
   set({ msg: '' })
+  let ctx: AudioContext | undefined
+  try { ctx = new AudioContext(); void ctx.resume() } catch { /* no moving bars */ } // must start inside the tap
   try {
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return set({ msg: 'Listening is not available in this browser. Take notes on paper instead.' })
     let stream: MediaStream
@@ -36,6 +46,7 @@ export async function startListening(title: string) {
     try { rec = new MediaRecorder(stream, { ...(type && { mimeType: type }), audioBitsPerSecond: 48_000 }); rec.start(1000) } catch { release(); return set({ msg: 'Listening did not start. Take notes on paper instead.' }) }
     const id = db.uid(), at = db.now(), mime = rec.mimeType || type || 'audio/webm', began = Date.now()
     const chunks: Blob[] = []
+    try { if (ctx) { meter = ctx.createAnalyser(); meter.fftSize = 4096; ctx.createMediaStreamSource(stream).connect(meter) } } catch { meter = undefined } // only for the moving bars
     let reason: string | undefined
     let lock: WakeLockSentinel | undefined
     let last: Promise<unknown> = Promise.resolve()
@@ -51,6 +62,8 @@ export async function startListening(title: string) {
     const saved = new Promise<void>((ok) => {
       rec.onstop = async () => {
         clearInterval(tick)
+        meter = undefined
+        void ctx?.close().catch(() => {})
         release()
         void lock?.release().catch(() => {})
         let msg = reason ?? 'Saved on this device.'
@@ -64,5 +77,5 @@ export async function startListening(title: string) {
     stream.getAudioTracks()[0]?.addEventListener('ended', () => void stopListening('The microphone was interrupted. What you had is saved.'))
     set({ on: true, title, secs: 0 })
     void navigator.wakeLock?.request('screen').then((l) => { if (rec.state === 'inactive') void l.release(); else lock = l }).catch(() => {}) // a sleeping screen would stop it
-  } finally { starting = false }
+  } finally { starting = false; if (!finish) void ctx?.close().catch(() => {}) }
 }

@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { GENERAL_LINE } from '../data/copy'
 import { attorney, listenWords, people, type ListenKind } from '../data/listen'
 import * as db from '../lib/db'
 import type { Media } from '../lib/db'
-import { clearListenMsg, startListening, stopListening, TALKS, useListening } from '../lib/listen'
+import { clearListenMsg, listenLevel, startListening, stopListening, TALKS, useListening } from '../lib/listen'
 import { when } from '../lib/packet'
 import { Link } from '../lib/router'
 import { Page, RouteCard } from '../ui'
@@ -17,13 +17,39 @@ export function ListenStrip() {
   return (
     <section className="listening" aria-label="Listening now"><div>
       <strong><i aria-hidden="true" />Listening <span role="timer" aria-live="off">{clock(l.secs)}</span></strong>
-      <button className="btn" onClick={() => stopListening()}>Stop and save</button>
+      <button className="btn hot" onClick={() => stopListening()}>Stop and save</button>
     </div></section>
   )
 }
 
+/** Real sound level, newest on the right. */
+function Wave() {
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const levels = Array<number>(24).fill(0)
+    const t = setInterval(() => {
+      levels.push(listenLevel()); levels.shift()
+      ;[...(box.current?.children ?? [])].forEach((b, n) => { (b as HTMLElement).style.transform = `scaleY(${Math.max(0.08, levels[n]!)})` })
+    }, 100)
+    return () => clearInterval(t)
+  }, [])
+  return <div className="wave" ref={box} aria-hidden="true">{Array.from({ length: 24 }, (_, n) => <i key={n} />)}</div>
+}
+/** One thing to say at a time, taken from the topic's own questions. */
+function Next({ lines, ask }: { lines: string[]; ask: boolean }) {
+  const [n, setN] = useState(0)
+  const line = lines[n % lines.length]!
+  return <div className="next"><p>{ask ? 'Ask this next' : 'You can say'}</p><p className="say" aria-live="polite">{ask ? line : `"${line}"`}</p>
+    {lines.length > 1 && <button className="btn" onClick={() => setN(n + 1)}>Next question</button>}</div>
+}
+
+export function MicLink() {
+  return <Link className="mic" to="/listen"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" /><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" /></svg></span>Tap to listen</Link>
+}
+export const People = () => <ul className="people">{people.map((p) => <li key={p.name}><Link className="btn" to={p.to}>{p.name}</Link></li>)}</ul>
+
 /** Sits at the top of each topic, so listening comes first and that topic's advice stays below it. */
-export function ListenCard({ title, kind = 'ask' }: { title: string; kind?: ListenKind }) {
+export function ListenCard({ title, kind = 'ask', lines = [] }: { title: string; kind?: ListenKind; lines?: string[] }) {
   const l = useListening()
   const [no, setNo] = useState(false)
   const w = listenWords[kind]
@@ -31,19 +57,21 @@ export function ListenCard({ title, kind = 'ask' }: { title: string; kind?: List
   return (
     <section className="card listen" aria-label="Listen">
       {l.on ? <>
-        <h2>● I'm listening</h2>
+        <h2>I'm listening</h2>
+        <p className="clock" aria-hidden="true">{clock(l.secs)}</p><Wave />
         <p>{kind === 'note' ? 'Say:' : "Say this now, so it's on the recording:"}</p><p className="say">{kind === 'note' ? w.during : `"${w.during}"`}</p>
-        <p>Your questions and tips are below. Keep the app open and the screen on. Leaving the app stops and saves it.</p>
+        {lines.length > 0 && <Next lines={lines} ask={kind === 'ask'} />}
+        <p>More tips are below. Keep the app open and the screen on. Leaving the app stops and saves it.</p>
         {kind === 'ask' && <p>If someone new joins, tell them. If anyone says no, tap Stop and save.</p>}
       </> : no ? <>
         <h2>That's okay. Don't record.</h2>
         <p>You can say:</p><p className="say">"No problem. Could you write down the main points for me?"</p>
         <button className="btn second" onClick={() => setNo(false)}>Go back</button>
       </> : <>
-        <h2>{kind === 'note' ? 'Record what happened' : 'Listen with me'}</h2>
+        <h2>{kind === 'note' ? 'Record what happened' : kind === 'tell' ? 'Record the stop' : 'Before I listen'}</h2>
         <p>{w.lead}</p><p className="say">{kind === 'note' ? w.first : `"${w.first}"`}</p>
         <div className="stack">
-          <button className="btn big" onClick={() => startListening(title)}>{w.button}</button>
+          <button className="btn big hot" onClick={() => startListening(title)}>{w.button}</button>
           {kind === 'ask' && <button className="btn second" onClick={() => { clearListenMsg(); setNo(true) }}>They said no</button>}
         </div>
         <p className="saved">{w.rule}</p>
@@ -57,7 +85,7 @@ export function ListenCard({ title, kind = 'ask' }: { title: string; kind?: List
 export function ListenPage({ who }: { who?: string }) {
   if (who === 'attorney') return (
     <Page title="Meeting an attorney" back={{ to: '/listen', label: 'Listen' }} line={GENERAL_LINE}>
-      <ListenCard title="Attorney" />
+      <ListenCard title="Attorney" lines={attorney.ask} />
       <p>{attorney.intro}</p>
       <h2>Questions to ask</h2><ul className="list">{attorney.ask.map((x) => <li key={x}>{x}</li>)}</ul>
       <h2>Watch for these</h2><ul className="list">{attorney.watch.map((x) => <li key={x}>{x}</li>)}</ul>
@@ -66,10 +94,10 @@ export function ListenPage({ who }: { who?: string }) {
     </Page>
   )
   return (
-    <Page title="Who are you talking to?" back={{ to: '/', label: 'Home' }} line={GENERAL_LINE}>
-      <ul className="people">{people.map((p) => <li key={p.name}><Link className="btn second" to={p.to}>{p.name}</Link></li>)}</ul>
-      <h2>Someone else</h2>
+    <Page title="Listen with me" back={{ to: '/', label: 'Home' }} line={GENERAL_LINE}>
       <ListenCard title="Conversation" />
+      <h2>Pick a person for better questions</h2>
+      <People />
       <Recordings />
       <details className="card" style={{ marginTop: 20 }}><summary><strong>Open this with your voice (iPhone)</strong></summary>
         <ol className="list"><li>Open the Shortcuts app and tap the plus sign.</li><li>Add the action called Open URLs.</li><li>Type this address: <strong style={{ overflowWrap: 'anywhere' }}>{location.origin}/listen</strong></li><li>Name the shortcut Wingman and save it.</li></ol>

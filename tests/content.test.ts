@@ -95,7 +95,7 @@ describe('content rules', () => {
 describe('design', () => {
   const css = readFileSync('src/styles.css', 'utf8')
   it('TF-2: only palette colors', () => {
-    const ok = ['#3b6fd4', '#8cc4fb', '#ffffff', '#f6f9fe', '#26324a', '#dbe6f5']
+    const ok = ['#1f55d6', '#d63f1c', '#ff9c80', '#ffffff', '#eaf1ff', '#14213d', '#c9d8f7']
     expect([...new Set(css.match(/#[0-9a-f]{6}\b/gi))].sort()).toEqual([...ok].sort())
   })
   it('TF-7: nothing under 14 px', () => {

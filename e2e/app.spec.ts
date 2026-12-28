@@ -188,8 +188,9 @@ test('listen: ask first, keeps going across pages, save, play, delete; nothing u
   const sent: string[] = []
   page.on('request', (r) => { if (r.method() !== 'GET' || !/^(http:\/\/localhost:4173|blob:|data:)/.test(r.url())) sent.push(r.url()) })
   await page.goto('/')
-  await page.getByRole('link', { name: 'Listen with me' }).click()
-  await H(page, 'Who are you talking to?')
+  await expect(page.getByRole('link', { name: 'Tap to listen' })).toBeInViewport({ ratio: 1 })
+  await page.getByRole('link', { name: 'Tap to listen' }).click()
+  await H(page, 'Listen with me')
   await page.getByRole('link', { name: 'Doctor', exact: true }).click()
   await H(page, 'Doctor visit')
   await page.getByRole('button', { name: 'They said no' }).click()
@@ -200,6 +201,10 @@ test('listen: ask first, keeps going across pages, save, play, delete; nothing u
   await expect(page.getByText(/Is that okay with everyone/)).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Questions to ask' })).toBeVisible()
   await scan(page)
+  await expect(page.locator('.next')).toContainText('What is this test for')
+  await page.getByRole('button', { name: 'Next question' }).click()
+  await expect(page.locator('.next')).toContainText('Why do I need this treatment?')
+  await expect.poll(() => page.locator('.wave i').evaluateAll((b) => b.some((x) => x.getBoundingClientRect().height > 12))).toBe(true) // the bars follow real sound
   await page.getByRole('link', { name: 'Home', exact: true }).click()
   await expect(page.getByRole('timer')).toHaveText(/0:0[2-9]/)
   await page.evaluate(() => scrollTo(0, 9999))
@@ -230,7 +235,7 @@ test('listen: right words for police, scam calls and an attorney', async ({ page
   await expect(page.getByRole('button', { name: 'Start a voice note' })).toBeVisible()
   await page.goto('/listen/attorney')
   await begin(page)
-  await expect(page.getByText('What deadlines do I have?')).toBeVisible()
+  await expect(page.getByRole('listitem').filter({ hasText: 'What deadlines do I have?' })).toBeVisible()
 })
 test('listen: a dark screen, a phone call or a video saves it first', async ({ page }) => {
   await page.goto('/listen')

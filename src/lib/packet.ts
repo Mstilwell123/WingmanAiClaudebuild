@@ -22,7 +22,7 @@ export function packetHtml(i: Incident, media: Media[], photos: Record<string, s
     ? `<figure><img src="${esc(photos[m.id]!)}" alt="${esc(stepTitle(m.step))}"><figcaption>${esc(stepTitle(m.step))}, saved ${esc(when(m.at))}</figcaption></figure>`
     : `<p>Separate file: ${esc(mediaName(m, n))}${m.kind === 'video' ? (m.sound ? ', with sound' : ', no sound') : ''}, saved ${esc(when(m.at))}</p>`
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Accident packet</title><style>
-body{font:16px/1.5 system-ui,sans-serif;color:#26324a;max-width:800px;margin:0 auto;padding:16px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #dbe6f5;padding:8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}img{max-width:100%;max-height:600px}figure{margin:16px 0;break-inside:avoid}
+body{font:16px/1.5 system-ui,sans-serif;color:#14213d;max-width:800px;margin:0 auto;padding:16px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #c9d8f7;padding:8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}img{max-width:100%;max-height:600px}figure{margin:16px 0;break-inside:avoid}
 </style></head><body><h1>Accident packet</h1><p>Record started ${esc(when(i.createdAt))}. Last updated ${esc(when(i.updatedAt))}.</p><p>${esc(ACCIDENT_LINE)}</p>
 <p>Times are when each item was saved on the phone.</p>
 ${table('Details', [loc, ...details].filter(Boolean))}${table('Notes from the scene', i.notes.map((n) => row(kinds[n.kind], n.text, n.at)))}

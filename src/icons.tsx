@@ -30,3 +30,12 @@ const art = {
 export type IconName = keyof typeof art
 export const hasIcon = (n: string): n is IconName => n in art
 export const Icon = ({ name }: { name: IconName }) => <svg className="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">{art[name]}</svg>
+/** The Wingman mark: a bigger person with a wing over a smaller one. */
+export const Logo = () => (
+  <svg className="logo" aria-hidden="true" viewBox="8 6 192 182">
+    <circle cx="58" cy="35" r="26" fill="currentColor"/>
+    <path d="M12 184v-66c0-32 17-49 47-49 74 0 122 33 135 101-12-9-23-11-34-7-3-15-12-24-26-26-6-19-17-29-33-29-23 0-36 15-36 38v38z" fill="currentColor"/>
+    <circle cx="107" cy="135" r="17" fill="var(--ring)"/>
+    <path d="M79 184c0-20 10-29 28-29s28 9 28 29z" fill="var(--ring)"/>
+  </svg>
+)

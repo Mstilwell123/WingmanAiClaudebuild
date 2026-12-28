@@ -105,3 +105,5 @@ main.home>h1{background:var(--header);color:var(--card);text-align:center;margin
 .hear{background:var(--header);color:var(--card);margin:0 -18px 18px;padding:18px 18px 22px;text-align:center;border-radius:0 0 50% 50%/0 0 30px 30px}
 .hear .wave{max-width:300px;margin:8px auto}.hear .wave i{background:var(--ring)}.hear .clock{font-size:2rem}
 .next .say{font-size:1.6875rem;line-height:1.15;letter-spacing:-.01em;margin-bottom:14px}.next .btn{width:100%;background:var(--card);color:var(--header)}
+.logo{width:46px;height:44px;flex:none}header .tools{margin-left:auto}
+header .name{font-size:27px;letter-spacing:-.035em}.name small{font-size:16px;font-weight:700;letter-spacing:0;color:var(--ring);margin-left:4px}

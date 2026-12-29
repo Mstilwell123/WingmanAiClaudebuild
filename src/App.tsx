@@ -49,7 +49,8 @@ export function App() {
   usePageChange(path)
   return (
     <>
-      <header><div>{topic === 'WingmanAI' ? <><Logo /><div className="brand"><span className="topic name">Wingman<small>AI</small></span><span className="motto">Listen. Ask. Decide.</span></div></> : <span className="topic">{topic}</span>}<div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{bar !== 'scam' && <Link to="/">Home</Link>}</div></div></header>
+      <header><div>{topic === 'WingmanAI' ? <><Logo /><span className="topic name">Wingman<small>AI</small></span></> : <span className="topic">{topic}</span>}<div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{bar !== 'scam' && <Link to="/">Home</Link>}</div></div></header>
+      {topic === 'WingmanAI' && <p className="motto">Personal coach for <strong>big decisions</strong></p>}
       <ListenStrip />
       <p className="preview">Preview for testing. Content is awaiting legal review.</p>
       <Guard key={path}>{page}</Guard>

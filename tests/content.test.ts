@@ -153,7 +153,7 @@ describe('design', () => {
   it('every person on the home screen has a picture', () => { for (const p of people) expect(hasIcon(p.name), p.name).toBe(true) })
   const css = readFileSync('src/styles.css', 'utf8')
   it('TF-2: only palette colors', () => {
-    const ok = ['#081c4a', '#f6b21b', '#ffd257', '#fff0c7', '#ffffff', '#e1ebfc', '#0f1d3a', '#cfdcf2']
+    const ok = ['#03143f', '#f6b21b', '#ffd257', '#fff0c7', '#ffffff', '#e1ebfc', '#0f1d3a', '#cfdcf2']
     expect([...new Set(css.match(/#[0-9a-f]{6}\b/gi))].sort()).toEqual([...ok].sort())
   })
   it('TF-7: nothing under 14 px', () => {

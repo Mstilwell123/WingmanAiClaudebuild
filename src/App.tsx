@@ -1,7 +1,8 @@
 import { Component, type ReactNode } from 'react'
 import { categoryById } from './data/categories'
 import { Link, usePageChange, usePath } from './lib/router'
-import { Icon, Logo } from './icons'
+import { Icon } from './icons'
+import logo from './logo.webp'
 import { CallButton, Page } from './ui'
 import { CategoryPage, Home } from './pages/Home'
 import { Check } from './pages/Check'
@@ -49,7 +50,7 @@ export function App() {
   usePageChange(path)
   return (
     <>
-      <header><div>{topic === 'WingmanAI' ? <><Logo /><span className="topic name">Wingman<small>AI</small></span></> : <span className="topic">{topic}</span>}<div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{bar !== 'scam' && <Link to="/">Home</Link>}</div></div></header>
+      <header><div>{topic === 'WingmanAI' ? <><img className="logo" src={logo} alt="" width="372" height="252" /><span className="topic name">Wingman<small>AI</small></span></> : <span className="topic">{topic}</span>}<div className="tools"><Link to="/settings" aria-label={code ? `State: ${states[code]}. Change` : 'State: not set. Choose'}>State{code && `: ${code}`}</Link>{bar !== 'scam' && <Link to="/">Home</Link>}</div></div></header>
       {topic === 'WingmanAI' && <p className="motto">Personal coach for <strong>big decisions</strong></p>}
       <ListenStrip />
       <p className="preview">Preview for testing. Content is awaiting legal review.</p>

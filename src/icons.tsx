@@ -30,30 +30,3 @@ const art = {
 export type IconName = keyof typeof art
 export const hasIcon = (n: string): n is IconName => n in art
 export const Icon = ({ name }: { name: IconName }) => <svg className="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">{art[name]}</svg>
-/** The Wingman mark: a bigger silver person with a wing over a smaller gold one, ringed in gold. */
-export const Logo = () => (
-  <svg className="logo" aria-hidden="true" viewBox="553 33 695 484">
-    <defs>
-    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stopColor="#ffffff"/>
-    <stop offset="1" stopColor="#b4c0d3"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stopColor="#ffd257"/>
-    <stop offset="1" stopColor="#f2a50c"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stopColor="#ffd257"/>
-    <stop offset=".45" stopColor="#ffe9a8"/>
-    <stop offset="1" stopColor="#f2a50c"/>
-    </linearGradient>
-    </defs>
-    <circle cx="800" cy="115" r="72" fill="url(#silver)"/>
-    <path d="M637 489V365C637 258 700 203 800 203C960 203 1105 320 1156 489C1090 366 1012 290 905 290C815 290 766 345 766 425V489Z" fill="url(#silver)"/>
-    <circle cx="908" cy="372" r="48" fill="url(#gold)"/>
-    <path d="M807 507C807 450 850 428 906 428S1005 450 1005 507Z" fill="url(#gold)"/>
-    <path d="M930 195C1060 176 1210 190 1210 275C1210 372 1010 452 835 495C1000 432 1164 350 1164 266C1164 204 1050 190 930 195Z" fill="url(#ring)"/>
-    <path d="M635 373C580 403 559 432 559 460C559 509 650 513 735 490C650 499 581 490 581 455C581 430 602 402 635 373Z" fill="url(#ring)"/>
-    <path d="M1178 150Q1184 208 1242 214Q1184 220 1178 278Q1172 220 1114 214Q1172 208 1178 150Z" fill="#ffffff"/>
-  </svg>
-)

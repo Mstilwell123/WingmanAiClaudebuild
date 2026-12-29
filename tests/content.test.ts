@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { categories, homeCards, searchCategories } from '../src/data/categories'
 import { categoryById } from '../src/data/categories'
 import { replacedByState, stateRules, states } from '../src/data/states'
+import { carReplies, carSources, loanCost } from '../src/data/carlesson'
 import { listenKind, listenWords } from '../src/data/listen'
 import { topics, sources } from '../src/data/medical'
 import { accidentSources, avoidThis, claimSteps, fieldLabels, insurerList, insurersAsk, pressure, sayThis, sceneSteps } from '../src/data/accident'
@@ -187,6 +188,12 @@ describe('helpers', () => {
       for (const l of replacedByState[topic] ?? []) expect(lines).toContain(l)
     }
     expect(Object.keys(states)).toHaveLength(51)
+  })
+  it('car lesson: the loan numbers are right, and every source has a checked quote', () => {
+    expect([48, 72, 84].map((n) => loanCost(n))).toEqual([{ monthly: 732, interest: 5200 }, { monthly: 526, interest: 7900 }, { monthly: 468, interest: 9300 }])
+    expect(carReplies.map((r) => r.you).join(' ')).toContain(`$${(20 * 12 * 6).toLocaleString('en-US')}`)
+    const quotes = readFileSync('content/states.txt', 'utf8')
+    for (const s of carSources) expect(quotes).toContain(s.url + ' | ')
   })
   it('sound is only asked for by the camera and the listener, each with a notice', () => {
     expect(src().filter((f) => readFileSync(f, 'utf8').includes('getUserMedia')).sort()).toEqual(['src/lib/listen.ts', 'src/pages/Camera.tsx'])

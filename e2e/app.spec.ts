@@ -582,3 +582,18 @@ test('the logo is on the home screen, and the phone icons load', async ({ page, 
   const m = await (await request.get('/manifest.webmanifest')).json() as { icons: { src: string; type: string }[] }
   for (const i of [...m.icons, { src: '/icon-180.png', type: 'image/png' }]) expect((await request.get(i.src)).headers()['content-type'], i.src).toContain(i.type)
 })
+test('buying a car: the lesson comes first, then the state rules', async ({ page }) => {
+  await page.goto('/')
+  for (const [code, rule] of [['OR', /within 10 days of you taking the car/], ['CA', /three calendar days to cancel/]] as const) {
+    await page.evaluate((c) => localStorage.setItem('wingman-state', c), code)
+    await page.goto('/category/cat-57')
+    const lesson = page.getByRole('region', { name: 'Car buying lesson' })
+    await expect(lesson.getByText('"How much can you afford every month?"')).toBeVisible()
+    await expect(lesson.getByRole('row', { name: /7 years/ })).toContainText('$468')
+    await expect(page.getByText(rule)).toBeVisible()
+    const firstLink = page.locator('main a[target="_blank"]').first(), end = lesson.getByText('There will be another car.')
+    expect((await firstLink.boundingBox())!.y).toBeGreaterThan((await end.boundingBox())!.y)
+    for (const w of [320, 390]) { await page.setViewportSize({ width: w, height: 800 }); expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(w) }
+    await scan(page)
+  }
+})

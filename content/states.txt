@@ -273,3 +273,42 @@ https://www.cslb.ca.gov/contractors/maintain_license/Bond_Information/Bond_Requi
 https://www.cslb.ca.gov/contractors/maintain_license/Bond_Information/Bond_Requirements.aspx | CA bond is for consumers | The bond is filed for the benefit of consumers who may be damaged as a result of defective construction or other license law violations
 https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf | CA may have no liability insurance | does not carry commercial general liability insurance
 https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf | CA check with the insurer | to check the contractor’s insurance coverage
+https://files.consumerfinance.gov/f/documents/201606_cfpb_take-control-of-your-auto-loan-guide.pdf | car: own loan offer first | It puts you in a better bargaining position
+https://files.consumerfinance.gov/f/documents/201606_cfpb_take-control-of-your-auto-loan-guide.pdf | car: look past the payment | Low monthly payments generally mean a longer time paying back the loan
+https://files.consumerfinance.gov/f/documents/201606_cfpb_take-control-of-your-auto-loan-guide.pdf | car: dealer adds to rate | Dealers are allowed to charge you more than the buy rate
+https://files.consumerfinance.gov/f/documents/201606_cfpb_take-control-of-your-auto-loan-guide.pdf | car: price sites | Kelley Blue Book (kbb.com)
+https://www.consumerfinance.gov/ask-cfpb/what-things-can-i-negotiate-when-shopping-for-a-car-or-auto-loan-en-2132/ | car: longer loan costs more | you’ll end up paying more interest over the life of your loan
+https://www.consumerfinance.gov/ask-cfpb/what-things-can-i-negotiate-when-shopping-for-a-car-or-auto-loan-en-2132/ | car: extras optional and negotiable | You’re not required to purchase them, but if you choose to, the price is negotiable
+https://www.consumerfinance.gov/ask-cfpb/should-i-trade-in-my-car-if-its-not-paid-off-en-2045/ | car: trade-in offers | you can get trade-in estimates from multiple dealerships and negotiate your trade-in value
+https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-before-i-finalize-a-car-or-auto-loan-en-2131/ | car: no blank forms | If the dealer asks you to sign a blank or partially filled in form, you should decline
+https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-before-i-finalize-a-car-or-auto-loan-en-2131/ | car: total of payments | The sum of all of the payments you’ll have made by the end of your loan
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR car loan falls through | within 10 calendar days after a buyer takes possession of a motor vehicle, a lender does not agree to purchase a retail installment contract or lease agreement on the exact terms
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR car money back | Return to the buyer all items of value the seller received from the buyer as part of the transaction
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR trade-in | the seller may not sell, lease or pay off an outstanding loan balance that the buyer owes on the
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR separate page | separate from all other documents that the seller provides to the buyer
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR lemon time | 24,000 miles, whichever period ends first
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR lemon remedy | after a reasonable number of attempts
+https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html | OR lemon title | Lemon Law Buyback
+https://www.oregonlegislature.gov/bills_laws/ors/ors822.html | OR paperwork fee | $250, if the vehicle dealer uses an integrator
+https://www.oregonlegislature.gov/bills_laws/ors/ors822.html | OR paperwork fee, less | $200, if the vehicle dealer does not use an integrator
+https://www.oregonlegislature.gov/bills_laws/ors/ors822.html | OR paperwork fee, negotiate | may negotiate the amount of the document processing fee
+https://www.oregonlegislature.gov/bills_laws/ors/ors815.html | OR odometer | with the intent to reduce the number of miles indicated on the odometer gauge
+https://dfr.oregon.gov/financial/protect/pages/index.aspx | OR consumer hotline | 877-877-9392
+https://www.oregon.gov/odot/DMV/Pages/Dealers/complaints.aspx | OR dealer complaints | Oregon Department of Justice
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA cancel | total price of $50,000 or less have the right to cancel the purchase or lease within three calendar days for any reason
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA cancel, closed day | the cancellation deadline is automatically extended to the next day the dealership is open
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA cancel, miles | You may drive the vehicle up to 400 miles before returning it
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA cancel, mile fee | $1 fee per mile driven over 250 miles
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA cancel, refund | from the buyer within 48 hours
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA cancel, no other loan | Free of all liens and encumbrances
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA trade-in sold | the dealer must refund the fair market value
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA payment with and without | The document must include the cost of the monthly installment payments with and without items listed
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA loan limit, long | 2 percent of the purchase amount for contracts with a term of more than 60 months
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA loan limit, short | 2.5 percent of the purchase amount for contracts with a term of 60 months or less
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA certified | provide consumers with a copy of the inspection report
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/car-buyers-bill-of-rights/ | CA complaint phone | 1-800-777-0133
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/california-combating-auto-retail-scams-act/ | CA total price first | the total price must appear in the first email, text, document, or form mentioning the vehicle or financing
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/california-combating-auto-retail-scams-act/ | CA extras optional | explicitly stated as optional, in writing, before signing
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/california-combating-auto-retail-scams-act/ | CA worthless extras | oil-change plans for electric vehicles
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/california-combating-auto-retail-scams-act/ | CA weekends count and fee | three-day (including weekends) cancellation right for any reason
+https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/registering-a-vehicle-purchased-from-a-dealer/california-combating-auto-retail-scams-act/ | CA restocking fee | restocking fees ($200–$600)

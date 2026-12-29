@@ -272,7 +272,7 @@ f: usedcar | A used car marked "as is" comes with no warranty, not even the basi
 f: cf795 | The dealer may charge you a higher interest rate than the one the lender offered. You can ask for a lower rate. | they may have an incentive to charge you more than the proposed buy rate
 f: cf807 | You can say no to add-ons such as GAP coverage and extended warranties. | Generally you cannot be required to buy an extended warranty, GAP insurance, or credit insurance.
 f: odo | The seller must put the mileage in writing when the title changes hands. | the transferor shall disclose the mileage to the transferee on the physical or electronic title
-w: There is usually no three-day right to return a car. Once you sign, it's most likely yours.
+w: Don't sign because you think you can bring it back. Unless your state's rules or the contract say so in writing, it's most likely yours.
 w: They only talk about the monthly payment, or stretch the loan to 72 or 84 months.
 w: The dealer calls days later and says the loan "fell through". Don't sign a new deal until you've had advice.
 w: A private seller wants payment before you've seen the car and the title.

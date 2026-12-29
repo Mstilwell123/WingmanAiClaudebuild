@@ -87,8 +87,8 @@ export const drills: Record<string, [Drill, Drill]> = {
     { q: 'The landlord says you can have a dog. The lease says no pets.', a: 'Get it written into the lease before you sign. Only the paper counts later.' },
   ],
   'cat-57': [
-    { q: 'The salesperson asks, "What monthly payment works for you?"', a: 'Say, "Let\'s agree on the full out-the-door price first." A low payment can hide a long, costly loan.' },
-    { q: 'You love the used car. They say you don\'t need a mechanic to look at it.', a: 'Have your own mechanic check it before you sign. There\'s usually no three-day right to return a car.' },
+    { q: 'The salesperson asks, "What monthly payment works for you?"', a: 'Don\'t give a number. Say, "What\'s your best out-the-door price?" A low payment can hide a long, costly loan.' },
+    { q: 'You love the used car. They say you don\'t need a mechanic to look at it.', a: 'Have your own mechanic check it before you sign. Don\'t count on being able to bring it back.' },
   ],
   'cat-48': [
     { q: 'Water is on the floor. Do you clean up first or take pictures first?', a: 'Make sure everyone is safe and shut off the water. Then take photos and video before you clean up.' },

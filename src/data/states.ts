@@ -3,6 +3,7 @@ import { willRules } from './stateWills'
 import { policeRules } from './statePolice'
 import { medicalRules } from './stateMedical'
 import { carRules } from './stateCars'
+import { rentRules } from './stateRent'
 
 /** State rules, by state and then by topic. Every rule has its exact quote in content/states.txt.
  *  To add a state or a topic: add it here, add its quotes there, and run scripts/check_quotes.py. */
@@ -34,6 +35,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
     'cat-86': businessRules.OR,
     'cat-71': policeRules.OR,
     ...carRules.OR,
+    ...rentRules.OR,
     'cat-85': {
       title: 'what the law asks you to do',
       intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',
@@ -99,6 +101,7 @@ export const stateRules: Record<string, Record<string, StateRules>> = {
     'cat-86': businessRules.CA,
     'cat-71': policeRules.CA,
     ...carRules.CA,
+    ...rentRules.CA,
     'cat-85': {
       title: 'what the law asks you to do',
       intro: 'These steps are for the driver. If anyone is hurt, call 911 first.',

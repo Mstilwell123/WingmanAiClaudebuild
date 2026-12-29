@@ -597,3 +597,19 @@ test('buying a car: the lesson comes first, then the state rules', async ({ page
     await scan(page)
   }
 })
+for (const [id, or, ca] of [['49', /10% in 2027/, /never more than 10%/], ['50', /at least 10 days/, /within 10 court days/], ['51', /two months' rent/, /illegal for a landlord to lock you out/], ['52', /Within 31 days/, /21 days to pay you/], ['53', /take off up to \$300/, /rats, roaches and bed bugs/]] as const) {
+  test(`renting cat-${id}: the lesson comes first, then the state rules`, async ({ page }) => {
+    await page.goto('/')
+    for (const [code, rule] of [['OR', or], ['CA', ca]] as const) {
+      await page.evaluate((c) => localStorage.setItem('wingman-state', c), code)
+      await page.goto(`/category/cat-${id}`)
+      const lesson = page.getByRole('region', { name: 'Renting lesson' })
+      await expect(lesson.getByRole('heading', { name: 'If they say this, you say that' })).toBeVisible()
+      await expect(page.getByText(rule).first()).toBeVisible()
+      const box = (await lesson.boundingBox())!
+      expect((await page.locator('main a[target="_blank"]').first().boundingBox())!.y).toBeGreaterThan(box.y + box.height - 1)
+      await page.setViewportSize({ width: 320, height: 800 }); expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+      await scan(page)
+    }
+  })
+}

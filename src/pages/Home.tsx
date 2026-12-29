@@ -10,6 +10,7 @@ import { feelChecks, goodVisit } from '../data/feelings'
 import { StateLine, StateSection } from './State'
 import { changeOrder } from '../data/changeorder'
 import { CarLesson } from './CarLesson'
+import { RentLesson } from './RentLesson'
 import { replacedByState, stateRules } from '../data/states'
 import { useStateCode } from '../lib/state'
 import { Practice } from './Practice'
@@ -81,6 +82,7 @@ export function CategoryPage({ c }: { c: Category }) {
       </> : g && <>
         <p>{g.intro}</p>
         {c.id === 'cat-57' && <CarLesson />}
+        <RentLesson topic={c.id} />
         {c.tag === 'scam' && c.id !== 'cat-08' && paid}
         <section className="card" style={{ marginTop: 16 }}><h2 style={{ marginTop: 0 }}>What you can say</h2><p className="say">"{g.say}"</p></section>
         {goodVisit[c.id] && <><h2>What a good visit looks like</h2><ul className="list">{goodVisit[c.id]!.map((x) => <li key={x}>{x}</li>)}</ul></>}

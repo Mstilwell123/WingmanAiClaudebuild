@@ -130,8 +130,8 @@ w: Problem with your deposit, or locked out with no court order? Open Security D
 v: Limits on deposits, fees and rent increases depend on your state and city.
 r: local consumer ftc
 @cat-50
-i: A notice is not the same as a court order. Get free legal help today, and never miss a court date.
-s: I got your notice. Please send everything in writing. I am getting legal advice.
+i: Find out which paper you have, mark the date, and never miss a court date.
+s: I got your notice. Please send everything in writing. I will answer you by [date].
 d: Read the paper. Is it a landlord's notice or court papers? Find the date you must act by.
 d: Call legal aid today, or 211 for rent help and a tenant hotline.
 d: If it's court papers, file your answer on time and go to the hearing, even if you've paid.
@@ -186,7 +186,7 @@ w: A new owner says they never got your deposit. Send your request to both.
 v: The deadline, deposit limits, and extra money for wrongful withholding are all set by your state.
 r: local housing
 @cat-53
-i: Put every repair request in writing. Don't stop paying rent until you've had local legal advice.
+i: Put every repair request in writing, and keep paying rent while you push for the repair.
 s: The heat has been out since [date]. Please fix it by [date]. I'm sending photos.
 d: Gas smell, fire, sparks or no safe way out? Leave and call 911.
 d: Send a dated text, email or letter with photos. Keep copies.

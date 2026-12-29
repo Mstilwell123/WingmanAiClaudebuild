@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { categories, homeCards, searchCategories } from '../src/data/categories'
 import { categoryById } from '../src/data/categories'
 import { replacedByState, stateRules, states } from '../src/data/states'
+import { rentCosts, rentLessons, rentTotal } from '../src/data/rentlesson'
 import { carReplies, carSources, loanCost } from '../src/data/carlesson'
 import { listenKind, listenWords } from '../src/data/listen'
 import { topics, sources } from '../src/data/medical'
@@ -196,6 +197,13 @@ describe('helpers', () => {
     expect(carReplies.map((r) => r.you).join(' ')).toContain(`$${(20 * 12 * 6).toLocaleString('en-US')}`)
     const quotes = readFileSync('content/states.txt', 'utf8')
     for (const s of carSources) expect(quotes).toContain(s.url + ' | ')
+  })
+  it('renting: all five pages have a lesson and rules for both states, and the example adds up', () => {
+    const ids = categories.filter((c) => c.cluster === 'Renting and Eviction' && c.id !== 'cat-54').map((c) => c.id) // Fair Housing has no lesson yet
+    expect(Object.keys(rentLessons).sort()).toEqual([...ids].sort())
+    for (const id of ids) { expect(stateRules.OR![id], id).toBeTruthy(); expect(stateRules.CA![id], id).toBeTruthy() }
+    expect([rentTotal('a'), rentTotal('b')]).toEqual([1825, 1650])
+    expect(rentCosts[0]!.a).toBeLessThan(rentCosts[0]!.b)
   })
   it('sound is only asked for by the camera and the listener, each with a notice', () => {
     expect(src().filter((f) => readFileSync(f, 'utf8').includes('getUserMedia')).sort()).toEqual(['src/lib/listen.ts', 'src/pages/Camera.tsx'])

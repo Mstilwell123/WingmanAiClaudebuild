@@ -3543,8 +3543,8 @@
    "varies": "Limits on deposits, fees and rent increases depend on your state and city."
   },
   "cat-50": {
-   "intro": "A notice is not the same as a court order. Get free legal help today, and never miss a court date.",
-   "say": "I got your notice. Please send everything in writing. I am getting legal advice.",
+   "intro": "Find out which paper you have, mark the date, and never miss a court date.",
+   "say": "I got your notice. Please send everything in writing. I will answer you by [date].",
    "do": [
     {
      "text": "Read the paper. Is it a landlord's notice or court papers? Find the date you must act by."
@@ -3726,7 +3726,7 @@
    "varies": "The deadline, deposit limits, and extra money for wrongful withholding are all set by your state."
   },
   "cat-53": {
-   "intro": "Put every repair request in writing. Don't stop paying rent until you've had local legal advice.",
+   "intro": "Put every repair request in writing, and keep paying rent while you push for the repair.",
    "say": "The heat has been out since [date]. Please fix it by [date]. I'm sending photos.",
    "do": [
     {

@@ -8,6 +8,7 @@ import { clearListenMsg, listenLevel, startListening, stopListening, TALKS, useL
 import { when } from '../lib/packet'
 import { Link } from '../lib/router'
 import { Page, RouteCard } from '../ui'
+import { Typed } from './Typed'
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 
@@ -109,7 +110,7 @@ export function ListenPage({ who }: { who?: string }) {
         <ol className="list"><li>Open the Shortcuts app and tap the plus sign.</li><li>Add the action called Open URLs.</li><li>Type this address: <strong style={{ overflowWrap: 'anywhere' }}>{location.origin}/listen</strong></li><li>Name the shortcut Wingman and save it.</li></ol>
         <p>Then say "Hey Siri, Wingman". This page opens, and you tap to start listening.</p></details>
       <h2>Keeping it private</h2>
-      <p>Recordings stay on this device. The app never uploads them, and it does not type out what was said. Anyone who can unlock this device can play them.</p>
+      <p>Recordings stay on this device unless you choose to send one. If you ask us to turn a recording into text, we ask you first, every time. Anyone who can unlock this device can play your recordings and read the text.</p>
       <p>Phones and browsers can clear saved data without asking. Save a copy of anything you need.</p>
     </Page>
   )
@@ -144,6 +145,7 @@ function Recording({ m, changed }: { m: Media; changed: () => void }) {
         {navigator.canShare?.({ files }) && <button className="btn" onClick={() => navigator.share({ files, title: m.step }).catch((e: Error) => { if (e.name !== 'AbortError') setMsg('Sharing did not work. Save a copy instead.') })}>Share…</button>}
         <a className="btn second" href={url || undefined} download={name}>Save a copy</a>
         <button className="btn second" aria-label={`Delete recording: ${label}`} onClick={async () => { if (confirm('Delete this recording from your device?')) { try { await db.deleteMedia(m.id); changed() } catch { setMsg('It could not be deleted. Try again.') } } }}>Delete</button>
-      </div><p className="saved" role="status">{msg}</p></section>
+      </div><p className="saved" role="status">{msg}</p>
+      <Typed m={m} label={label} /></section>
   )
 }

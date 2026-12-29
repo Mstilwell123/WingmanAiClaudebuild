@@ -24,7 +24,8 @@ npm run e2e
 
 ## Rules the code follows
 
-- No AI, accounts, analytics or server storage. What people enter stays in their browser (IndexedDB) until they share it.
+- No accounts, analytics or server storage. What people enter stays in their browser (IndexedDB) until they share it.
+- One exception, by choice: a person can send one recording to be turned into text (`src/lib/transcribe.ts` to `api/transcribe.ts` to Deepgram). The app asks every time. It is off until `DEEPGRAM_API_KEY` and `TRANSCRIBE_CODE` are set in the hosting settings. The tester code keeps strangers from running up the bill, so replace it with real limits before launch.
 - The microphone starts only when the person taps a button. Every topic opens with a listening card (`src/pages/Listen.tsx`, words in `src/data/listen.ts`): ask first, tell an officer, or record a note after a scam call. Listening continues across pages, always shows a stop button, and stops and saves when the app is left. The walkaround video shows a recording notice, asks the person to say it out loud, and lets them turn sound off.
 - Safety questions come before capture. A danger answer shows 911 and no coaching.
 - Every coaching item in `src/data` names its source. Tests fail if one doesn't.

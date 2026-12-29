@@ -1,4 +1,5 @@
-/** Everything here stays in this browser. No function in this file, or the app, uploads it. */
+/** Everything here stays in this browser. No function in this file uploads it. Only transcribe.ts can send a recording, after a yes. */
+export type Words = { who: number; text: string }[]
 export interface Stamped { value: string; at: string }
 export interface LogEntry { id: string; at: string; kind: 'note' | 'call' | 'message'; text: string }
 export interface Incident {
@@ -11,7 +12,7 @@ export interface Incident {
   steps: string[]
   location?: { lat: number; lon: number; accuracy: number; at: string }
 }
-export interface Media { id: string; incidentId: string; kind: 'photo' | 'video' | 'audio'; section: 'scene' | 'home' | 'talk'; step: string; at: string; type: string; blob: Blob; sound?: boolean }
+export interface Media { id: string; incidentId: string; kind: 'photo' | 'video' | 'audio'; section: 'scene' | 'home' | 'talk'; step: string; at: string; type: string; blob: Blob; sound?: boolean; words?: Words }
 export interface Contact { name: string; phone: string }
 
 let opening: Promise<IDBDatabase> | undefined

@@ -104,9 +104,11 @@ describe('content rules', () => {
       "Let's stick to exchanging license and insurance details. We don't need to argue fault here.",
     ])
   })
-  it('CG-A8 / CA-6: the app has no upload and no AI', () => {
+  it('CG-A8 / CA-6: nothing is sent, except a recording the person chose to turn into text', () => {
     expect(code).not.toMatch(/XMLHttpRequest|sendBeacon|WebSocket|\bexa\b|openai|anthropic/i)
-    expect(src().filter((f) => f !== 'src/sw.template.js').map((f) => readFileSync(f, 'utf8')).join('')).not.toMatch(/\bfetch\(/)
+    expect(src().filter((f) => f !== 'src/sw.template.js' && f !== 'src/lib/transcribe.ts').map((f) => readFileSync(f, 'utf8')).join('')).not.toMatch(/\bfetch\(/)
+    expect(readFileSync('src/lib/transcribe.ts', 'utf8').match(/\bfetch\([^,)]*/g)).toEqual(["fetch('/api/transcribe'", "fetch('/api/transcribe'"])
+    expect(src().filter((f) => /sendForText\(/.test(readFileSync(f, 'utf8')))).toEqual(['src/lib/transcribe.ts', 'src/pages/Typed.tsx'])
   })
 })
 describe('practice', () => {

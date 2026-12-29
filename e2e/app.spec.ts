@@ -578,6 +578,7 @@ test('scam help: the bank comes before AARP', async ({ page }) => {
 test('the logo is on the home screen, and the phone icons load', async ({ page, request }) => {
   await page.goto('/')
   await expect(page.locator('header .logo')).toBeVisible()
+  await expect(page.locator('header').getByText('Listen. Ask. Decide.')).toBeVisible()
   const m = await (await request.get('/manifest.webmanifest')).json() as { icons: { src: string; type: string }[] }
   for (const i of [...m.icons, { src: '/icon-180.png', type: 'image/png' }]) expect((await request.get(i.src)).headers()['content-type'], i.src).toContain(i.type)
 })

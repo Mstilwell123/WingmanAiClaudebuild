@@ -5,6 +5,20 @@ import { expect, test, type Page } from '@playwright/test'
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64')
 const H = (p: Page, name: string | RegExp) => expect(p.getByRole('heading', { level: 1, name })).toBeVisible()
 
+const scan = async (p: Page) => expect((await new AxeBuilder({ page: p }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()).violations).toEqual([])
+/** While filming, the words on screen and every button are clear of the header and bottom bar. */
+const inView = async (p: Page, words: string) => {
+  const top = (await p.locator('header').boundingBox())!, bar = (await p.locator('.bar').boundingBox())!
+  for (const l of [p.getByText(words), p.getByRole('button', { name: 'Turn sound off' }), p.getByRole('button', { name: 'Stop and save' })]) {
+    const b = (await l.boundingBox())!
+    expect(b.y).toBeGreaterThanOrEqual(top.y + top.height)
+    expect(b.y + b.height).toBeLessThanOrEqual(bar.y)
+  }
+}
+const hasAudio = (p: Page) => p.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
+  const buf = await (await fetch(v.src)).arrayBuffer()
+  return new AudioContext().decodeAudioData(buf).then((b) => b.getChannelData(0).some((x) => Math.abs(x) > 0.01), () => false)
+})
 async function toScene(p: Page) {
   await p.goto('/accident')
   await p.getByRole('button', { name: 'I was just in an accident' }).click()
@@ -17,22 +31,24 @@ const tab = (p: Page, name: string) => p.getByRole('navigation', { name: 'Accide
 test('scam help is one tap from every page, and essentials fit the first screen', async ({ page }) => {
   for (const path of ['/', '/medical', '/medical/doctor-visit', '/accident', '/category/cat-13', '/nope']) {
     await page.goto(path)
-    await page.getByRole('link', { name: 'I think this is a scam' }).click()
+    const scam = page.getByRole('navigation', { name: /^(Main|Urgent help)$/ }).getByRole('link', { name: 'Scam help' })
+    expect((await scam.boundingBox())!.width).toBeLessThan(140)
+    await scam.click()
     await H(page, /Stop/)
   }
   for (const [w, h] of [[390, 844], [360, 800]] as const) {
     await page.setViewportSize({ width: w, height: h })
     await page.goto('/emergency')
-    for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /877-908-3360/ }), page.getByRole('button', { name: /someone you trust/ })]) {
+    for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /Call your bank first/ }), page.getByRole('link', { name: /877-908-3360/ }), page.getByRole('button', { name: /someone you trust/ })]) {
       const b = (await l.boundingBox())!
       expect(b.y + b.height).toBeLessThanOrEqual(h)
     }
   }
 })
-test('150% text: exit line and helpline still on the first screen', async ({ page }) => {
+test('150% text: exit line and the bank step still on the first screen', async ({ page }) => {
   await page.goto('/emergency')
   await page.addStyleTag({ content: 'html{font-size:150%}' })
-  for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /877-908-3360/ })]) {
+  for (const l of [page.getByText("I'm hanging up now"), page.getByRole('link', { name: /Call your bank first/ })]) {
     const b = (await l.boundingBox())!
     expect(b.y + b.height).toBeLessThanOrEqual(844)
   }
@@ -56,13 +72,28 @@ test('medical: exact line on every screen, emergency routes to 911 and 988', asy
   await expect(page.getByRole('link', { name: 'Call 911' })).toBeVisible()
   await expect(page.getByRole('link', { name: 'Call 988' })).toBeVisible()
 })
-test('search: crisis words show 988; unfinished topics give no coaching', async ({ page }) => {
+test('search: crisis words show 988; a topic has words to say, sourced facts and people to call', async ({ page }) => {
   await page.goto('/')
-  await page.getByLabel('What is going on?').fill('suicidal')
+  await page.getByLabel('Or search for a topic').fill('suicidal')
   await expect(page.getByRole('link', { name: 'Call 988' })).toBeVisible()
   await page.goto('/category/cat-13')
-  await expect(page.getByText('Coming soon.')).toBeVisible()
-  await expect(page.getByRole('link', { name: 'Open website: Find free legal aid' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'What you can say' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Source: CFPB/ }).first()).toHaveAttribute('href', /^https:\/\//)
+  await expect(page.getByText(/legal aid/i)).toHaveCount(0)
+})
+test('home: 20 people to talk to, and each one opens a page that is ready to listen', async ({ page }) => {
+  await page.goto('/')
+  const links = page.locator('.people a')
+  await expect(links).toHaveCount(20)
+  const hrefs = await links.evaluateAll((a) => a.map((x) => x.getAttribute('href')!))
+  expect(new Set(hrefs).size).toBe(20)
+  await scan(page)
+  for (const h of hrefs) {
+    await page.goto(h)
+    // After a crash, safety and 911 come before recording.
+    if (h === '/accident') { await expect(page.getByRole('button', { name: 'I was just in an accident' })).toBeVisible(); continue }
+    await expect(page.getByText(/^(Before I listen|Tap the button before they reach you)/).or(page.getByRole('button', { name: /listening/i })).or(page.getByRole('link', { name: /listen/i })).first(), h).toBeVisible()
+  }
 })
 test('accident: 911 before capture, and no walkaround when unsafe', async ({ page }) => {
   await page.goto('/accident')
@@ -74,23 +105,19 @@ test('accident: 911 before capture, and no walkaround when unsafe', async ({ pag
   await page.getByRole('button', { name: 'Help is on the way' }).click()
   await page.getByRole('button', { name: "I can't walk around safely" }).click()
   await expect(page.getByText('Take a photo from here')).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Start walkaround video' })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /Start video/ })).toHaveCount(0)
 })
 test('accident: whole flow, silent video, packet, delete, nothing uploaded', async ({ page }) => {
   const sent: string[] = []
   page.on('request', (r) => { if (r.method() !== 'GET' || !/^(http:\/\/localhost:4173|blob:|data:)/.test(r.url())) sent.push(`${r.method()} ${r.url()}`) })
   await toScene(page)
-  await page.getByRole('button', { name: 'Start walkaround video' }).click()
+  await page.getByRole('button', { name: 'Start video without sound' }).click()
   await expect(page.getByText(/Recording video, no sound/)).toBeVisible()
   for (let n = 0; n < 7; n++) await page.getByRole('button', { name: n % 2 ? 'Skip' : 'Got it, next' }).click()
   await page.waitForTimeout(2500)
   await page.getByRole('button', { name: 'Stop and save' }).click()
   await expect(page.getByText('Video saved on this device.')).toBeVisible()
-  const audio = await page.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
-    const buf = await (await fetch(v.src)).arrayBuffer()
-    return new AudioContext().decodeAudioData(buf).then(() => true, () => false)
-  })
-  expect(audio).toBe(false)
+  expect(await hasAudio(page)).toBe(false)
   await page.locator('input[type=file]').first().setInputFiles({ name: 'a.png', mimeType: 'image/png', buffer: png })
   await expect(page.locator('.thumbs img')).toHaveCount(1)
 
@@ -122,14 +149,153 @@ test('accident: whole flow, silent video, packet, delete, nothing uploaded', asy
   await H(page, 'Car accident')
   await expect(page.getByText('Saved on this device')).toHaveCount(0)
 })
+for (const height of [844, 667]) test(`video with sound (${height} tall): spoken notice first, sound saved`, async ({ page }) => {
+  await page.setViewportSize({ width: 375, height })
+  await toScene(page)
+  await page.getByRole('button', { name: 'Start video with sound' }).click()
+  await expect(page.getByText('Say this out loud now:')).toBeVisible()
+  await expect(page.getByText(/● I'm recording video and sound/)).toBeVisible()
+  await inView(page, 'Say this out loud now:')
+  await scan(page)
+  await page.waitForTimeout(3000)
+  await page.getByRole('button', { name: 'I said it, next' }).click()
+  await expect(page.getByText(/1 of 7/)).toBeVisible()
+  await inView(page, '1 of 7: Wide view of the scene')
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await expect(page.getByText(/Walkaround, with sound/)).toBeVisible()
+  expect(await hasAudio(page)).toBe(true)
+})
+test('turning sound off right away leaves the rest silent', async ({ page }) => {
+  await toScene(page)
+  await page.getByRole('button', { name: 'Start video with sound' }).click()
+  await page.getByRole('button', { name: 'Turn sound off' }).click()
+  await expect(page.getByText(/Recording video, no sound/)).toBeVisible()
+  await expect(page.getByText(/1 of 7/)).toBeVisible()
+  await page.waitForTimeout(3000)
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await expect(page.getByText('Video saved on this device.')).toBeVisible()
+  const loudAfter1s = await page.locator('.thumbs video').evaluate(async (v: HTMLVideoElement) => {
+    const b = await new AudioContext().decodeAudioData(await (await fetch(v.src)).arrayBuffer())
+    return b.getChannelData(0).slice(b.sampleRate).some((x) => Math.abs(x) > 0.01)
+  })
+  expect(loudAfter1s).toBe(false)
+})
+test('insurer details: time of the crash, missing list, claim number in the packet', async ({ page }) => {
+  await toScene(page)
+  await tab(page, 'Details')
+  await page.getByRole('button', { name: /use the time now/ }).click()
+  await expect(page.getByLabel('Date and time it happened')).toHaveValue(/20\d\d/)
+  await page.getByLabel('Street, cross street').fill('Main St at 3rd')
+  await scan(page)
+  await tab(page, 'At home')
+  await page.getByLabel('Your claim number').fill('CLM-77')
+  await tab(page, 'Packet')
+  await page.getByText(/Insurers often ask for 13 more things/).click()
+  await expect(page.getByText('Their policy number')).toBeVisible()
+  await page.getByRole('button', { name: 'Build Accident Packet' }).click()
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /Save accident-packet/ }).click()])
+  const html = readFileSync(await dl.path(), 'utf8')
+  for (const s of ['Date and time it happened', 'Main St at 3rd', 'CLM-77']) expect(html).toContain(s)
+})
+const begin = async (p: Page, name: RegExp = /start listening/i) => { await p.getByRole('button', { name }).click(); await expect(p.getByRole('button', { name: 'Stop and save' })).toBeInViewport({ ratio: 1 }) }
+test('listen: ask first, keeps going across pages, save, play, delete; nothing uploaded', async ({ page }) => {
+  const sent: string[] = []
+  page.on('request', (r) => { if (r.method() !== 'GET' || !/^(http:\/\/localhost:4173|blob:|data:)/.test(r.url())) sent.push(r.url()) })
+  await page.goto('/')
+  await expect(page.getByRole('link', { name: 'Tap to listen' })).toBeInViewport({ ratio: 1 })
+  await page.getByRole('link', { name: 'Tap to listen' }).click()
+  await H(page, 'Listen with me')
+  await page.getByRole('link', { name: 'Doctor', exact: true }).click()
+  await H(page, 'Doctor visit')
+  await page.getByRole('button', { name: 'They said no' }).click()
+  await expect(page.getByText(/Could you write down the main points/)).toBeVisible()
+  await expect(page.getByRole('button', { name: /start listening/ })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Go back' }).click()
+  await begin(page)
+  await expect(page.getByText(/Is that okay with everyone/)).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Questions to ask' })).toBeVisible()
+  await scan(page)
+  await expect(page.locator('.next')).toContainText('What is this test for')
+  await page.getByRole('button', { name: 'Next question' }).click()
+  await expect(page.locator('.next')).toContainText('Why do I need this treatment?')
+  await expect.poll(() => page.locator('.wave i').evaluateAll((b) => b.some((x) => x.getBoundingClientRect().height > 12))).toBe(true) // the bars follow real sound
+  await page.getByRole('link', { name: 'Home', exact: true }).click()
+  await expect(page.getByRole('timer')).toHaveText(/0:0[2-9]/)
+  await page.evaluate(() => scrollTo(0, 9999))
+  await expect(page.getByRole('button', { name: 'Stop and save' })).toBeInViewport({ ratio: 1 })
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await expect(page.getByRole('timer')).toHaveCount(0)
+  await page.goto('/listen')
+  await expect(page.getByRole('heading', { name: 'Doctor visit' })).toBeVisible()
+  const loud = await page.locator('audio').evaluate(async (v: HTMLAudioElement) => {
+    const b = await new AudioContext().decodeAudioData(await (await fetch(v.src)).arrayBuffer())
+    return b.duration > 1.5 && b.getChannelData(0).some((x) => Math.abs(x) > 0.01)
+  })
+  expect(loud).toBe(true)
+  await scan(page)
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('link', { name: 'Save a copy' }).click()])
+  expect(dl.suggestedFilename()).toMatch(/^doctor-visit-.*\.(m4a|webm)$/)
+  page.on('dialog', (d) => d.accept())
+  await page.getByRole('button', { name: /Delete recording/ }).click()
+  await expect(page.locator('audio')).toHaveCount(0)
+  expect(sent).toEqual([])
+})
+test('listen: right words for police, scam calls and an attorney', async ({ page }) => {
+  await page.goto('/category/cat-71')
+  await expect(page.getByText(/Never reach for your phone/)).toBeVisible()
+  await expect(page.getByRole('button', { name: 'They said no' })).toHaveCount(0)
+  await page.goto('/category/cat-19')
+  await expect(page.getByText(/Hang up or step away first/)).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Start a voice note' })).toBeVisible()
+  await page.goto('/listen/attorney')
+  await begin(page)
+  await expect(page.getByRole('listitem').filter({ hasText: 'What deadlines do I have?' })).toBeVisible()
+})
+test('listen: a dark screen, a phone call or a video saves it first', async ({ page }) => {
+  await page.goto('/listen')
+  await begin(page)
+  await page.waitForTimeout(1500)
+  await page.evaluate(() => { Object.defineProperty(document, 'hidden', { value: true, configurable: true }); document.dispatchEvent(new Event('visibilitychange')) })
+  await expect(page.getByText(/Listening stopped because you left/)).toBeVisible()
+  await expect(page.locator('audio')).toHaveCount(1)
+  await page.goto('/category/cat-08')
+  await begin(page, /voice note/)
+  await page.waitForTimeout(1500)
+  await page.getByRole('link', { name: /^Call / }).first().click()
+  await expect(page.getByText('Saved on this device.')).toBeVisible()
+  await toScene(page)
+  await tab(page, 'What to say')
+  await begin(page)
+  await page.waitForTimeout(1500)
+  await tab(page, 'Scene')
+  await page.getByRole('button', { name: 'Start video without sound' }).click()
+  await expect(page.getByText(/Recording video, no sound/)).toBeVisible()
+  await expect(page.getByRole('timer')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await page.goto('/listen')
+  await expect(page.locator('audio')).toHaveCount(3)
+})
+test('contractor: three estimates, and how you feel during and after', async ({ page }) => {
+  await page.goto('/category/cat-37')
+  await expect(page.getByText('Get three written estimates for the same work.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'What a good visit looks like' })).toBeVisible()
+  const now = page.getByRole('group', { name: "While they're with you" }), later = page.getByRole('group', { name: 'After they leave' })
+  await now.getByRole('button', { name: 'Rushed' }).click()
+  await expect(now.getByRole('status')).toContainText("I don't sign the same day")
+  await later.getByRole('button', { name: 'Relieved they left' }).click()
+  await expect(later.getByRole('status')).toContainText('Pay attention to that')
+  await expect(now.getByRole('button', { name: 'Rushed' })).toHaveAttribute('aria-pressed', 'true')
+  await scan(page)
+})
 test('opening the dialer saves the running video first', async ({ page }) => {
   await page.goto('/accident')
   await page.getByRole('button', { name: /someone you trust/ }).click()
   await page.getByLabel('Name').fill('Sam')
   await page.getByLabel('Phone number').fill('555-010-1234')
   await page.getByRole('button', { name: 'Save contact' }).click()
+  await expect(page.getByRole('link', { name: 'Call My Wingman: Sam' })).toBeVisible() // saved
   await toScene(page)
-  await page.getByRole('button', { name: 'Start walkaround video' }).click()
+  await page.getByRole('button', { name: 'Start video without sound' }).click()
   await page.waitForTimeout(2500)
   await page.getByRole('link', { name: 'Call My Wingman: Sam' }).click()
   await expect(page.getByText('Video saved on this device.')).toBeVisible()
@@ -152,7 +318,7 @@ test('works offline after one visit, and offline records survive a reload', asyn
 test('accessible, no sideways scroll, big targets at every size', async ({ page }) => {
   await toScene(page)
   const rec = new URL(page.url()).pathname.replace('/scene', '')
-  const paths = ['/', '/category/cat-06', '/medical', '/medical/health-insurance', '/medical/emergency', '/emergency', '/emergency/paid', '/emergency/known', '/emergency/home', '/emergency/deadline', '/accident', '/accident/unsafe', ...['scene', 'details', 'talk', 'home', 'packet'].map((x) => `${rec}/${x}`)]
+  const paths = ['/', '/category/cat-06', '/medical', '/medical/health-insurance', '/medical/emergency', '/listen', '/listen/attorney', '/emergency', '/emergency/paid', '/emergency/known', '/emergency/home', '/emergency/deadline', '/accident', '/accident/unsafe', ...['scene', 'details', 'talk', 'home', 'packet'].map((x) => `${rec}/${x}`)]
   for (const path of paths) {
     await page.setViewportSize({ width: 390, height: 844 })
     await page.goto(path)
@@ -169,3 +335,281 @@ test('accessible, no sideways scroll, big targets at every size', async ({ page 
     expect(small, path).toEqual([])
   }
 })
+
+test.describe('choosing a state', () => {
+  test.use({ storageState: { cookies: [], origins: [] } })
+  test('asked once, then the contractor page follows it', async ({ page }) => {
+    await page.goto('/')
+    await H(page, 'What state are you in?')
+    await scan(page)
+    await page.getByRole('button', { name: 'Continue' }).click()
+    await expect(page.getByText('Choose a state first.')).toBeVisible()
+    await page.getByLabel('Your state').selectOption('California')
+    await page.getByRole('button', { name: 'Continue' }).click()
+    await H(page, 'Who are you talking to?')
+    await page.reload()
+    await H(page, 'Who are you talking to?')
+    await page.goto('/category/cat-37')
+    await expect(page.getByText('According to California law')).toBeVisible()
+    await expect(page.getByRole('heading', { name: '6. Three-Day or Five-Day Right to Cancel' })).toBeVisible()
+    await expect(page.getByText('Many states limit the deposit')).toHaveCount(0)
+    await expect(page.getByText('503-378-4621')).toHaveCount(0)
+    await scan(page)
+    // Near a border: switch on the page itself, then in Settings.
+    await page.getByRole('button', { name: 'Change state' }).click()
+    await page.getByLabel('What state is this happening in?').selectOption('Nevada')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText('Your state: Nevada')).toBeVisible()
+    for (const u of ['/medical/doctor-visit', '/accident', '/category/cat-06']) {
+      await page.goto(u)
+      await expect(page.getByText("We haven't added Nevada law here yet."), u).toBeVisible()
+    }
+    await page.getByRole('link', { name: 'State: Nevada. Change' }).click()
+    await H(page, 'Settings')
+    await scan(page)
+    await page.getByLabel('Change your state').selectOption('Oregon')
+    await page.getByRole('button', { name: 'Save' }).click()
+    await page.goto('/category/cat-37')
+    await expect(page.getByRole('heading', { name: '2. Notice of Procedure' })).toBeVisible()
+    await expect(page.getByText('800-321-2752')).toHaveCount(0)
+  })
+  test('skipping works, and a state without rules says so', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('link', { name: 'Read the terms and disclaimer' }).click()
+    await H(page, 'Terms and disclaimer')
+    await expect(page.getByText(/wrong, out of date, updated or changed/)).toBeVisible()
+    await scan(page)
+    await page.goto('/')
+    await page.getByRole('button', { name: 'Skip for now' }).click()
+    await H(page, 'Who are you talking to?')
+    await page.goto('/category/cat-37')
+    await page.getByLabel('What state is this happening in?').selectOption('Texas')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText("We haven't added Texas law here yet.")).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Rules in Texas' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'If they find extra work: get a change order' })).toBeVisible()
+  })
+  for (const [name, report, title, share, hours] of [
+    ['California', 'California DMV report (SR-1)', '3. Report it to the DMV within 10 days', 'Your vehicle registration card', 240],
+    ['Oregon', 'Oregon DMV report', '3. Report it to the DMV within 72 hours', 'Names and addresses of everyone in your car', 72],
+  ] as const) test(`car accident follows ${name} law and shows the DMV deadline`, async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-12-28T18:00:00Z'))
+    await page.goto('/accident')
+    await page.getByLabel('What state is this happening in?').selectOption(name)
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText(`According to ${name} law`)).toBeVisible()
+    await expect(page.getByRole('heading', { name: title })).toBeVisible()
+    await scan(page)
+    await toScene(page)
+    await tab(page, 'Details')
+    await page.getByText(`What to share with them in ${name}`).click()
+    await expect(page.getByText(share)).toBeVisible()
+    await page.goto(page.url().replace('/details', '/home'))
+    const due = page.getByRole('region', { name: 'DMV deadline' })
+    await expect(due.getByRole('heading', { name: report })).toBeVisible()
+    const day = await page.evaluate((h) => new Date(Date.now() + h * 3600_000).getDate(), hours)
+    await expect(due.locator('strong')).toContainText(String(day))
+    await scan(page)
+  })
+  test('medical pages follow the state and switch with it', async ({ page }) => {
+    await page.goto('/medical/doctor-visit')
+    await page.getByLabel('What state is this happening in?').selectOption('California')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText('They must give you copies within 15 days.')).toBeVisible()
+    for (const [u, ca] of [['/medical/health-insurance', '2. Ask for an Independent Medical Review'], ['/medical/senior-care', '3. Ask about restraints'], ['/category/cat-03', '2. Apply even if it is late'], ['/category/cat-07', '3. Ask about restraints']] as const) {
+      await page.goto(u)
+      await expect(page.getByText('According to California law'), u).toBeVisible()
+      await expect(page.getByRole('heading', { name: ca }), u).toBeVisible()
+      await scan(page)
+    }
+    await page.getByRole('button', { name: 'Change state' }).click()
+    await page.getByLabel('What state is this happening in?').selectOption('Oregon')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    for (const [u, or] of [['/medical/doctor-visit', '2. Choose who speaks for you'], ['/medical/health-insurance', '2. Ask for an outside review'], ['/medical/senior-care', '3. Ask why'], ['/category/cat-03', '2. Ask if they checked you'], ['/category/cat-07', '3. Ask why']] as const) {
+      await page.goto(u)
+      await expect(page.getByRole('heading', { name: or }), u).toBeVisible()
+      await scan(page)
+    }
+    await page.goto('/settings')
+    await expect(page.getByText('Where we have state rules')).toHaveCount(0)
+    await page.goto('/category/cat-37')
+    await expect(page.getByRole('link', { name: 'Open this page about Hire a contractor in Oregon' })).toHaveAttribute('href', 'https://www.oregon.gov/ccb/Pages/Consumer-Tools.aspx')
+  })
+  test('police stops follow the state, and listening still comes first', async ({ page }) => {
+    await page.goto('/category/cat-71')
+    await page.getByLabel('What state is this happening in?').selectOption('California')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByRole('heading', { name: '2. Listen for the reason' })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Call 800-952-5225' })).toBeVisible()
+    await scan(page)
+    await page.getByRole('button', { name: 'Change state' }).click()
+    await page.getByLabel('What state is this happening in?').selectOption('Oregon')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText('According to Oregon law')).toBeVisible()
+    await expect(page.getByText(/the officer must tell you that you can refuse/)).toBeVisible()
+    await expect(page.getByRole('heading', { name: /Listen for the reason/ })).toHaveCount(0)
+    await expect(page.getByRole('link', { name: 'Call 800-952-5225' })).toHaveCount(0)
+    const order = await page.locator('h2').allTextContents()
+    expect(order.indexOf('Record the stop')).toBeLessThan(order.indexOf('In Oregon: if police stop you'))
+    await scan(page)
+  })
+  test('wills and probate: state rules, and links that go to the exact page', async ({ page }) => {
+    await page.goto('/category/cat-13')
+    await page.getByLabel('What state is this happening in?').selectOption('Oregon')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByRole('heading', { name: '2. Transfer-on-death deed' })).toBeVisible()
+    await expect(page.getByText(/We haven't added Oregon/)).toHaveCount(0)
+    await scan(page)
+    await page.goto('/category/cat-14')
+    await expect(page.getByRole('heading', { name: '3. Wait 30 days, then file' })).toBeVisible()
+    await scan(page)
+    await page.getByRole('button', { name: 'Change state' }).click()
+    await page.getByLabel('What state is this happening in?').selectOption('California')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByRole('heading', { name: '4. Wait 40 days' })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Open this page about Can you skip full probate?' })).toHaveAttribute('href', 'https://selfhelp.courts.ca.gov/probate/simple-transfer')
+    await page.goto('/category/cat-13')
+    await expect(page.getByRole('link', { name: 'Open this page about California will form and planning papers' })).toBeVisible()
+    await expect(page.getByText('Partner link.')).toHaveCount(0)
+    await scan(page)
+  })
+  test('start a home business: found by search, with state rules', async ({ page }) => {
+    await page.goto('/category/cat-86')
+    await page.getByLabel('What state is this happening in?').selectOption('Oregon')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByRole('heading', { name: '3. Register your business name' })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Open this page about Oregon Business Xpress' })).toBeVisible()
+    await expect(page.getByRole('link', { name: /Call 800-827-5722/ })).toBeVisible()
+    await scan(page)
+    await page.getByRole('button', { name: 'Change state' }).click()
+    await page.getByLabel('What state is this happening in?').selectOption('California')
+    await page.getByRole('button', { name: 'Use this state' }).click()
+    await expect(page.getByText(/pays California \$800 every year/)).toBeVisible()
+    await expect(page.getByText('Oregon has no state sales tax.')).toHaveCount(0)
+    await scan(page)
+  })
+})
+test('scam help teaches: lesson, practice, malware topic, and no legal aid', async ({ page }) => {
+  await page.goto('/emergency')
+  // The numbers come right under the headline, before anything else.
+  const nums = page.getByRole('region', { name: 'Scam numbers' })
+  await expect(nums).toContainText('$7.7 billion')
+  await expect(nums).toBeInViewport({ ratio: 1 })
+  expect(await page.locator('h1').evaluate((h) => h.nextElementSibling?.getAttribute('aria-label'))).toBe('Scam numbers')
+  await scan(page)
+  await page.getByRole('link', { name: 'Learn how scams work' }).click()
+  await H(page, 'Learn how scams work')
+  await expect(page.locator('.stat').first()).toBeVisible()
+  const first = page.locator('details').first()
+  await first.locator('summary').click()
+  await expect(first.getByText(/Don't call/)).toBeVisible()
+  await scan(page)
+  await page.getByRole('link', { name: 'Free downloads and malware' }).click()
+  await H(page, 'Free Downloads and Malware')
+  await expect(page.getByText(/turn off Wi-Fi/)).toBeVisible()
+  await scan(page)
+  for (const p of ['', '/paid', '/known', '/home', '/deadline', '/learn']) {
+    await page.goto('/emergency' + p)
+    await expect(page.locator('h1')).toBeVisible()
+    await expect(page.getByText(/legal aid|lawyer in/i)).toHaveCount(0)
+  }
+})
+test('practice: decide first, then tap to see the answer', async ({ page }) => {
+  for (const [path, q, a] of [['/category/cat-61', /debt you don't remember/, /Send me the details in writing/], ['/category/cat-19', /gift card in one hour/, /Hang up\. The IRS/], ['/medical/doctor-visit', /talks fast/, /say it back to you/]] as const) {
+    await page.goto(path)
+    const d = page.getByRole('region', { name: 'Practice' }).locator('details').filter({ hasText: q })
+    await expect(d.getByText(a)).toBeHidden()
+    await d.locator('summary').focus()
+    await page.keyboard.press('Enter')
+    await expect(d.getByText(a)).toBeVisible()
+    await scan(page)
+  }
+})
+test('home contractors: licensed, bonded and insured is the first question, with the state rule', async ({ page }) => {
+  for (const id of ['37', '38', '40', '41', '42']) {
+    await page.goto(`/category/cat-${id}`)
+    await expect(page.getByRole('heading', { name: 'Questions to ask' }).locator('+ ul li').first()).toContainText('Are you licensed, bonded and insured?')
+  }
+  for (const [code, rule] of [['OR', /bond of \$15,000 to \$25,000/], ['CA', /must have a \$25,000 bond/]] as const) {
+    await page.evaluate((c) => localStorage.setItem('wingman-state', c), code)
+    await page.goto('/category/cat-37')
+    await expect(page.getByText(rule)).toBeVisible()
+    await scan(page)
+  }
+})
+test('after stopping, the recording plays right there and has sound', async ({ page }) => {
+  await page.goto('/category/cat-37')
+  await page.getByRole('button', { name: /They said yes/ }).click()
+  await page.waitForTimeout(7000)
+  await expect(page.getByText("I can't hear anything.")).toHaveCount(0)
+  await page.getByRole('region', { name: 'Listening now' }).getByRole('button', { name: 'Stop and save' }).click()
+  const player = page.getByLabel(/^Recording: Home Contractors/)
+  await expect(player).toHaveCount(1)
+  await expect(page.getByRole('region', { name: 'Recording saved' })).toBeHidden()
+  await scan(page)
+  await player.evaluate((a: HTMLAudioElement) => a.play())
+  await expect.poll(() => player.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThan(0.5)
+  // Stopped on a page with no Listen card: a bar says where it went.
+  await page.getByRole('button', { name: /They said yes/ }).click()
+  await page.getByRole('link', { name: 'Home', exact: true }).click()
+  await page.getByRole('navigation', { name: /^(Main|Urgent help)$/ }).getByRole('link', { name: 'Scam help' }).click()
+  await page.getByRole('button', { name: 'Stop and save' }).click()
+  await scan(page)
+  await page.getByRole('link', { name: 'Play it back' }).click()
+  await expect(page.getByLabel(/^Recording: Home Contractors/)).toHaveCount(2)
+})
+test('a silent microphone gives a warning during and after', async ({ page }) => {
+  await page.addInitScript(() => {
+    navigator.mediaDevices.getUserMedia = async () => { const c = new AudioContext(); const d = c.createMediaStreamDestination(); const g = c.createGain(); g.gain.value = 0; const o = c.createOscillator(); o.connect(g).connect(d); o.start(); return d.stream }
+  })
+  await page.goto('/category/cat-37')
+  await page.getByRole('button', { name: /They said yes/ }).click()
+  await expect(page.getByText("I can't hear anything.")).toBeVisible({ timeout: 12_000 })
+  await page.getByRole('button', { name: 'Stop and save' }).first().click()
+  await expect(page.getByText(/Saved, but I didn't hear any sound/)).toBeVisible()
+})
+test('scam help: the bank comes before AARP', async ({ page }) => {
+  await page.goto('/emergency')
+  const bank = page.getByRole('link', { name: /Call your bank first/ })
+  expect((await bank.boundingBox())!.y).toBeLessThan((await page.getByRole('link', { name: /877-908-3360/ }).boundingBox())!.y)
+  await bank.click()
+  await expect(page.getByText(/call the number on the back of your card/)).toBeVisible()
+})
+test('the logo is on the home screen, and the phone icons load', async ({ page, request }) => {
+  await page.goto('/')
+  await expect(page.locator('header .logo')).toBeVisible()
+  await expect(page.getByText('Personal coach for big decisions')).toBeVisible()
+  const m = await (await request.get('/manifest.webmanifest')).json() as { icons: { src: string; type: string }[] }
+  for (const i of [...m.icons, { src: '/icon-180.png', type: 'image/png' }]) expect((await request.get(i.src)).headers()['content-type'], i.src).toContain(i.type)
+})
+test('buying a car: the lesson comes first, then the state rules', async ({ page }) => {
+  await page.goto('/')
+  for (const [code, rule] of [['OR', /within 10 days of you taking the car/], ['CA', /three calendar days to cancel/]] as const) {
+    await page.evaluate((c) => localStorage.setItem('wingman-state', c), code)
+    await page.goto('/category/cat-57')
+    const lesson = page.getByRole('region', { name: 'Car buying lesson' })
+    await expect(lesson.getByText('"How much can you afford every month?"')).toBeVisible()
+    await expect(lesson.getByRole('row', { name: /7 years/ })).toContainText('$468')
+    await expect(page.getByText(rule)).toBeVisible()
+    const firstLink = page.locator('main a[target="_blank"]').first(), end = lesson.getByText('There will be another car.')
+    expect((await firstLink.boundingBox())!.y).toBeGreaterThan((await end.boundingBox())!.y)
+    for (const w of [320, 390]) { await page.setViewportSize({ width: w, height: 800 }); expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(w) }
+    await scan(page)
+  }
+})
+for (const [id, or, ca] of [['49', /10% in 2027/, /never more than 10%/], ['50', /at least 10 days/, /within 10 court days/], ['51', /two months' rent/, /illegal for a landlord to lock you out/], ['52', /Within 31 days/, /21 days to pay you/], ['53', /take off up to \$300/, /rats, roaches and bed bugs/]] as const) {
+  test(`renting cat-${id}: the lesson comes first, then the state rules`, async ({ page }) => {
+    await page.goto('/')
+    for (const [code, rule] of [['OR', or], ['CA', ca]] as const) {
+      await page.evaluate((c) => localStorage.setItem('wingman-state', c), code)
+      await page.goto(`/category/cat-${id}`)
+      const lesson = page.getByRole('region', { name: 'Renting lesson' })
+      await expect(lesson.getByRole('heading', { name: 'If they say this, you say that' })).toBeVisible()
+      await expect(page.getByText(rule).first()).toBeVisible()
+      const box = (await lesson.boundingBox())!
+      expect((await page.locator('main a[target="_blank"]').first().boundingBox())!.y).toBeGreaterThan(box.y + box.height - 1)
+      await page.setViewportSize({ width: 320, height: 800 }); expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+      await scan(page)
+    }
+  })
+}

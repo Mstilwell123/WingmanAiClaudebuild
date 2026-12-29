@@ -1,0 +1,249 @@
+@cat-61
+i: Don't pay, or agree that you owe it, until they show you proof in writing.
+s: I don't discuss debts by phone. Send me the details in writing.
+d: Ask for the collector's name, company, address and phone number. Give no bank or Social Security details.
+d: When their notice comes, mark 30 days on your calendar.
+d: Not sure it's yours? Dispute it in writing within those 30 days, and ask for proof.
+d: Send letters by certified mail and keep copies.
+d: Real debt? Get any deal in writing before you pay.
+a: Who did I first owe, how much, and when was my last payment?
+a: Is this debt too old to sue over in my state?
+a: If I pay this amount, will you confirm in writing that nothing more is owed?
+f: val | They must send you written details of the debt within five days of first contacting you, unless they already included them. | Within five days after the initial communication
+f: val | If you dispute it in writing within 30 days, they must stop collecting until they send you proof. | shall cease collection of the debt, or any disputed portion thereof
+f: cf1411 | You can tell them in writing to stop contacting you. The debt doesn't go away, and they could still sue. | Stopping communication with a debt collector doesn’t make the debt go away.
+f: cf1537 | A collector can't have you arrested, or threaten to, over an unpaid debt. | A debt collector can’t threaten to or have you arrested for an unpaid debt.
+w: They want gift cards, a wire or crypto today.
+w: A small "good faith" payment on an old debt. In some states it can restart the clock for a lawsuit.
+w: They call your family or your work to shame you.
+v: How long someone can sue over a debt is set by your state. It is often three to six years.
+r: cfpb ftc
+@cat-62
+i: Don't ignore court papers. If you don't answer by the date on them, you can lose automatically.
+s: To the court clerk: How do I file an answer, what does it cost, and is there a fee waiver?
+d: Find the deadline and the court on the papers. Write them down today.
+d: Call the court, on a number you look up yourself, to check that the case is real.
+d: Call legal aid. Ask about defenses such as wrong amount, wrong person or too old.
+d: File a written answer on time, and keep the stamped copy.
+d: Go to every hearing with your papers.
+a: Who owns this debt now, and can they prove it?
+a: How much is the original debt, and how much is interest and fees?
+a: If we settle: Will you dismiss the case, and put that in writing?
+f: cf334 | Read the papers carefully and respond by the date they give. | read the lawsuit carefully and respond by the required deadlines
+f: cf334 | Answering doesn't mean you agree that you owe the debt. | Responding doesn’t mean you’re agreeing that you owe the debt or that it is valid.
+f: cf1439 | In most cases, a creditor needs a court judgment before it can take money from your pay. | Most creditors can only garnish wages or benefits after a court issues a judgment
+f: cf1439 | Laws protect some of your wages, and benefits such as Social Security, from most collectors. | Exemptions protect wages, benefits, and money from garnishment
+w: You're asked to sign a "consent judgment". That means you lose the case. Get advice first.
+w: Thinking a payment plan by phone stops the case. It doesn't. You still have to answer.
+w: Money has already been taken. You may be able to claim it back, but the time is short. Call legal aid today.
+v: You may have only a few weeks to answer. The time, forms and fees depend on your court.
+r: legal cfpb local
+@cat-63
+i: Small claims court is made for people without a lawyer. Your proof matters more than your speech.
+s: You owe me $[amount] for [reason]. If I'm not paid by [date], I will file in small claims court.
+d: Send a short demand letter first, and keep a copy.
+d: Get the exact legal name and address of the person or business you're suing.
+d: Ask the court for the dollar limit, the filing fee, and the last date you can file.
+d: Make three copies of your proof: contract, receipts, photos, messages, and a one-page timeline.
+d: Practice telling your story in two minutes.
+a: To the clerk: How do I deliver the papers to the other side the right way?
+a: To the clerk: Is there free mediation?
+a: To the clerk: If I win, how do I collect?
+f: wexsc | The rules of evidence are usually relaxed, and many people speak for themselves. | The rules of evidence in small-claims courts are typically informal
+f: wexsc | The most you can ask for depends on your state. It is generally between $2,500 and $25,000. | generally between $2,500 and $25,000 depending on the particular state
+w: Winning is not the same as being paid. Think about whether they have a job, a bank account or property.
+w: You are the one being sued and don't show up. You will most likely lose.
+w: Suing the wrong name. Check the business name with your state first.
+v: Limits, fees, time limits, and whether lawyers are allowed depend on your state.
+r: local
+@cat-64
+i: These loans are built to be paid back all at once, and that's how people get stuck. Try other choices first.
+s: I'm taking back my permission for you to take money from my account.
+d: Ask for more time on the bill you're trying to pay. Many companies will say yes.
+d: Ask a credit union about a small loan. Call 211 for help with rent, food or power.
+d: Already have one? Ask the lender for an extended payment plan before the due date.
+d: cf1605 | To stop them taking money from your bank, tell the lender and the bank in writing. Give the bank a stop payment order at least three business days before the payment. | at least three business days before the payment is scheduled
+a: What is the total I'll pay back, in dollars?
+a: What happens if I can't pay it all on that day?
+a: Is this lender licensed in my state?
+f: cf1589 | A fee of $15 for each $100 is common. On a two-week loan, that is an APR of almost 400%. | This equates to an annual percentage rate of almost 400 percent for a two-week loan.
+f: cf1573 | If you "roll over" the loan, you pay a new fee and still owe the full amount. | This fee does not reduce the amount you owe. You will still owe the principal and additional fees for the rollover.
+f: cf1601 | You may be able to pay in smaller amounts over a longer time. It depends on your state's law or the lender's policy. | Whether you can get an extended repayment plan will depend on your state law or on the payday lender’s policy.
+w: A title loan uses your car. Miss a payment and you could lose it.
+w: They want your bank login, or a fee before you get the loan.
+f: cf1631b | You can't be arrested for not paying back a payday loan. But don't ignore a court order. | No, you cannot be arrested for defaulting on a payday loan.
+v: Some states ban these loans or limit the cost.
+r: cfpb local
+@cat-65
+i: Help with federal student loans is free. Never pay a company to change your plan or promise forgiveness.
+s: I don't pay for student loan help. I'll call my loan servicer myself.
+d: Sign in at studentaid.gov to see your loans and the name of your servicer.
+d: Ask your servicer for the lowest payment you qualify for, and get it in writing.
+d: Tell your servicer early if you can't pay. Ask what each choice does to your interest.
+d: Already in default? Ask how to get out of it, before they take money from your pay or tax refund.
+a: Are my loans federal or private?
+a: Which repayment plans are open to me now, and when must I renew?
+a: Does my job count toward forgiveness? How many payments count so far?
+f: cf2100 | A company that wants payment before it helps you with student debt is breaking the law. | companies that request payment for debt relief services before providing help are breaking the law
+f: cf2100 | Don't give your FSA ID to anyone. | Do not provide your FSA ID to anyone.
+f: cf2100 | No company can get you a "special deal" on your federal loans. | do not have the ability to negotiate with your creditors for a “special deal.”
+w: "Immediate forgiveness", or "act today, before the law changes".
+w: They tell you to stop paying or talking to your servicer.
+w: Turning federal loans into a private loan. You lose the federal protections.
+v: Repayment and forgiveness rules have been changing. Check studentaid.gov for today's rules before you decide.
+r: cfpb ftc
+@cat-66
+i: Only cosign if you can pay the whole loan yourself. That's what you are promising.
+s: I care about you, but I don't cosign loans. Can we find another way to help?
+d: Ask to see the full loan papers and the borrower's budget.
+d: Work out if you could make every payment, including late fees.
+d: If you say yes, ask the lender for copies of everything and online access to the loan.
+d: Set an alert for each due date.
+a: Will you tell me right away if a payment is missed?
+a: Is there a way to take me off the loan later? What does it take?
+a: Will this affect my own chance of getting a loan?
+f: cosign | If the borrower doesn't pay, you will have to. | If the borrower doesn't pay the debt, you will have to.
+f: cosign | The lender may be able to come to you first, without trying to collect from the borrower. | The creditor can collect this debt from you without first trying to collect from the borrower.
+f: cf813 | Missed payments can show up on your credit report too. | Any missed payments could also appear on your credit reports
+w: "It's only a signature." or "You'll never have to pay."
+w: You're pushed to decide at the dealer's desk.
+w: Your name is on the loan, but not on the car's title or the lease.
+r: cfpb local
+@cat-67
+i: Ask for time to read it. A fair employer will let you take a contract home.
+s: Thank you. I'd like two days to read this before I sign.
+d: Check that pay, hours, title, start date and benefits match what you were told.
+d: Circle these words: non-compete, arbitration, repay, confidential, and "work we own".
+d: Ask for changes in writing. Keep a signed copy.
+d: For a big job, or a strict non-compete, pay a job lawyer to read it.
+a: What does the non-compete stop me from doing, where, and for how long?
+a: Do I have to pay anything back if I leave?
+a: How is the bonus or commission worked out, and when is it paid?
+f: wexnc | Non-compete rules differ by state. Most states allow reasonable ones, and a few ban almost all of them. | The legality of non-compete agreements differs from state to state.
+f: faa | Even with an arbitration agreement, you can choose to go to court for a sexual harassment or assault claim. | no predispute arbitration agreement or predispute joint-action waiver shall be valid or enforceable with respect to a case
+w: "Everyone signs it, don't worry." Ask them to put that answer in an email.
+w: You must pay for training, gear or a background check before you start. Fake jobs often do this.
+w: They send you a check to deposit and ask you to send part of it on. That's a scam.
+v: Non-compete, final pay and repayment rules depend on your state.
+r: local
+@cat-68
+i: Don't sign a severance paper on the spot. If pay is missing, write down your hours now and act soon.
+s: I'd like to read this at home and get advice. What is the deadline to answer?
+d: Missing pay: make your own list of days, start and stop times, and what you were paid. Save pay stubs.
+d: Ask for the missing pay in writing.
+d: Not fixed? File a free complaint with the federal Wage and Hour Division, or your state labor office.
+d: Severance: ask what you give up, what you get beyond what you're already owed, and what happens to your health insurance.
+d: usa_unemp | Apply for unemployment right away, usually in the state where you worked. | In most cases, you should file for unemployment in the state where you worked instead of in the state where you live.
+a: Is unused vacation paid? When do I get my last paycheck?
+a: Can we change this? More weeks, a good reference, or no non-compete?
+a: Will you fight my unemployment claim?
+f: usa_ot | If you are covered and not exempt, you must get at least one and a half times your hourly pay for hours over 40 in a week. | The overtime rate must be at least 1.5 times the amount of your hourly pay rate.
+f: owbpa | If you're 40 or older and are asked to give up age claims, you must get at least 21 days to think about it, or 45 days in a group layoff. | the individual is given a period of at least 21 days within which to consider the agreement
+f: owbpa | After you sign that kind of agreement, you have 7 days to change your mind. | at least 7 days following the execution
+f: flsa_sol | You usually have two years to sue for unpaid wages, or three if the employer broke the law on purpose. | within two years after the cause of action accrued
+w: "This offer ends today."
+w: You're paid as a contractor but told when, where and how to work. You may really be an employee.
+w: You're told to work before clocking in or after clocking out.
+v: Last paycheck, vacation pay and unemployment rules depend on your state.
+r: local
+@cat-69
+i: Read the date on the letter first. You usually have 60 days to appeal, and faster action can keep money coming.
+s: I got a letter dated [date]. I want to appeal. Please tell me the form and the last day.
+d: Find the letter's date and what it says you can do next.
+d: usa_ssdeath | Call Social Security at 1-800-772-1213, or sign in at ssa.gov. Don't use a number from an ad or text. | call the SSA's main number at 1-800-772-1213
+d: Overpaid? You can ask them to look again, ask them to forgive it, or both.
+d: Can't afford what they're taking? Ask for a smaller monthly amount.
+d: Keep copies of everything you send, and proof of the date.
+a: What exactly was decided, and what records did you use?
+a: If I appeal now, will my payments continue?
+a: Can you send me a copy of my file?
+f: ss909 | You have 60 days after you get the notice to ask for the first appeal, called reconsideration. | Within 60 days after the date you receive notice of the initial determination
+f: ss506 | If the overpayment wasn't your fault and paying it back would be unfair or too hard, they may forgive it. This is called a waiver. | without fault if adjustment or recovery would either defeat the purpose
+f: ss506 | Ask for a waiver within 30 days of the notice, and they won't start taking money until they decide. | within 30 days after receiving a notice of overpayment
+w: Someone calls and says your Social Security number is suspended. Hang up. It's a scam.
+w: Working while on benefits and not reporting it. It can cause a big overpayment.
+w: You missed the 60 days. Appeal anyway, and explain the good reason you were late.
+r: eldercare local
+@cat-70
+i: You can appeal a cut or a denial. If you act before the date on the notice, your benefits may continue while you wait.
+s: I want a fair hearing. Please keep my benefits going until there's a decision.
+d: Find two dates on the notice: the last day to appeal, and the last day to keep your benefits.
+d: Ask for the hearing in writing. Keep proof of the date, such as a stamped copy.
+d: Ask to see your case file before the hearing.
+d: Gather pay stubs, rent, bills and medical papers that show the mistake.
+d: Call legal aid. They do this for free.
+a: What rule did you use, and what facts did you rely on?
+a: What document is missing? Can I send it today?
+a: Can someone come with me or speak for me?
+f: snap15 | For SNAP (food stamps), you can ask for a hearing within 90 days of the action. | A household shall be allowed to request a hearing on any action by the State agency or loss of benefits which occurred in the prior 90 days.
+f: snap15 | If you ask within the time on the notice, your SNAP usually continues at the old amount until the decision. | shall be continued on the basis authorized immediately prior to the notice of adverse action
+f: snap15 | For a state hearing, the state must decide within 60 days of your request. | Within 60 days of receipt of a request for a fair hearing
+w: If you lose, you may have to pay back benefits you got while you waited. Ask about this first.
+w: You missed a renewal letter. Call and ask how to fix it. You may not need to start over.
+w: A text says your EBT card is locked. Don't tap it. Call the number on the back of the card.
+v: Medicaid, cash help and unemployment each have their own deadline, and some are very short. Go by the date on your notice.
+r: local legal
+@cat-71
+i: Stay calm and polite. You can say you want to stay silent and want a lawyer. Never miss a court date.
+s: I want to stay silent. I want a lawyer. Am I free to go?
+d: Stopped by police? Keep your hands where they can see them. Don't run, argue or resist, even if you think it's unfair.
+d: Ask, "Am I free to go?" If yes, leave calmly.
+d: Afterward, write down names, badge numbers, times, and who saw it.
+d: Ticket or summons? Find the court date or the pay-by date, and check it on the court's own website.
+d: Can't pay a fine? Ask the court for a payment plan, a lower amount, or community service before it's due.
+a: To the court: What happens if I just pay? Does it count as guilty or add points?
+a: To the court: How do I ask for a hearing or a public defender?
+f: wexm | When you're in custody, police must tell you about your right to stay silent and to have a lawyer before they question you. | The right to remain silent
+f: wexf | If you agree to a search, you give up some protection. You can say, "I don't agree to a search." | voluntarily consents to
+w: Trying to talk your way out of it. Ask for a lawyer, then stop talking about what happened.
+w: Lying, or showing false papers. That can be a crime by itself.
+w: A call that says there's a warrant and you must pay now. Real courts don't take gift cards or crypto.
+w: Skipping court because you can't pay. That can lead to a warrant.
+v: In some states you must give your name when police stop you. Drivers must show a license. Fine rules depend on your court.
+r: legal local
+@cat-72
+i: Only a lawyer or a representative approved by the Justice Department can give you immigration legal advice.
+s: Are you a lawyer or a DOJ-accredited representative? Please show me proof.
+d: Check a lawyer's license with the state bar. Check a representative on the Justice Department's list.
+d: Get a written contract with the price, in a language you read well.
+d: Keep copies of every form and every receipt number.
+d: Never sign a blank form, or one with facts that aren't true.
+d: Check your case yourself at uscis.gov. Go to every court date.
+d: Write down every deadline and court date. If one is close, tell the lawyer in your first call.
+a: What are my choices, and what are the risks of applying?
+a: What do I pay you, and what is the government fee?
+a: Who will come to court with me?
+f: usc4 | In the United States, a notary public ("notario") is not a lawyer and can't represent you in an immigration case. | In the United States, notary publics are not attorneys and cannot represent you in legal matters, including immigration cases
+f: usc3 | USCIS won't contact you through your personal social media. | will not contact you through your personal social media accounts
+f: usc4 | You can change your lawyer or representative at any time. | At any time, you can change attorneys or accredited representatives
+w: Someone promises a result, a work permit or a fast green card.
+w: They keep your original papers.
+w: You're asked to pay USCIS by gift card, wire or payment app.
+w: Leaving the country, or applying for anything, before you've had advice. It could hurt your case.
+r: legal local
+@cat-86
+i: Start small. Check the rules where you live, know your costs, and don't pay anyone who promises you'll make money.
+s: I want to run a small business from my home. What rules, licenses and permits apply to my address?
+d: Write down what you'll sell, who will buy it, and what it costs you to make or do.
+d: Find a few paying customers before you spend much.
+d: Call your city or county planning office. Ask if your business is allowed at your home.
+d: Rent, or have an HOA? Read your lease or HOA rules before you start.
+d: Call your home insurance company. Ask what isn't covered once you run a business there.
+d: Keep business money apart from your own. Save every receipt.
+a: Do I need a license or permit for this work at this address?
+a: Are there limits on customers, signs, parking, deliveries or noise?
+a: If a customer gets hurt at my home, am I covered?
+a: What taxes will I owe, and when do I pay them?
+f: sba_start | The Small Business Administration can help you plan, and offers free or low-cost advice. | The SBA provides free or low-cost counseling and training
+f: sba_start | There are no federal grants for starting a business. Watch out for anyone who says they can get you one. | There are no federal grants for starting a business
+f: irs_ein | A federal tax ID number (EIN) is free from the IRS. You never have to pay for one. | You never have to pay a fee for an EIN
+f: irs_se | You must file and pay self-employment tax if you clear $400 or more in a year. | Your net earnings from self-employment (excluding church employee income) were $400 or more
+f: irs_est | You generally have to pay tax during the year if you expect to owe $1,000 or more. | generally have to make estimated tax payments if they expect to owe tax of $1,000 or more
+f: irs_509 | You may be able to deduct part of your home costs. In most cases, that space must be used only for business, and regularly. | you can't deduct business expenses for any part of your home that you use both for personal and business purposes
+f: bizopp | If a company sells you a business opportunity covered by the federal rule, it must give you key facts in writing at least 7 days before you sign or pay. | in writing at least seven calendar days before the earlier of the time that the prospective purchaser
+w: You have to pay first for a kit, training or a list of customers.
+w: Someone promises how much you'll earn, or says it takes no work.
+w: You earn more by signing up other people than by selling anything.
+w: A letter or website charges you for something the government gives away free.
+v: Business names, licenses, sales tax and food rules are different in every state and city.
+r: sba ftc

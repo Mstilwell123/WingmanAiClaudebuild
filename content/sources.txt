@@ -1,0 +1,161 @@
+acl_care | https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program | ACL | National Family Caregiver Support Program
+air259 | https://www.law.cornell.edu/cfr/text/14/259.5 | Cornell Law School | 14 CFR § 259.5 - Customer Service Plan
+air260 | https://www.law.cornell.edu/cfr/text/14/260.6 | Cornell Law School | 14 CFR § 260.6 - Refunding fare for flights cancelled or significantly delayed or changed by carriers
+air2602 | https://www.law.cornell.edu/cfr/text/14/260.2 | Cornell Law School | 14 CFR § 260.2 - Definitions
+bizopp | https://www.law.cornell.edu/cfr/text/16/437.2 | Cornell Law School | 16 CFR § 437.2 - The obligation to furnish written documents
+cf1149 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/ | CFPB | What is a power of attorney (POA)?
+cf1151 | https://www.consumerfinance.gov/ask-cfpb/my-family-member-signed-a-power-of-attorney-poa-but-when-i-took-it-to-the-bankcredit-union-i-was-told-the-poa-has-to-be-on-the-bankcredit-unions-form-what-can-i-do-en-1151/ | CFPB | My family member signed a power of attorney (POA) but when I took it to the bank/credit union, I was told the POA has to be on the bank/credit union's form. What can I do?
+cf1159 | https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-an-attorney-who-specializes-in-elder-law-en-1159/ | CFPB | How can I find an attorney who specializes in elder law?
+cf1341 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/ | CFPB | What is a credit freeze or security freeze on my credit report?
+cf1411 | https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-debt-collector-to-stop-contacting-me-en-1411/ | CFPB | How do I get a debt collector to stop calling or contacting me?
+cf1439 | https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-take-or-garnish-my-wages-or-benefits-en-1439/ | CFPB | Can a debt collector take or garnish my wages or benefits?
+cf1469 | https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-contact-me-about-a-deceased-relatives-debts-en-1469/ | CFPB | Can a debt collector contact me about a deceased relative’s debts?
+cf1517 | https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-and-work-with-contractors-to-rebuild-after-a-disaster-en-1517/ | CFPB | How can I find and work with contractors to rebuild after a disaster?
+cf1523 | https://www.consumerfinance.gov/ask-cfpb/how-do-home-insurance-companies-pay-out-claims-en-1523/ | CFPB | How do home insurance companies pay out claims?
+cf1529 | https://www.consumerfinance.gov/ask-cfpb/how-do-i-avoid-scams-and-fraud-after-a-disaster-en-1529/ | CFPB | How do I avoid scams and fraud after a disaster?
+cf1537 | https://www.consumerfinance.gov/ask-cfpb/can-i-be-arrested-for-an-unpaid-debt-en-1537/ | CFPB | Can I be arrested for an unpaid debt?
+cf154 | https://www.consumerfinance.gov/ask-cfpb/what-required-mortgage-closing-services-can-i-shop-for-en-154/ | CFPB | What required mortgage closing services can I shop for?
+cf1541 | https://www.consumerfinance.gov/ask-cfpb/what-are-credit-card-add-on-products-en-1541/ | CFPB | What are credit card “add-on products?”
+cf1573 | https://www.consumerfinance.gov/ask-cfpb/what-does-it-mean-to-renew-or-roll-over-a-payday-loan-en-1573/ | CFPB | What does it mean to renew or roll over a payday loan?
+cf1589 | https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/ | CFPB | What are the costs and fees for a payday loan?
+cf1601 | https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-i-cant-repay-my-payday-loan-en-1601/ | CFPB | What can I do if I can’t repay my payday loan?
+cf1605 | https://www.consumerfinance.gov/ask-cfpb/how-can-i-stop-a-payday-lender-from-electronically-taking-money-out-of-my-bank-or-credit-union-account-en-1605/ | CFPB | How can I stop a payday lender from electronically taking money out of my bank or credit union account?
+cf1631b | https://www.consumerfinance.gov/ask-cfpb/could-i-be-arrested-if-i-dont-pay-back-my-payday-loan-en-1631/ | CFPB | Could I be arrested if I don't pay back my payday loan?
+cf172 | https://www.consumerfinance.gov/ask-cfpb/can-my-final-mortgage-costs-increase-from-what-was-on-my-loan-estimate-en-172/ | CFPB | Can my final mortgage costs increase from what was on my Loan Estimate?
+cf1769 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-fiduciary-en-1769/ | CFPB | What is a fiduciary?
+cf177 | https://www.consumerfinance.gov/ask-cfpb/do-i-need-an-attorney-or-anyone-else-to-represent-me-when-closing-on-a-mortgage-en-177/ | CFPB | Do I need an attorney or anyone else to represent me when closing on a mortgage?
+cf1775 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/ | CFPB | What is a revocable living trust?
+cf1777 | https://www.consumerfinance.gov/ask-cfpb/who-do-i-contact-for-help-with-a-scam-or-fraud-en-1777/ | CFPB | Who do I contact for help with a scam or fraud?
+cf1803 | https://www.consumerfinance.gov/ask-cfpb/does-my-mortgage-servicer-have-to-help-me-avoid-foreclosure-en-1803/ | CFPB | Does my mortgage servicer have to help me avoid foreclosure?
+cf182 | https://www.consumerfinance.gov/ask-cfpb/what-is-the-most-important-thing-for-me-to-do-when-i-get-my-closing-papers-en-182/ | CFPB | What is the most important thing for me to do when I get my closing papers?
+cf1827 | https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-about-medical-credit-cards-and-payment-plans-for-medical-bills-en-1827/ | CFPB | What should I know about medical credit cards and payment plans for medical bills?
+cf186 | https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/ | CFPB | Can I change my mind after I sign the loan closing documents for my second mortgage or refinance? What is the "right of rescission?"
+cf1907 | https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-before-during-and-after-the-mortgage-closing-process-en-1907/ | CFPB | What should I do before, during, and after the mortgage closing process?
+cf1945 | https://www.consumerfinance.gov/ask-cfpb/are-condoco-op-fees-or-homeowners-association-dues-included-in-my-monthly-mortgage-payment-en-1945/ | CFPB | Are condo/co-op fees or homeowners' association dues included in my monthly mortgage payment?
+cf2082 | https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-having-problems-with-my-escrow-or-impound-account-en-2082/ | CFPB | What should I do if I’m having problems with my escrow or impound account?
+cf2094 | https://www.consumerfinance.gov/ask-cfpb/what-are-some-classic-warning-signs-of-possible-fraud-and-scams-en-2094/ | CFPB | What are some classic warning signs of possible fraud and scams?
+cf2100 | https://www.consumerfinance.gov/ask-cfpb/what-are-the-signs-of-a-student-loan-scam-en-2100/ | CFPB | What are the signs of a student loan scam?
+cf2102 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-tenant-screening-report-en-2102/ | CFPB | What is a tenant screening report?
+cf2104 | https://www.consumerfinance.gov/ask-cfpb/how-long-can-information-like-eviction-actions-and-lawsuits-stay-on-my-tenant-screening-record-en-2104/ | CFPB | How long can information, like eviction actions and lawsuits, stay on my tenant screening record?
+cf2105 | https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-my-rental-application-is-denied-because-of-a-tenant-screening-report-en-2105/ | CFPB | What should I do if my rental application is denied because of a tenant screening report?
+cf2123 | https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/ | CFPB | What is a “surprise medical bill” and what should I know about the No Surprises Act?
+cf235 | https://www.consumerfinance.gov/ask-cfpb/what-are-my-responsibilities-as-a-reverse-mortgage-loan-borrower-en-235/ | CFPB | What are my responsibilities as a reverse mortgage loan borrower?
+cf236 | https://www.consumerfinance.gov/ask-cfpb/when-do-i-have-to-pay-back-a-reverse-mortgage-loan-en-236/ | CFPB | When do I have to pay back a reverse mortgage loan?
+cf237 | https://www.consumerfinance.gov/ask-cfpb/how-much-does-a-reverse-mortgage-loan-cost-en-237/ | CFPB | How much does a reverse mortgage loan cost?
+cf334 | https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-im-sued-by-a-debt-collector-or-creditor-en-334/ | CFPB | What should I do if I’m sued by a debt collector or creditor?
+cf731 | https://www.consumerfinance.gov/ask-cfpb/what-kind-of-auto-insurance-options-are-available-when-financing-a-car-en-731/ | CFPB | What kind of auto insurance options are available when financing a car?
+cf795 | https://www.consumerfinance.gov/ask-cfpb/can-i-negotiate-the-interest-rate-on-an-auto-loan-with-the-dealer-en-795/ | CFPB | Can I negotiate a car loan interest rate with the dealer?
+cf807 | https://www.consumerfinance.gov/ask-cfpb/am-i-required-to-purchase-an-extended-warranty-or-guaranteed-asset-protection-gap-insurance-from-a-lender-or-dealer-to-get-an-auto-loan-en-807/ | CFPB | Am I required to purchase an extended warranty, Guaranteed Asset Protection (GAP) insurance, or credit insurance from a lender or dealer to get an auto loan?
+cf813 | https://www.consumerfinance.gov/ask-cfpb/should-i-agree-to-co-sign-someone-elses-car-loan-en-813/ | CFPB | Should I agree to co-sign someone else’s car loan?
+cf825 | https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-manufacturers-warranty-and-an-extended-vehicle-warranty-or-service-contract-en-825/ | CFPB | What are the differences between a manufacturer’s warranty and an extended vehicle warranty or service contract?
+cf865 | https://www.consumerfinance.gov/ask-cfpb/what-happens-if-my-car-is-repossessed-en-865/ | CFPB | What happens if my car is repossessed?
+cf_ev | https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/ | CFPB | Help for renters
+cf_nh | https://www.consumerfinance.gov/compliance/circulars/circular-2022-05-debt-collection-and-consumer-reporting-practices-involving-invalid-nursing-home-debts/ | CFPB | Consumer Financial Protection Circular 2022-05: Debt collection and consumer reporting practices involving invalid nursing home debts
+cisa_app | https://www.cisa.gov/news-events/news/privacy-and-mobile-device-apps | CISA | Privacy and Mobile Device Apps
+cisa_home | https://www.cisa.gov/news-events/news/home-network-security | CISA | Home Network Security
+cisa_mal | https://www.cisa.gov/news-events/news/protecting-against-malicious-code | CISA | Protecting Against Malicious Code
+cisa_mfa | https://www.cisa.gov/secure-our-world/turn-mfa | CISA | Protect your accounts with MFA
+cisa_phish | https://www.cisa.gov/secure-our-world/recognize-and-report-phishing | CISA | Know how to spot phishing
+cisa_pw | https://www.cisa.gov/secure-our-world/use-strong-passwords | CISA | Use strong passwords
+cisa_rec | https://www.cisa.gov/news-events/news/recovering-viruses-worms-and-trojan-horses | CISA | Recovering from Viruses, Worms, and Trojan Horses
+cisa_spy | https://www.cisa.gov/news-events/news/recognizing-and-avoiding-spyware | CISA | Recognizing and Avoiding Spyware
+cisa_upd | https://www.cisa.gov/secure-our-world/update-software | CISA | Keep your devices up to date
+cms_bill | https://www.cms.gov/medical-bill-rights | CMS | Medical bill rights
+cms_unins | https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-medical-bill-rights/know-your-medical-bill-rights-when-not-using-insurance | CMS | Know your medical bill rights when not using insurance
+cool | https://www.law.cornell.edu/cfr/text/16/429.1 | Cornell Law School | 16 CFR § 429.1 - The Rule
+cool0 | https://www.law.cornell.edu/cfr/text/16/429.0 | Cornell Law School | 16 CFR § 429.0 - Definitions
+cosign | https://www.law.cornell.edu/cfr/text/16/444.3 | Cornell Law School | 16 CFR § 444.3 - Unfair or deceptive cosigner practices
+doj1 | https://www.justice.gov/elderjustice/financial-exploitation | U.S. Department of Justice | Financial exploitation
+doj_elder | https://www.justice.gov/elderjustice/find-support-elder-abuse | U.S. Department of Justice | Find help or report abuse
+efta | https://www.law.cornell.edu/cfr/text/12/1005.10 | Cornell Law School | 12 CFR § 1005.10 - Preauthorized transfers
+en4 | https://www.energy.gov/eere/solar/homeowners-guide-going-solar | U.S. Department of Energy | Homeowner’s Guide to Solar
+eyerule | https://www.law.cornell.edu/cfr/text/16/456.2 | Cornell Law School | 16 CFR § 456.2 - Separation of examination and dispensing
+faa | https://www.law.cornell.edu/uscode/text/9/402 | Cornell Law School | 9 U.S. Code § 402 - No validity or enforceability
+fcba | https://www.law.cornell.edu/uscode/text/15/1666 | Cornell Law School | 15 U.S. Code § 1666 - Correction of billing errors
+fda_age | https://www.fda.gov/drugs/information-consumers-and-patients-drugs/you-age-you-and-your-medicines | FDA | As You Age: You and Your Medicines
+fda_pain | https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-about-pain-relievers-pets | FDA | Get the Facts about Pain Relievers for Pets
+fda_talk | https://www.fda.gov/drugs/tips-seniors/stop-learn-go-tips-talking-your-pharmacist-learn-how-use-medicines-safely | FDA | Stop - Learn - Go: Tips for Talking with Your Pharmacist to Learn How to Use Medicines Safely
+fda_xyl | https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs | FDA | Paws Off Xylitol; It's Dangerous for Dogs
+fha10 | https://www.law.cornell.edu/uscode/text/42/3610 | Cornell Law School | 42 U.S. Code § 3610 - Administrative enforcement; preliminary matters
+fha17 | https://www.law.cornell.edu/uscode/text/42/3617 | Cornell Law School | 42 U.S. Code § 3617 - Interference, coercion, or intimidation
+finra_tc | https://www.finra.org/investors/learn-to-invest/brokerage-accounts/establish-trusted-contact | FINRA | Establish a trusted contact
+flsa_sol | https://www.law.cornell.edu/uscode/text/29/255 | Cornell Law School | 29 U.S. Code § 255 - Statute of limitations
+fun2 | https://www.law.cornell.edu/cfr/text/16/453.2 | Cornell Law School | 16 CFR § 453.2 - Price disclosures
+fun3 | https://www.law.cornell.edu/cfr/text/16/453.3 | Cornell Law School | 16 CFR § 453.3 - Misrepresentations
+fun4 | https://www.law.cornell.edu/cfr/text/16/453.4 | Cornell Law School | 16 CFR § 453.4 - Required purchase of funeral goods or funeral services
+heirs | https://files.consumerfinance.gov/f/documents/cfpb_jith_heirs_guide.pdf | CFPB | Planning for your home and heirs (guide)
+hud_fair | https://www.hud.gov/helping-americans/fair-housing-act-overview | HUD | Housing Discrimination Under the Fair Housing Act
+inv_ann | https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities | Investor.gov | Annuities
+inv_check | https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional | Investor.gov | Check Out Your Investment Professional
+inv_crypto | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-alert-watch-out-fraudulent-digital-asset-and-crypto-trading-websites | Investor.gov | Investor Alert: Watch Out for Fraudulent Digital Asset and “Crypto” Trading Websites
+inv_flags | https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist | Investor.gov | Red Flags of Investment Fraud Checklist
+inv_vann | https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/variable-annuities | Investor.gov | Variable Annuities
+irs_509 | https://www.irs.gov/taxtopics/tc509 | IRS | Topic no. 509, Business use of home
+irs_dec | https://www.irs.gov/individuals/deceased-person | IRS | Deceased person
+irs_ein | https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number | IRS | Get an employer identification number
+irs_est | https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes | IRS | Estimated taxes
+irs_home | https://www.irs.gov/taxtopics/tc701 | IRS | Topic no. 701, Sale of your home
+irs_se | https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes | IRS | Self-employment tax
+irs_solar | https://www.irs.gov/credits-deductions/residential-clean-energy-credit | IRS | Residential Clean Energy Credit
+mag2 | https://www.law.cornell.edu/uscode/text/15/2302 | Cornell Law School | 15 U.S. Code § 2302 - Rules governing contents of warranties
+mag4 | https://www.law.cornell.edu/uscode/text/15/2308 | Cornell Law School | 15 U.S. Code § 2308 - Implied warranties
+mailorder | https://www.law.cornell.edu/cfr/text/16/435.2 | Cornell Law School | 16 CFR § 435.2 - Mail, Internet, or telephone order sales
+med_aid | https://www.medicare.gov/basics/costs/help/medicaid | Medicare.gov | Medicaid
+med_dent | https://www.medicare.gov/coverage/dental-services | Medicare.gov | Dental services
+med_drughelp | https://www.medicare.gov/basics/costs/help/drug-costs | Medicare.gov | Help with drug costs
+med_eye | https://www.medicare.gov/coverage/eye-exams-routine | Medicare.gov | Routine eye exams
+med_hh | https://www.medicare.gov/coverage/home-health-services | Medicare.gov | Home Health Services Coverage
+med_ltc | https://www.medicare.gov/coverage/long-term-care | Medicare.gov | Long Term Care Coverage
+med_ment | https://www.medicare.gov/coverage/mental-health-care-outpatient | Medicare.gov | Outpatient Mental Health Coverage
+med_pen | https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties | Medicare.gov | Avoid late enrollment penalties
+med_snf | https://www.medicare.gov/coverage/skilled-nursing-facility-care | Medicare.gov | SNF Care Coverage
+med_start | https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start | Medicare.gov | When does Medicare coverage start?
+mv401 | https://www.law.cornell.edu/cfr/text/49/375.401 | Cornell Law School | 49 CFR § 375.401 - Must I estimate charges?
+mv403 | https://www.law.cornell.edu/cfr/text/49/375.403 | Cornell Law School | 49 CFR § 375.403 - How must I provide a binding estimate?
+mv407 | https://www.law.cornell.edu/cfr/text/49/375.407 | Cornell Law School | 49 CFR § 375.407 - Under what circumstances must I relinquish possession of a collect-on-delivery shipment transported under a non-binding estimate?
+nh15b | https://www.law.cornell.edu/uscode/text/42/1396r | Cornell Law School | 42 U.S. Code § 1396r - Requirements for nursing facilities
+nhtsa120 | https://www.law.cornell.edu/uscode/text/49/30120 | Cornell Law School | 49 U.S. Code § 30120 - Remedies for defects and noncompliance
+nimh_help | https://www.nimh.nih.gov/health/find-help | NIMH | Help for Mental Illnesses
+oag_pc | https://oag.ca.gov/privacy/facts/online-privacy/protect-your-computer | California Attorney General | Protect Your Computer From Viruses, Hackers, and Spies
+odo | https://www.law.cornell.edu/cfr/text/49/580.5 | Cornell Law School | 49 CFR § 580.5 - Disclosure of odometer information
+owbpa | https://www.law.cornell.edu/uscode/text/29/626 | Cornell Law School | 29 U.S. Code § 626 - Recordkeeping, investigation, and enforcement
+r501 | https://www.law.cornell.edu/cfr/text/26/1.501(r)-6 | Cornell Law School | 26 CFR § 1.501(r)-6 - Billing and collection
+resc | https://www.law.cornell.edu/cfr/text/12/1026.23 | Cornell Law School | 12 CFR § 1026.23 - Right of rescission
+rosca | https://www.law.cornell.edu/uscode/text/15/8403 | Cornell Law School | 15 U.S. Code § 8403 - Negative option marketing on the Internet
+sba_start | https://www.usa.gov/start-business | USA.gov | How to start and fund your own business
+snap15 | https://www.law.cornell.edu/cfr/text/7/273.15 | Cornell Law School | 7 CFR § 273.15 - Fair hearings
+sol1 | https://www.consumerfinance.gov/archive/newsroom/consumer-advisory-steer-clear-of-costly-and-complex-loans-for-solar-energy-installation/ | CFPB | Consumer advisory on solar loans (2024, archived)
+ss506 | https://www.law.cornell.edu/cfr/text/20/404.506 | Cornell Law School | 20 CFR § 404.506 - When waiver may be applied and how to process the request
+ss909 | https://www.law.cornell.edu/cfr/text/20/404.909 | Cornell Law School | 20 CFR § 404.909 - How to request reconsideration
+trustpdf | https://files.consumerfinance.gov/f/documents/cfpb_msem_help-for-trustees-cobrand_guide.pdf | CFPB | Help for trustees under a revocable living trust (guide)
+ucc609 | https://www.law.cornell.edu/ucc/9/9-609 | Cornell Law School | § 9-609. SECURED PARTY’S RIGHT TO TAKE POSSESSION AFTER DEFAULT
+ucp | https://www.law.cornell.edu/wex/security_deposit | Cornell Law School | security deposit
+usa_care | https://www.usa.gov/disability-caregiver | USA.gov | Get paid as a caregiver for a family member
+usa_death | https://www.usa.gov/death-loved-one | USA.gov | Dealing with the death of a loved one
+usa_evict | https://www.usa.gov/avoid-eviction | USA.gov | Avoid eviction
+usa_freeze | https://www.usa.gov/credit-freeze | USA.gov | How to place or lift a security freeze on your credit report
+usa_hdisc | https://www.usa.gov/housing-discrimination-complaints | USA.gov | Identify and complain about rental housing discrimination
+usa_id | https://www.usa.gov/identity-theft | USA.gov | Identity theft
+usa_imp | https://www.usa.gov/imposter-scams | USA.gov | Imposter scams
+usa_legal | https://www.usa.gov/legal-aid | USA.gov | Find a lawyer for affordable legal aid
+usa_mental | https://www.usa.gov/mental-health | USA.gov | Find help for mental health
+usa_online | https://www.usa.gov/online-purchase-complaints | USA.gov | Where to file a complaint about an online purchase
+usa_ot | https://www.usa.gov/overtime-pay | USA.gov | Overtime pay
+usa_ssdeath | https://www.usa.gov/social-security-report-a-death | USA.gov | Report the death of a Social Security or Medicare beneficiary
+usa_tenant | https://www.usa.gov/tenant-rights | USA.gov | How to file a complaint against a landlord
+usa_unemp | https://www.usa.gov/unemployment-benefits | USA.gov | Unemployment benefits
+usa_util | https://www.usa.gov/help-with-utility-bills | USA.gov | Help with utility bills
+usc3 | https://www.uscis.gov/avoid-scams/common-scams | USCIS | Common Scams
+usc4 | https://www.uscis.gov/avoid-scams/find-legal-services | USCIS | Legal Services
+usedcar | https://www.law.cornell.edu/cfr/text/16/455.2 | Cornell Law School | 16 CFR § 455.2 - window form
+val | https://www.law.cornell.edu/uscode/text/15/1692g | Cornell Law School | 15 U.S. Code § 1692g - Validation of debts
+vawa | https://www.law.cornell.edu/uscode/text/34/12491 | Cornell Law School | 34 U.S. Code § 12491 - Housing protections for victims of domestic violence, dating violence, sexual assault, and stalking
+wexf | https://www.law.cornell.edu/wex/fourth_amendment | Cornell Law School | Fourth Amendment
+wexhab | https://www.law.cornell.edu/wex/implied_warranty_of_habitability | Cornell Law School | implied warranty of habitability
+wexlemon | https://www.law.cornell.edu/wex/lemon_law | Cornell Law School | lemon law
+wexli | https://www.law.cornell.edu/wex/mechanic%27s_lien | Cornell Law School | mechanic's lien
+wexm | https://www.law.cornell.edu/wex/miranda_warning | Cornell Law School | Miranda warning
+wexnc | https://www.law.cornell.edu/wex/covenant_not_to_compete | Cornell Law School | covenant not to compete
+wexpr | https://www.law.cornell.edu/wex/probate | Cornell Law School | probate
+wexsc | https://www.law.cornell.edu/wex/small_claims_court | Cornell Law School | small claims court
+wextr | https://www.law.cornell.edu/wex/trustee | Cornell Law School | trustee

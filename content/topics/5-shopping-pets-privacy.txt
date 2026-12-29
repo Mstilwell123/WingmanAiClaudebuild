@@ -1,0 +1,246 @@
+@cat-73
+i: Cancel in writing, save the proof, and check your next statement.
+s: Please cancel my subscription today and send me an email that confirms it.
+d: Go through your card and bank statements for charges that repeat.
+d: Find out where you signed up: the website, your phone's app store, or by phone. Cancel in that same place.
+d: Take a screenshot of the page that confirms you cancelled.
+d: Still charged? Dispute it with your card company in writing.
+d: Put the end date of every free trial on your calendar, a few days early.
+a: What is the last date I'll be charged?
+a: Is there a fee to cancel? Show me where I agreed to it.
+a: Can I have a refund for the time I didn't use?
+a: When does this renew, and what will the new price be?
+f: rosca | An online seller that keeps charging you must give you a simple way to stop the charges. | provides simple mechanisms for a consumer to stop recurring charges
+f: fcba | For a credit card, your written dispute must reach the card company within 60 days after the first bill with the charge was sent. | within sixty days after having transmitted to an obligor a statement
+f: efta | You can stop an automatic bank payment by telling your bank at least three business days before it's due. | by notifying the financial institution orally or in writing at least three business days before the scheduled date of the transfer
+w: You're sent from person to person, or offered deals, until you give up. Just repeat, "Please cancel it now."
+w: Stopping the card payment without cancelling. The company may say you still owe it.
+w: A "refund" caller who wants to get into your computer.
+r: ftc local
+@cat-74
+i: You can leave the presentation at any time. If you signed, look for the cancel date in the contract today.
+s: No, thank you. I'm leaving now. Please give me the gift you promised.
+d: Before you go, set a time to leave, and leave your credit card in the room.
+d: Just signed? Your state probably gives you a few days to cancel. Send the letter the exact way the contract says, and keep proof.
+d: Want out of an older one? Call the resort first, and ask if it has a program to take it back.
+d: Look up what the same timeshare sells for used. It is often very little.
+a: What are the yearly fees, and how much have they gone up?
+a: When does this contract end? Would my children be stuck with it?
+a: Can I really book the weeks I want?
+f: cool0 | The federal three-day rule doesn't cover the sale of real estate, so your state's timeshare law and your contract matter most. | Pertaining to the sale or rental of real property
+f: cf1777 | If a timeshare "exit" or resale company took your money, report it to the FTC and your state attorney general. | your state attorney general
+w: An exit or resale company that wants a big fee first, or says it already has a buyer.
+w: Someone tells you to stop paying your fees. That can hurt your credit.
+w: "It's an investment." Most timeshares lose value.
+w: They open a new credit card for you during the sale.
+v: The number of days to cancel, and how to do it, are set by state law.
+r: consumer ftc aarp
+@cat-75
+i: Get a written estimate after they look at your things. Never pay a large deposit, and never sign blank papers.
+s: Please give me a binding estimate in writing, after you've looked at everything I'm moving.
+d: Get three estimates from companies that look at your home in person or by video.
+d: For a move to another state, look up the company's USDOT number on the federal mover site, FMCSA.
+d: Make your own list of boxes and furniture, with photos.
+d: Carry medicines, papers, jewelry and keys with you.
+d: Check everything before you sign at delivery. Write any damage on the form.
+a: Are you the mover, or a broker who gives the job to someone else?
+a: Is this estimate binding? What could make the price go up?
+a: What do you pay if you lose or break something?
+f: mv401 | For a move between states, the mover must give you a written estimate. | you must provide a written estimate of the total charges and indicate whether it is a binding or a non-binding estimate
+f: mv407 | With a non-binding estimate, the mover must hand over your things once you pay up to 110 percent of it. You may be billed for the rest later. | pays you up to 110 percent of the non-binding estimate
+f: mv403 | With a binding estimate, you pay the price in the estimate, unless you add things or services. | The individual shipper must pay the amount for the services included in your estimate.
+w: The price jumps once your things are on the truck. If they won't unload, call the police and file a complaint with FMCSA.
+w: No company name on the truck, no address, and cash only.
+w: The basic coverage is free, but pays only a small amount for each pound. Ask about full value protection.
+v: Moves inside one state follow that state's rules, not the federal ones.
+r: consumer ftc local
+@cat-76
+i: No course can promise you income. Take a week, and check the refund rules before you pay.
+s: Please email me the full price, the refund policy and the contract. I'll decide next week.
+d: Search the name with "refund", "complaint" and "lawsuit".
+d: Look for free classes first, at your library, community college or local small business center.
+d: Pay by credit card, not a loan, wire or payment app.
+d: Already paid? Read the refund terms today, and ask for your money back in writing.
+a: What do most students earn, not just the best ones? Can I see proof?
+a: What is the total price, including the next levels?
+a: Who will teach me, and how many hours of their time do I get?
+a: When does my access end? What is the last day to ask for a refund?
+f: inv_flags | Promises of great wealth are a common sign of fraud. | Promises of great wealth and guaranteed returns
+f: fcba | If you paid by credit card and didn't get what was promised, you may be able to dispute it. Write within 60 days after the bill was sent. | within sixty days after having transmitted to an obligor a statement
+w: You're told to open new credit cards or tell lenders something untrue.
+w: "The price goes up at midnight."
+w: The cheap class is mostly a sales pitch for a much more expensive one.
+w: You must sign that you won't post a bad review.
+r: ftc aarp local
+@cat-77
+i: If the airline cancels and you choose not to go, you can get your money back. You don't have to take a voucher.
+s: You cancelled my flight and I'm not taking another one. I want a refund to my card, not a voucher.
+d: Take a photo of the board, and save every message from the airline.
+d: Ask for a new flight and a refund price at the same time, then choose.
+d: Keep receipts for food, a hotel and rides.
+d: Bag missing? File a report before you leave the airport, and keep the number.
+d: No help? Complain to the airline in writing, then to the U.S. Department of Transportation.
+a: Can you put me on another airline at no extra cost?
+a: Will you pay for a meal or hotel? Where is that written?
+a: To a hotel or rental site: What is the full price with all fees? What is the last day to cancel for free?
+f: air260 | If a flight is cancelled or changed a lot and you choose not to travel, you must get a full refund, even on a nonrefundable ticket. | must provide a full and prompt refund of the airfare
+f: air2602 | A big change includes leaving much earlier or arriving much later: 3 hours or more for U.S. flights, 6 hours or more for international. | three hours or more for domestic itineraries and six hours or more for international itineraries
+f: air259 | If you book at least a week before the flight, airlines must let you hold the price or cancel without penalty for 24 hours. | for at least twenty-four hours after the reservation is made
+w: A "customer service" number from an online search. Use the number on the airline's own site or your ticket.
+w: A rental host asks you to pay outside the website.
+w: Travel insurance that doesn't cover changing your mind. Read what is not covered.
+w: "You won a free trip", and all you have to pay is the fees.
+r: ftc local
+@cat-78
+i: Look for the return date and the warranty before you argue. Then ask in writing for what you want: repair, replacement or refund.
+s: This broke on [date]. It's under warranty. Please repair it, replace it or refund me by [date].
+d: Find the receipt, the order email, the serial number and the warranty.
+d: Take photos or a video of the problem.
+d: Contact the store first, then the maker. Write down names and dates.
+d: Check whether your credit card adds extra warranty or return coverage.
+d: Still no? Dispute the charge, complain to your state consumer office, or use small claims court.
+a: What does the warranty cover, and who pays for shipping?
+a: Is there a restocking fee?
+a: Which words in the warranty are you using to say no?
+f: mag2 | A company generally can't cancel your warranty just because you used another brand's part or a different repair shop. | by brand, trade, or corporate name
+f: mag4 | If a company gives you a written warranty, it can't take away the basic "implied" warranty that a product should work. It may limit how long that lasts. | No supplier may disclaim or modify (except as provided in subsection (b)) any implied warranty to a consumer
+f: mailorder | An online order that doesn't ship on time: the seller must let you cancel and get your money back. | to cancel the buyer`s order and receive a prompt refund
+w: No federal law makes a store take back something just because you changed your mind. The store's policy decides.
+w: An extended warranty that repeats what the maker already gives you.
+w: You're told to call a "support" number that wants to get into your computer.
+v: Some states give you more warranty and refund rights.
+r: consumer ftc
+@cat-79
+i: Ask for the price before the treatment, and ask what is most important today. Good vets are used to this question.
+s: I love my pet, and my budget is $[amount]. What would you do first?
+d: Emergency signs: trouble breathing, collapse, bleeding that won't stop, a seizure, can't pass urine, a swollen hard belly, or eating something poisonous. Call the nearest emergency vet now.
+d: Write down what you've seen: when it began, eating, drinking, bathroom, energy.
+d: Bring all medicines, food names and any past records.
+d: Ask for a written estimate with a low and a high price.
+a: What do you think is wrong, and how sure are you?
+a: What will this test change about the treatment?
+a: Is there a less costly choice that is still kind to my pet?
+a: What should I watch for at home, and when should I come back?
+a: Is it safe to wait a day for a second opinion? Can I have the records and X-rays to take with me?
+f: cf1827 | Vet offices may offer a medical credit card. If you don't pay it all off in the promotion time, you may owe a lot of interest. | if you make late payments or have an unpaid balance once this promotional period ends
+w: You're asked to sign a blank or "as needed" approval. Set a dollar limit, and ask them to call you before they go over it.
+w: You feel guilty about the cost. Choosing a simpler plan is not being a bad owner.
+w: You can't pay. Ask about payment plans, vet schools, local shelters and pet charities.
+r: local
+@cat-80
+i: Read what isn't covered before you look at the price. Problems your pet already has usually aren't covered.
+s: Please send me the full policy and a list of what is not covered, before I buy.
+d: Get your pet's full vet records first. The company will look at them.
+d: Compare three plans with the same deductible, payback percent and yearly limit.
+d: Work out the cost over your pet's whole life. The price usually goes up as pets get older.
+d: Think about saving the same amount each month.
+a: How do you decide what is "pre-existing"?
+a: How long do I wait before coverage starts, for accidents, illness and knee or hip problems?
+a: Do you pay the vet, or do I pay first and wait?
+a: Does the exam fee count? What about dental, or special food?
+a: How much did prices go up last year for a pet like mine?
+a: Is there a yearly or lifetime limit on what you pay?
+w: A "wellness plan" isn't insurance. Add up what you would really use.
+w: Switching companies. A problem covered now may count as pre-existing with the new one.
+w: A claim is denied. Ask for the reason in writing, and ask your vet to help you appeal.
+v: Your state insurance department oversees these policies and takes complaints. Free look periods depend on the state.
+r: local
+@cat-81
+i: Never give a pet human medicine unless your vet says so. Some common ones can kill.
+s: May I have a written prescription, so I can compare prices?
+d: Swallowed something bad? Call your vet or an animal poison line right away. Have the package with you.
+d: Ask the vet the exact dose, how often, for how long, and what to do if you miss one.
+d: Tell the vet about everything your pet takes, including flea products and supplements.
+d: Compare prices at your vet, a local pharmacy and an online pharmacy.
+d: Buy online only from a pharmacy that asks for a prescription and is licensed in your state.
+a: Is there a generic, or a human pharmacy that sells the same thing for less?
+a: What side effects mean I should stop and call you?
+a: Can it be given with food? Does it need to be kept cold?
+f: fda_pain | Pain pills for people, such as ibuprofen, naproxen or acetaminophen, may harm your pet. Call the vet before you give any. | Before reaching for any of the bottles, STOP and call your veterinarian.
+w: Dog flea medicine on a cat. Some kinds are poisonous to cats.
+w: A website that says "no prescription needed", or has no address or phone number.
+w: The pills look different from last time. Call before you give them.
+f: fda_xyl | Xylitol, a sweetener in many sugar-free gums and candies, can poison dogs. Call a vet right away if your dog eats some. | call your vet, emergency clinic, or animal poison control center right away
+v: Whether a vet must give you a written prescription depends on your state. Most will if you ask.
+r: local
+@cat-82
+i: Start with your email. If someone gets into it, they can reset everything else.
+s: I never share codes or passwords, not even with support.
+d: cisa_pw | Make each password long, at least 16 characters, and different for every account. | Use a different, randomly generated password of at least 16 characters for every account.
+d: cisa_pw | Use a password manager to make and remember them. | Creating and storing strong passwords with the help of a password manager
+d: cisa_mfa | Turn on two-step sign-in (MFA) for email, bank and phone accounts. | adds an extra layer of protection by requiring two or more ways to verify a user’s identity
+d: cisa_upd | Turn on automatic updates for your phone and computer. | turn on automatic updates in the device or application security settings
+d: Hacked? From another device, change the password, sign out everywhere, and check that the recovery phone and email are still yours.
+d: Then tell your contacts, and call your bank if money accounts could be involved.
+a: Did I use this same password anywhere else?
+a: Who can get into my accounts if I'm sick or die? Where is that written down?
+a: Can I use an app or a security key, not a text code?
+f: cisa_mfa | A second step protects you even if someone steals your password. | Even if an unauthorized user steals your password, they won’t be able to meet the second step requirement to access your accounts.
+w: Someone asks you to read back a code. That code is the key to your account.
+w: A pop-up or caller says you're hacked and must call now.
+w: You get a sign-in approval you didn't ask for. Tap "No", then change your password.
+w: A notebook of passwords is fine at home if it's locked away. Don't carry it with you.
+r: aarp ftc
+@cat-83
+i: You don't have to fill in every box. Share the least you can.
+s: Why do you need that, and what happens if I don't give it?
+d: On your phone, open Settings, then Privacy. Turn off location, microphone and contacts for apps that don't need them.
+d: On social media, set your posts to friends only. Hide your birthday, phone number and hometown.
+d: Delete apps and accounts you don't use.
+d: Search your own name. Ask people-search sites to take your page down. It's free to ask.
+d: Freeze your credit, so stolen details are less useful.
+a: Will you sell or share my information? How do I say no?
+a: Can I use this without making an account?
+a: How do I delete my data?
+f: usa_freeze | A credit freeze is free. You ask each of the three credit companies. | for free by contacting each of the three major credit reporting agencies
+f: cisa_phish | Phishing messages try to get you to open something harmful or share private details. | Phishing tricks you into opening malicious attachments or sharing sensitive information.
+w: Quizzes that ask your first pet, first car or mother's maiden name. Those are security answers.
+w: Posting travel plans while you're away.
+w: A friend request from someone you're already friends with. The account may be fake.
+w: Someone is using your phone or accounts to track you. If you're afraid of a partner, get help from a safer device. Call 1-800-799-7233.
+v: Some states give you the right to see or delete the data a company has on you.
+r: aarp ftc local
+@cat-84
+i: Change the password first, then turn off what you don't use. Cameras and speakers need the most care.
+s: Before you leave, please show me how to change the password, and take your own access off.
+d: cisa_home | Change the password that came with your Wi-Fi router and every device. | Change your router’s administrator password to help protect it from an attack using default credentials.
+d: Turn on two-step sign-in for the camera and lock apps.
+d: Turn on automatic updates. Replace devices the maker no longer updates.
+d: Put guests and smart devices on a separate "guest" Wi-Fi network.
+d: Point cameras away from bedrooms, bathrooms and the neighbors.
+d: Look at who has access to the app. Remove old roommates, ex-partners and installers.
+a: Before you buy: Is there a monthly fee, and what stops working without it?
+a: Where are the videos kept, and who can see them?
+a: How many years will you send security updates?
+a: Will the door lock or heat still work if the internet goes out?
+f: cisa_pw | Use long passwords, at least 16 characters, with a different one for each device. | Use a different, randomly generated password of at least 16 characters for every account.
+f: cisa_upd | Updates fix security problems, so turn on automatic ones. | many software updates are created to fix security risks
+w: Moving in or selling? Reset every lock, camera and thermostat that stays with the house.
+w: Lights, heat or locks change by themselves. Someone may still have access. If you feel unsafe, call 911.
+w: Buying things by voice is turned on. Add a PIN or turn it off.
+w: Don't count on a smart speaker to reach 911. Many can't. Keep a phone close.
+v: Rules about recording sound and video of other people depend on your state.
+r: ftc local
+@cat-87
+i: A free app, game, video player or "cleaner" can hide software that spies on you or steals from you. That's called malware.
+s: I don't install anything because a caller, a pop-up or a message told me to. I'll look it up myself.
+d: cisa_app | Get apps only from your phone's or computer's official app store. | limiting your download sources to official app stores
+d: cisa_app | Read the reviews and look up who made it, even in the official store. | always read the reviews and research the developer
+d: cisa_app | See what it asks for. A flashlight doesn't need your contacts. Say no if it doesn't fit the job. | determine whether the data it is asking to access is related to the purpose of the app
+d: cisa_spy | A pop-up appears? Don't tap any button inside it. Close it with the X at the top. | click on the "X" icon in the titlebar instead of a "close" link within the window
+d: cisa_app | Install updates when they come out. Delete apps you don't use. | installing app updates as they are released
+d: cisa_rec | Think you have malware? First, turn off Wi-Fi and disconnect from the internet. | disconnect your computer from the internet
+d: cisa_rec | Next, run a full scan with antivirus software you already trust. | perform a manual scan of your entire system
+d: cisa_mal | Then change your passwords and check your bank accounts. Use a different, clean device. | Look for any unauthorized use of, or unusual activity on, your accounts
+a: Did I go looking for this, or did it come looking for me?
+a: Who made it, and can I find them without using the link they gave me?
+a: Why does it need my contacts, camera, location or messages?
+f: cisa_mal | Free software can hide malware. You think you're getting one thing, and it does something else. | It is not uncommon that free software contains a Trojan horse
+f: oag_pc | Some spyware records everything you type, including passwords and bank details. | record everything you key in
+f: cisa_app | Bad apps sometimes get into real app stores too. | malicious apps have been known to slip through the security of even reputable app stores
+f: cisa_rec | If a scan can't fix it, you may need to reset the computer. That usually erases your files, so keep a backup. | typically erases all of your files
+w: oag_pc | A sudden flood of ads, or being sent to websites you didn't choose. | a sudden flurry of ads, being taken to websites you don't want to go to
+w: cisa_spy | A new toolbar, a new home page, or a computer that's suddenly very slow. | your browser's home page suddenly changed
+w: A pop-up says you have a virus and gives you a number to call.
+w: Someone on the phone wants you to install an app so they can "see your screen".
+r: aarp ftc ic3

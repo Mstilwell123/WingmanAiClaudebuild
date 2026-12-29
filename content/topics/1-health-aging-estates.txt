@@ -1,0 +1,326 @@
+@cat-02
+i: Your pharmacist can check your medicines for problems and look for a lower price. You can just ask.
+s: Before I pay, is there a cheaper option, and is it safe with everything else I take?
+d: fda_age | Write one list of everything you take: prescriptions, store-bought medicines, vitamins and herbals. | List all prescription and OTC medicines, dietary supplements, vitamins, and herbals you take.
+d: fda_talk | Tell every pharmacy you use about all of your medicines, even within the same chain. | Every medicine you use, especially if you use multiple pharmacies, even if it is the same pharmacy chain.
+d: Ask for a full medicine review if you take several medicines, or if anything has changed since the last one.
+d: Compare the cash price with your insurance price, and check more than one pharmacy.
+a: fda_talk | Is a generic available? Are there any coupons that lower my share? | Is a generic available? Are there any co-pay assistance coupons?
+a: fda_talk | What is this for, and how and when do I take it? | How does this medicine work and what is it used for?
+a: fda_talk | What serious side effects should I watch for, and what do I do if I get one? | What are the serious side effects? What do I do if I get any?
+a: fda_talk | Can I stop if I feel better? | Can I stop using the medicine or use less if I feel better?
+f: med_drughelp | Medicare's "Extra Help" program lowers drug plan costs. In 2026 the income limit in most states is $23,940 for one person and $32,460 for a married couple. | Individual $23,940 $18,090
+f: med_drughelp | Savings and other resources count too. The 2026 limits are $18,090 for one person and $36,100 for a couple. | Married couple $32,460 $36,100
+f: med_drughelp | Your free State Health Insurance Assistance Program can help you apply. | to get free help applying
+w: A pill looks different from last time and no one told you why. Ask before you take it.
+w: fda_age | You want to crush or split a tablet. Ask first. | Do not break, crush, or chew tablets without first asking your health care professional.
+w: You are thinking of skipping doses because of the price. Call the pharmacist or doctor first and say so.
+r: medicare local
+@cat-03
+i: Do not pay a confusing medical bill right away. Get the details first, then ask about financial help.
+s: Please send me an itemized bill and your financial assistance application before I pay anything.
+d: Ask for an itemized bill that lists every charge.
+d: If you have insurance, compare the bill with the "explanation of benefits" from your plan. That paper is not a bill.
+d: cf1827 | Ask about financial assistance before you agree to a payment plan or a medical credit card. | You should always ask about available financial assistance and what your insurance covers before agreeing to a payment plan or a medical credit card.
+d: Write down each call: the date, the name, and what they said.
+a: Was this sent to my insurance? What did they pay, and why?
+a: Can you put this account on hold while I question it?
+a: Do you have a no-interest payment plan?
+f: cf2123 | With most health insurance, federal law limits surprise bills for emergency care, even when the hospital is out of network. | protects you from surprise billing for emergency services
+f: cms_bill | It also covers some non-emergency care tied to a visit at an in-network hospital, and air ambulances. | Non-emergency care related to a visit to an in-network hospital, hospital outpatient department, or ambulatory surgical center
+f: cms_unins | Not using insurance? You can ask for a written estimate. If one provider's bill is at least $400 above that provider's estimate, you may be able to dispute it. | If a bill from one of your providers is at least $400 more than the good faith estimate from that provider, you can dispute your bill.
+f: r501 | Tax-exempt hospitals must wait at least 120 days after the first bill before harsher collection steps, such as reporting the debt or suing. | for at least 120 days from the date the hospital facility provides the first post-discharge billing statement
+f: cms_bill | The federal No Surprises help line is 1-800-985-3059. | 1-800-985-3059
+w: cf2123 | A form that asks you to give up your protections and pay more for out-of-network care. You do not have to sign if you had no choice of provider. | gives you the option to give up those protections and pay more for out-of-network care
+w: Someone at the desk signs you up for a credit card when you asked for a payment plan.
+v: Ground ambulance bills and extra billing protections depend on your state.
+r: local cfpb
+@cat-04
+i: Medicare has sign-up windows. Missing yours can cost you more every month, so check your dates first.
+s: What is my enrollment deadline, and will I owe a penalty? Please tell me where that is written.
+d: Find the month you turn 65 and mark the three months before and after it.
+d: Still working, or covered by a spouse's job? Ask Medicare whether that coverage lets you wait without a penalty.
+d: med_drughelp | Get free, one-on-one help from your State Health Insurance Assistance Program. Call 1-800-MEDICARE and ask for yours. | State Health Insurance Assistance Program (SHIP)
+a: Which parts do I need, and what will each one cost each month?
+a: Are my doctors and medicines covered by this plan next year?
+a: For long-term care: what does Medicaid cover in my state, and what are the income and asset limits?
+f: med_start | Your first window lasts 7 months: it starts 3 months before you turn 65 and ends 3 months after the month you turn 65. | It lasts for 7 months, starting 3 months before you turn 65, and ending 3 months after the month you turn 65.
+f: med_pen | The Part B penalty is an extra 10% for each full year you could have signed up but didn't. For most people it lasts for life. | You’ll pay an extra 10% for each year you could have signed up for Part B, but didn’t.
+f: med_start | If you missed it, you can sign up January 1 to March 31. Coverage starts the month after you sign up. | You can sign up between January 1-March 31 each year.
+f: med_ltc | Medicare does not pay for long-term care, such as ongoing help with bathing and dressing. | don’t pay for long-term care services, including care in a nursing home or in the community
+f: med_aid | Medicaid is a separate program for people with limited income. It can cover nursing home care. Each state sets its own rules. | Medicaid offers benefits not normally covered by Medicare, like nursing home care and personal care services.
+f: med_snf | Medicare may cover short skilled nursing stays. After the deductible you pay $0 for days 1 to 20. For days 21 to 100 you pay $217 a day in 2026, or $222 in 2027. After that you pay everything. | Days 21–100: You pay $217 each day ($222 in 2027).
+w: med_snf | A hospital stay "under observation". It does not count toward the 3 inpatient days Medicare usually requires before it covers skilled nursing. Ask: "Am I admitted as an inpatient?" | Time you spend at the hospital under observation or in the emergency room before you're admitted doesn't count
+w: Anyone who says you must give away money or your home to get Medicaid. Talk to an elder law attorney first. Gifts can delay coverage.
+v: Medicaid limits, home care programs and nursing home rules are set by each state.
+r: medicare eldercare
+@cat-05
+i: Most dental work is not an emergency. Take the treatment plan home, compare prices, and read any financing before you sign.
+s: Please print the treatment plan with a price for each item. I'll decide after I read it.
+d: Ask for a written plan that shows what must be done now, what can wait, and the price of each step.
+d: Get a second opinion on big work such as crowns, implants or several fillings at once.
+d: Ask your plan for a written "pre-treatment estimate" so you know your share first.
+d: Ask about dental schools and community health centers. They often charge less.
+a: What happens if I wait six months?
+a: Is there a less costly treatment that would also work?
+a: What is the price if I pay cash, and what is it through my insurance?
+f: med_dent | Medicare does not cover most dental care, including cleanings, fillings, dentures and implants. | In most cases, Medicare doesn't cover dental services like routine cleanings, fillings, tooth extractions (removals), or items like dentures and implants.
+f: med_eye | Medicare does not cover routine eye exams for glasses. Some Medicare Advantage plans do. | doesn’t cover routine eye exams
+f: eyerule | Your eye doctor must give you your glasses prescription right after the exam, before trying to sell you glasses, even if you don't ask. | immediately after the refractive eye examination is completed and before offering to sell the patient ophthalmic goods
+f: eyerule | They cannot charge an extra fee to release it. You can buy your glasses anywhere. | as a condition to releasing the prescription to the patient
+w: cf1827 | "No interest" financing. If you are late, or a balance is left when the offer ends, you may owe a lot of interest. | if you make late payments or have an unpaid balance once this promotional period ends, you may end up with significant intere
+w: Being asked to sign for a credit card while you are in the chair.
+w: Severe pain, swelling in the face, fever, or trouble breathing or swallowing. Get care right away. Call 911 if you can't breathe or swallow.
+r: local medicare
+@cat-06
+i: Help is available, and you do not need to be sure it is "serious enough". In a crisis, call or text 988 now.
+s: I need an appointment for my mental health. What is the soonest opening, and what will it cost me?
+d: nimh_help | In danger or thinking about suicide? Call or text 988, any time. If life is at risk, call 911. | Call or text 988 or start a chat online to connect with a trained crisis counselor.
+d: If it is not a crisis, start with your regular doctor. They can check for physical causes and refer you.
+d: Call the number on your insurance card and ask for a list of therapists who are taking new patients.
+d: usa_mental | No insurance? Look for free or low-cost treatment through the federal agency SAMHSA. | Free or low-cost treatment through the Substance Abuse and Mental Health Services Administration
+a: Are you licensed, and have you treated what I am dealing with?
+a: Do you take my insurance? What will each visit cost me?
+a: Do you offer phone or video visits?
+a: What should I do if I get worse between visits?
+f: nimh_help | Veterans can call 988 and press 1, or text 838255. You do not need to be enrolled in VA care. | Call 988, then press “1.” You can also text 838255
+f: nimh_help | After a disaster, call or text 1-800-985-5990 for crisis counseling, 24 hours a day. | Call or text 1-800-985-5990.
+f: usa_mental | For domestic violence, the national hotline is 1-800-799-7233. | 1-800-799-7233
+f: med_ment | Medicare Part B covers counseling and other outpatient mental health care. | covers a wide range of outpatient mental health services
+w: Someone talks about wanting to die, being a burden, or having no reason to live. Ask them directly, stay with them, and call 988.
+w: Stopping a medicine suddenly because you feel better or worse. Call the prescriber first.
+w: A treatment center that offers gifts, free travel or cash to sign up.
+r: crisis local
+@cat-07
+i: Do not sign nursing home papers at the door. A home cannot make you promise to pay another person's bill.
+s: I am signing only as my family member's representative. I do not agree to pay from my own money.
+d: Ask for a full copy of the contract and take it home, or to a lawyer, before signing.
+d: Look for the words "responsible party", "guarantor" and "arbitration". Ask what each one means for you.
+d: If you hold power of attorney, sign the resident's name "by" you "as agent". Do not sign only your own name.
+d: Keep copies of everything, including the price list.
+a: What does the daily rate include, and what costs extra?
+a: Do you accept Medicaid, and what happens when private money runs out?
+a: Can I cross out the arbitration section? Is it required for admission?
+f: nh15b | A nursing home that takes Medicare or Medicaid cannot require a relative or friend to guarantee payment as a condition of moving in or staying. | not require a third party guarantee of payment to the facility as a condition of admission
+f: cf_nh | A contract term that breaks that rule is illegal and cannot be enforced. | Contractual provisions that violate that prohibition are illegal and unenforceable.
+f: nh15b | A home must usually give at least 30 days' written notice before moving a resident out. There are exceptions, such as urgent medical needs. | must be made at least 30 days in advance of the resident’s transfer or discharge
+f: nh15b | The resident has the right to appeal a transfer or discharge. | notice of the resident’s right to appeal the transfer or discharge
+w: cf_nh | A bill or collection letter sent to you, not the resident, for their care. Get legal help before you pay. | personally liable for the resident’s debt
+w: "You have to take them home today." Ask for the notice in writing, and call the ombudsman.
+w: A hospital or home that says you must sign right now or lose the bed.
+v: Medicaid rules and the appeal process are run by your state. Your long-term care ombudsman is free and works for residents. The Eldercare Locator can connect you.
+r: eldercare medicare
+@cat-08
+i: You do not need proof to ask for help. If someone is in danger now, call 911.
+s: I am worried about an older adult. I want to report possible abuse. What happens after I report?
+d: If anyone is in danger, call 911.
+d: doj_elder | Report it to Adult Protective Services. The Eldercare Locator, 1-800-677-1116, can find your local office. | 1-800-677-1116
+d: Talk with the person alone, in private. Listen, stay calm, and believe them.
+d: If money is involved, call the bank's fraud department and ask them to watch or hold the account.
+d: Write down dates, amounts, names and what you saw. Keep copies of papers.
+a: To the person: Do you feel safe at home? Is anyone taking your money or keeping you from calling people?
+a: To the bank: Who else can use this account? What has changed lately?
+a: To Adult Protective Services: Can I report without giving my name?
+f: doj1 | Someone with power of attorney must use the money for the older person. Using it for themselves is abuse of that power. | An agent abuses the power of attorney when they take your money or things for themself, not for you.
+f: doj1 | Theft in a nursing home, or being pushed to add staff to a bank account, counts too. | make them a joint owner of your bank account to get access to your money
+f: doj_elder | The National Elder Fraud Hotline is 833-372-8311, Monday to Friday, 10 a.m. to 6 p.m. Eastern. | 10 a.m. - 6 p.m. Eastern Time
+f: cf1769 | Anyone who manages another person's money by law must act for that person's benefit, not their own. | manage the person’s money and property for their benefit, not yours
+w: Bills go unpaid even though there is money to pay them.
+w: A new friend or caregiver speaks for the person, or will not leave you alone with them.
+w: Sudden changes to a will, deed, bank account or power of attorney.
+w: Bruises, weight loss, poor hygiene or fear around one person.
+v: Who must report, and what happens next, depends on your state.
+r: eldercare elderFraud
+@cat-09
+i: Read the full contract and the fee list before you pay a deposit. The advertised price is rarely the whole price.
+s: Please give me the contract and the full fee schedule to take home. I won't pay a deposit today.
+d: Visit at least twice, once without an appointment. Go at mealtime or on a weekend.
+d: Ask for the last state inspection report, and look up complaints with your state's licensing agency.
+d: Have a lawyer or a trusted person read the contract before you sign.
+d: Work out how long the money will last if the price goes up each year.
+a: What does the monthly fee include? Please list everything that costs extra.
+a: How much have fees gone up in each of the last three years?
+a: What care needs would mean my family member has to move out? Who decides?
+a: How many staff are here overnight?
+a: What is refundable if we leave, or if they pass away?
+f: med_ltc | Medicare does not pay for most long-term care, including non-medical care in assisted living. | You pay all costs for non-covered services, including most long-term care.
+f: med_ltc | You may qualify for help through Medicaid if you meet your state's rules, or you may have private long-term care insurance. | you may be eligible for it through Medicaid (if you meet eligibility requirements in your state), or you can choose to buy private long-term care insurance
+w: A large "community fee" that is not refundable.
+w: Care levels or points that raise the price without a new signature from you.
+w: A clause that lets them move someone out with little notice.
+w: A free placement service that shows you only a few places. Ask who pays them.
+v: Licensing, eviction rules and Medicaid help for assisted living are different in every state.
+r: eldercare local
+@cat-10
+i: Being worn out does not mean you are failing. Ask for one specific kind of help this week.
+s: I need help with one thing: can you stay with Mom on Thursday from 1 to 4?
+d: Write down every task you do in a week. Circle the ones someone else could do.
+d: Give each person one clear job, with a day and a time.
+d: acl_care | Call the Eldercare Locator, 1-800-677-1116, and ask for the caregiver support program near you. It can include breaks from care, training and counseling. | individual counseling, organization of support groups, and caregiver training
+d: Tell your own doctor that you are a caregiver and how you are sleeping and eating.
+a: What respite care (short breaks) is available here, and is there a cost or a waiting list?
+a: usa_care | Can I be paid for the care I give through our state's Medicaid program? | their state may allow a family member or friend to become a paid caregiver
+a: usa_care | Does our long-term care insurance pay family caregivers? | Some long-term care insurance policies allow family members to get paid as caregivers.
+f: usa_care | If the person is a veteran, the VA has programs that may help pay for care at home. | There are three programs available for veterans
+f: usa_care | Some states have paid family leave. Your state labor office can tell you. | Some states require employers to offer family leave programs and some programs pay you to care for a family member.
+w: You are always angry, not sleeping, drinking more, or making mistakes with medicines. Those are signs you need a break now.
+w: You are afraid you might hurt yourself or the person you care for. Step away, make sure they are safe, and call or text 988.
+r: eldercare local crisis
+@cat-11
+i: A power of attorney gives someone real control of your money or care. Choose the person carefully, and choose while you are well.
+s: I want a lawyer who works for me, not for my agent, to explain this before I sign.
+d: Pick someone honest who handles their own money well and will do what you want.
+d: Name a backup person in case your first choice can't serve.
+d: Spell out limits, such as no gifts, no changes to beneficiaries, and no selling the house without a second person's approval.
+d: cf1149 | Require the agent to report regularly to another person you trust. | you can require that your agent regularly report to another person
+d: cf1151 | Give a copy to your bank ahead of time. | share it with your bank or credit union in advance
+a: Does this start now, or only if I can't decide for myself?
+a: Does it cover money, health care, or both? In many states those are separate papers.
+a: What can my agent not do?
+f: cf1149 | "Durable" means it stays in effect even if you can no longer make decisions. | meaning it continues to be effective even if you become incapacitated
+f: cf1149 | You can change your mind and cancel it. | you can revoke or cancel your POA
+f: cf1769 | An agent must act only in your best interest. | Act only in their best interest.
+f: cf1149 | Without one, your family may have to go to court to have a guardian named. That can be slow, costly and public. | might have to go to court to have a guardian appointed
+w: Someone brings you a form and a notary and wants it signed today.
+w: The person who wants the power is the one who picked the lawyer.
+w: cf1149 | Your agent spends your money on themself, or makes gifts you did not approve. | Your agent may spend your money on themself rather than for your benefit.
+v: To cancel, put it in writing while you are able to decide, tell your agent, and tell every bank or office that has a copy. The exact steps and forms depend on your state.
+r: eldercare
+@cat-12
+i: Start with the falls and fire risks in the home, then decide who does what, and who steps in when they can't.
+s: Before you start, I need your license or ID, two references I can call, and the price in writing.
+d: Walk through each room. Clear loose rugs, cords and clutter from the floor.
+d: Put grab bars by the toilet and in the shower, a non-slip mat in the tub, and rails on both sides of the stairs.
+d: Add a lamp or nightlight between the bed and the bathroom. Test smoke and carbon monoxide alarms.
+d: Ask the doctor or pharmacist whether any medicine causes dizziness.
+d: Write a one-page plan: who visits, who drives, who pays bills, who has a key, and who to call at 2 a.m.
+a: To an agency: Do you run background checks? Who comes if the helper is sick?
+a: To an agency: Is there a minimum number of hours? What does it cost at night and on weekends?
+a: To the doctor: Can you order a home safety visit by an occupational therapist?
+f: med_hh | Medicare can cover part-time skilled nursing and therapy at home if you are homebound and a provider orders it. | You must need part-time or intermittent skilled services and you’re “homebound,”
+f: med_hh | Medicare does not cover round-the-clock care at home, meal delivery, or personal care when that is the only help you need. | when this is the only care you need
+f: usa_care | A local Area Agency on Aging may help with meals, day programs and care referrals. | Day care programs for older adults
+w: A helper asks for a loan, your bank card, or to be added to an account.
+w: New bruises, spoiled food, unopened mail, missed medicine or getting lost. The plan needs to change.
+w: Paying a helper in cash with no records. Household employer tax rules may apply, so ask a tax professional.
+r: eldercare local medicare
+@cat-13
+i: Not everyone needs a trust. Know what problem you want to solve before you pay for one.
+s: What would happen in my state if I had only a will? What does a trust fix that a will doesn't?
+d: List what you own, how each thing is titled, and who is named as beneficiary.
+d: Meet with an estate lawyer who is licensed in your state. Ask for a flat price in writing.
+d: Name a person you trust, and a backup, to carry out your plan.
+d: Tell that person where the signed originals are kept.
+a: What is the total cost, including moving my house and accounts into the trust?
+a: Who changes the titles, you or me? When will it be finished?
+a: Would beneficiary forms or a transfer-on-death deed do the job for less?
+a: What will it cost to make changes later?
+f: cf1775 | One reason for a living trust is to avoid probate, the court process after a death. | One reason to set up a revocable living trust is to avoid the probate process after death.
+f: cf1775 | You can usually be your own trustee while you are alive, and name a successor to take over. | during the life of the grantor, the grantor is their own trustee
+f: heirs | A trust usually costs more and is more complicated to set up than a standard will. | complicated and expensive to create than a standard will
+f: cf1775 | A trust can also let someone you name manage the money if you become unable to. | in the event they become unable to make their own decisions
+w: A trust only controls what is moved into it. If the house or accounts were never retitled, the trust may not help.
+w: Anyone who says a basic living trust will cut your taxes, or protect your money from nursing home costs. Ask a lawyer who is not selling it.
+w: A one-size package sold at a seminar, by phone, or at your door.
+v: Signing rules, probate costs, and whether transfer-on-death deeds are allowed depend on your state.
+r: local eldercare
+@cat-14
+i: Probate is the court process that settles an estate. Many small estates can use a shorter process, so ask the court first.
+s: Does this estate qualify for the small-estate process? What forms and deadlines apply?
+d: Find the original will. Do not write on it or remove the staples.
+d: Order several certified copies of the death certificate.
+d: Call the probate court in the county where the person lived. Ask about the small-estate process and deadlines for filing the will.
+d: Open a separate estate account. Never mix estate money with your own.
+d: Do not hand out money or belongings until debts, taxes and court rules are handled.
+a: To the court: Is there a self-help center or a simple checklist?
+a: To a lawyer: Do you charge by the hour, a flat fee or a percentage? What is the likely total?
+a: Which things pass outside probate, such as joint accounts or accounts with a named beneficiary?
+a: To the court: How long does a simple estate usually take here?
+f: wexpr | The executor named in the will collects the property, pays debts and taxes, and gives out what is left, under court supervision. | collecting assets , paying debts and taxes , and distributing property to heirs or beneficiaries under court supervision
+f: wexpr | If there is no executor, the court appoints someone. | the court appoints a personal representative to administer the estate
+f: irs_dec | The person in charge must also file the final tax returns. | File the final income tax returns of a deceased person for current and prior years
+f: heirs | In some states, a "transfer on death" deed passes your home to the person you name without probate or a trust. Many states don't allow it. | creating and filing a “transfer on death” deed avoids the
+f: heirs | A living trust can keep a home out of probate, but it costs more to set up than a will. | does not pass through probate
+w: Relatives take things from the house "before probate". Make a list, take photos, and change the locks if you are in charge.
+f: cf1469 | Relatives usually do not have to pay a dead person's debts from their own money. There are exceptions, such as a loan you cosigned. | You do not need to pay their debt, unless one of the situations below describes you
+w: Someone offers quick cash for the house or for your share of the inheritance.
+v: Time, cost, small-estate limits and deadlines are all set by state law.
+r: local
+@cat-15
+i: Take the free meal, not the contract. Never sign estate papers or move savings at a seminar or on a follow-up visit.
+s: I don't sign anything at a presentation. Give me the papers and I'll have my own lawyer read them.
+d: Leave without giving your address, bank details or Social Security number.
+d: Look up the lawyer with your state bar. If no lawyer will meet with you and sign off on the work, walk away.
+d: inv_check | Check anyone who suggests moving investments, free, at Investor.gov. | Always check the background of any financial professional to make sure the person is licensed.
+d: Already signed? Call a lawyer today. You may have only a few days to cancel.
+a: Who is the lawyer, and will they meet with me in person?
+a: Who moves my house and accounts into the trust? Is that in the price?
+a: What do you earn if I buy an annuity or insurance?
+f: cool | If you buy goods or services at a hotel, restaurant or your home, a federal rule may give you until midnight of the third business day to cancel. | may cancel this transaction at any time prior to midnight of the third business day after the date of this transaction
+f: cool0 | That federal rule does not cover the sale of insurance. Annuities have their own state "free look" period. | to the sale of insurance
+f: inv_ann | The free look period for an annuity is usually 10 to 30 days after you receive the contract. | usually 10 to 30 days
+w: They scare you about probate, taxes or nursing homes, then offer one product that fixes all of it.
+w: The trust is a way to see your accounts. Next comes a push to buy an annuity.
+w: You paid for a trust, but nobody moved anything into it. It may be close to useless until that is done.
+w: "This price is only good tonight."
+r: aarp ftc consumer
+@cat-16
+i: Start with paper, not an argument. Ask the trustee in writing for a copy of the trust and an accounting.
+s: Please send me a copy of the trust and a full accounting of what came in and what was paid out. I'd like it in writing by [date].
+d: Send a short, polite written request, and keep a copy.
+d: Write a timeline of what happened, with dates and amounts.
+d: If money may be disappearing, see a trust lawyer right away. A court can step in, and deadlines can be short.
+d: If you are the trustee, keep every receipt, and don't borrow from the trust or pay yourself without checking the rules.
+a: To a lawyer: What am I entitled to see as a beneficiary in this state?
+a: To a lawyer: What is my deadline to object?
+a: To the family: Would everyone agree to a neutral mediator before we go to court?
+f: wextr | A trustee may not use trust property for their own benefit. | Using trust assets for their own benefits is forbidden.
+f: wextr | When there are several beneficiaries, the trustee should treat them impartially. | the trustee should act impartially instead of favoring anyone
+f: cf1775 | A successor trustee can act only when the earlier trustee can no longer serve. | can act only if a trustee can no longer fulfill their role
+f: trustpdf | Good records, and keeping trust money separate from their own, are part of a trustee's job. | Keep the trust property separate from yours.
+w: The trustee won't answer, says "trust me", or won't show statements.
+w: Trust property is sold to the trustee, or to a friend, at a low price.
+w: You are asked to sign a release before you see the numbers. Don't sign until a lawyer has read it.
+v: Your right to see the trust, and your time limits, depend on state law and on the trust itself.
+r: eldercare local
+@cat-17
+i: You can choose only what you want. The funeral home must give you a price list that is yours to keep.
+s: Please give me your General Price List. I want to choose items one at a time, not a package.
+d: Call or visit at least two or three funeral homes and compare the same items.
+d: Bring someone who is less upset than you are, and set a spending limit before you go.
+d: Get the final itemized statement and read it before you pay.
+d: For a prepaid plan, ask where the money is held and get the answer in writing.
+a: What is the price of direct cremation or immediate burial, with everything included?
+a: Which of these charges can I say no to?
+a: Prepaid: What happens if I move, cancel, or your business closes? Is the price locked in?
+f: fun2 | They must give you a printed price list to keep when you ask in person about services or prices. | Give a printed or typewritten price list for retention to persons who inquire in person
+f: fun2 | They must give you prices over the phone. | Tell persons who ask by telephone about the funeral provider 's offerings or prices
+f: fun4 | They can't make you buy one item to get another, with limited exceptions. | upon the purchase of any other funeral good or funeral service
+f: fun4 | They can't require a casket for direct cremation. | to require that a casket be purchased for direct cremation
+f: fun3 | Embalming is not required by law except in certain special cases. | Except in certain special cases, embalming is not required by law.
+f: fun2 | They must show you a casket price list before showing you caskets. | in any event before showing caskets
+w: Being shown only the costly caskets. Ask to see the whole list.
+w: "The law requires it." Ask which law, and get that in writing.
+w: Pressure to decide in the first hour. You can take time to compare.
+v: Rules for prepaid funeral money, and for refunds, are set by each state.
+r: ftc local
+@cat-18
+i: The name on a beneficiary form usually decides who gets that account, even if the will says something else.
+s: Please confirm in writing who is listed as beneficiary on this account.
+d: Check the beneficiary on every retirement account, life insurance policy and bank account. Do it again after a marriage, divorce, birth or death.
+d: Name a backup beneficiary on each one.
+d: After a death, gather the will or trust, account statements, insurance policies, deeds, and the last tax return.
+d: usa_death | Order certified copies of the death certificate. Many offices will ask for one. | Many organizations require a certified copy of the death certificate when someone dies.
+d: Before a disagreement grows, put the facts in one shared document that everyone can see.
+a: To the plan or insurer: What do you need from me to pay this claim?
+a: To a tax professional: If I inherit a retirement account, how fast must I take the money out?
+a: To the family: What matters most to each of us, the item or the memory?
+f: usa_ssdeath | Social Security needs to be told about the death. Give the funeral director the person's Social Security number so they can report it. | Provide the deceased person's Social Security number to the funeral director so they can report the death to the SSA.
+f: irs_dec | Someone must file the person's final tax return. | File the final income tax returns of a deceased person for current and prior years
+f: heirs | Without a will, state law decides who gets the property. | state and not what you necessarily want
+w: An ex-spouse is still named on an old account.
+w: Someone wants you to sign away your share quickly.
+w: A letter or call says you inherited money from a stranger and must pay a fee. That is a scam.
+w: Taking money from an inherited retirement account before you know the tax cost.
+v: Rights of spouses and children, and rules after divorce, depend on your state and the type of account.
+r: local
